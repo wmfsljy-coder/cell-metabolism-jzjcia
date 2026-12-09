@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 미토콘드리아와 세포호흡 (세포와 물질대사 Ⅲ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #s-quiz .opt, #s-check .opt, #s-hook .opt { font-size: 27px; padding: 14px 22px; }
+  table.ledger.cmp { font-size: 26px; }
+  table.ledger.cmp td, table.ledger.cmp th { padding: 12px 16px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="바깥 막과 안쪽으로 주름진 안쪽 막을 가진 미토콘드리아 단면">
+      <g id="cv-g"></g>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">세포와 물질대사 · Ⅲ 세포호흡과 광합성 · 01</p>
+    <h1>미토콘드리아와 세포호흡</h1>
+    <p class="sub" data-step="1">포도당 한 분자가 ATP 수십 개가 되기까지</p>
+  </div>
+  <aside class="script">
+    <p>오늘부터 세포호흡과 광합성 단원입니다. 지난 단원에서 ATP는 세포의 에너지 화폐라고 했죠. 오늘은 그 ATP를 어디서, 어떻게 만드는지 봅니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">그림은 미토콘드리아 단면입니다. 안쪽 막이 주름져 있는 데 주목하게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="들이마신 산소는 어디로" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>들이마신 산소는 결국 무엇이 될까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>우리는 숨을 쉬어 산소(O₂)를 들이마시고 이산화 탄소(CO₂)를 내쉰다.</p>
+      <p class="mt">산소 원자에 표시를 해 두고 들이마시게 한 뒤, 세포호흡이 끝나고 그 산소 원자를 찾아본다.</p>
+      <p class="small mt">표시한 산소 원자는 주로 어떤 물질에서 발견될까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 내쉬는 이산화 탄소</div>
+        <div class="opt">㉡ 물</div>
+        <div class="opt">㉢ ATP</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 오늘 수업 속에서 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 질문입니다. 산소를 들이마시고 이산화 탄소를 내쉬니까, 산소가 이산화 탄소가 된다고 생각하기 쉽습니다.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. ㉠을 고르는 학생이 많아요. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>미토콘드리아</b><span>세포호흡의 주 무대</span></div>
+    <div class="card"><b>해당 과정</b><span>포도당을 반으로 쪼개는 첫 단계</span></div>
+    <div class="card"><b>TCA 회로</b><span>탄소를 모두 CO₂로 내보내는 고리</span></div>
+    <div class="card"><b>전자 전달계</b><span>ATP를 가장 많이 만드는 단계</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 미토콘드리아 -->
+<section class="slide" id="s-mito" data-title="미토콘드리아의 구조" data-part="① 세포호흡과 미토콘드리아">
+  <p class="kicker">① 세포호흡과 미토콘드리아 · 두 겹의 막</p>
+  <h2>안쪽 막이 주름져 넓어진 발전소</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="미토콘드리아는 외막과 내막 두 겹의 막으로 싸여 있고, 내막은 안쪽으로 주름진 크리스타를 이루며, 내막 안쪽은 기질, 두 막 사이는 막 사이 공간이다">
+    <g id="mt-g"></g>
+    <g font-size="22" font-weight="900" fill="#161b28">
+      <path d="M950 43 L771 66" stroke="#495057" stroke-width="2.5"/><text x="960" y="50">외막</text>
+      <path d="M950 88 L758 100" stroke="#495057" stroke-width="2.5"/><text x="960" y="95">크리스타 <tspan font-size="18" fill="#7b8598">(내막의 주름)</tspan></text>
+      <path d="M950 133 L842 140" stroke="#495057" stroke-width="2.5"/><text x="960" y="140">내막</text>
+      <path d="M950 178 L800 182" stroke="#495057" stroke-width="2.5"/><text x="960" y="185">기질 <tspan font-size="18" fill="#7b8598">(내막 안쪽)</tspan></text>
+      <path d="M950 228 L764 228" stroke="#495057" stroke-width="2.5"/><text x="960" y="235">막 사이 공간</text>
+    </g>
+    <text x="1395" y="290" font-size="18" fill="#7b8598" text-anchor="end">⚠ 단면 모식도</text>
+  </svg>
+  <p class="big" data-step="1">세포가 유기물을 분해해 ATP를 얻는 과정 (포도당 + O₂ → CO₂ + H₂O + 에너지) → <b class="blank" data-n="1" data-step="1">세포호흡</b></p>
+  <p class="big" data-step="2">내막이 안쪽으로 주름져 표면적을 넓힌 구조 → <b class="blank" data-n="2" data-step="2">크리스타</b></p>
+  <p class="big" data-step="3">내막 안쪽을 채운 액체 부분 (효소 · DNA · 리보솜이 있음) → 미토콘드리아 <b class="blank" data-n="3" data-step="3">기질</b></p>
+  <aside class="script">
+    <p>미토콘드리아는 외막과 내막, 두 겹의 막으로 싸여 있습니다.</p>
+    <p data-at="1">빈칸 1번, 세포호흡. 숨쉬기와 다릅니다. 세포 안에서 포도당 같은 유기물을 산소로 분해해 ATP를 얻는 화학 반응이에요. 대부분이 미토콘드리아에서 일어납니다.</p>
+    <p data-at="2">빈칸 2번, 크리스타. 내막이 주름져 있어 내막에 박힌 전자 전달계와 ATP 합성 효소가 많이 들어갈 수 있습니다.</p>
+    <p data-at="3">빈칸 3번, 기질. 지난 단원의 효소 기질과 같은 글자지만 여기서는 장소 이름입니다. 미토콘드리아에는 자기 DNA와 리보솜도 있어요.</p>
+  </aside>
+</section>
+
+<!-- 5 전체 흐름 -->
+<section class="slide soft" id="s-flow" data-title="세포호흡의 세 단계" data-part="① 세포호흡과 미토콘드리아">
+  <p class="kicker">① 세포호흡과 미토콘드리아 · 세 단계, 세 장소</p>
+  <h2>세포질에서 시작해 미토콘드리아에서 끝난다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="세포질의 해당 과정에서 포도당이 피루브산이 되고, 미토콘드리아 기질에서 피루브산 산화와 TCA 회로가 일어나며, 내막의 전자 전달계에서 ATP가 가장 많이 만들어진다">
+    <defs><marker id="fl-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <rect x="10" y="10" width="320" height="250" rx="18" fill="#fff9db"/><rect x="345" y="10" width="620" height="250" rx="18" fill="#fff4e6"/><rect x="980" y="10" width="410" height="250" rx="18" fill="#ffe8cc"/>
+    <g font-size="20" font-weight="900" fill="#7b8598" text-anchor="middle"><text x="170" y="290">세포질</text><text x="655" y="290">미토콘드리아 기질</text><text x="1185" y="290">미토콘드리아 내막</text></g>
+    <g data-step="1">
+      <rect x="40" y="55" width="210" height="64" rx="16" fill="#fff" stroke="#f08c00" stroke-width="4"/><text x="145" y="96" font-size="24" font-weight="900" fill="#161b28" text-anchor="middle">해당 과정</text>
+      <text x="145" y="40" font-size="19" font-weight="800" fill="#495057" text-anchor="middle">포도당</text>
+      <g font-size="19" font-weight="800" fill="#495057" text-anchor="middle"><text x="145" y="160">ATP 2 (순생성)</text><text x="145" y="190">NADH 2</text></g>
+      <line x1="252" y1="87" x2="372" y2="87" stroke="#495057" stroke-width="4" marker-end="url(#fl-a)"/><text x="312" y="76" font-size="17" font-weight="800" fill="#495057" text-anchor="middle">피루브산</text>
+    </g>
+    <g data-step="2">
+      <rect x="380" y="55" width="220" height="64" rx="16" fill="#fff" stroke="#e8590c" stroke-width="4"/><text x="490" y="96" font-size="24" font-weight="900" fill="#161b28" text-anchor="middle">피루브산 산화</text>
+      <line x1="602" y1="87" x2="736" y2="87" stroke="#495057" stroke-width="4" marker-end="url(#fl-a)"/><text x="669" y="76" font-size="17" font-weight="800" fill="#495057" text-anchor="middle">아세틸 CoA</text>
+      <rect x="745" y="55" width="200" height="64" rx="32" fill="#fff" stroke="#e8590c" stroke-width="4"/><text x="845" y="96" font-size="24" font-weight="900" fill="#161b28" text-anchor="middle">TCA 회로</text>
+      <g font-size="19" font-weight="800" fill="#495057" text-anchor="middle"><text x="490" y="160">CO₂ 2</text><text x="490" y="190">NADH 2</text>
+        <text x="845" y="160">CO₂ 4 · ATP 2</text><text x="845" y="190">NADH 6 · FADH₂ 2</text></g>
+      <line x1="947" y1="87" x2="1030" y2="87" stroke="#495057" stroke-width="4" marker-end="url(#fl-a)"/>
+    </g>
+    <g data-step="3">
+      <rect x="1040" y="55" width="300" height="64" rx="16" fill="#fff" stroke="#d9480f" stroke-width="4"/><text x="1190" y="96" font-size="24" font-weight="900" fill="#161b28" text-anchor="middle">전자 전달계</text>
+      <text x="1190" y="40" font-size="17" font-weight="800" fill="#495057" text-anchor="middle">NADH · FADH₂의 전자</text>
+      <g font-size="19" font-weight="800" fill="#495057" text-anchor="middle"><text x="1190" y="160">O₂ → H₂O</text><text x="1190" y="190">ATP 약 28</text></g>
+      <text x="1190" y="232" font-size="18" font-weight="800" fill="#c92a2a" text-anchor="middle">ATP를 가장 많이 만든다</text>
+    </g>
+    <text x="1385" y="252" font-size="16" fill="#7b8598" text-anchor="end">포도당 1분자 기준</text>
+  </svg>
+  <p class="big" data-step="1">세포질: 포도당 → 피루브산 2분자 → <b class="blank" data-n="4" data-step="1">해당 과정</b></p>
+  <p class="big" data-step="2">미토콘드리아 기질: 피루브산 산화 → <b class="blank" data-n="5" data-step="2">TCA 회로</b> → CO₂ 방출, NADH · FADH₂ 생성</p>
+  <p class="big" data-step="3">미토콘드리아 내막: NADH · FADH₂의 전자로 ATP를 대량 생산 → <b class="blank" data-n="6" data-step="3">전자 전달계</b></p>
+  <aside class="script">
+    <p>세포호흡 전체 지도입니다. 장소와 단계를 짝지어 기억하게 합니다.</p>
+    <p data-at="1">빈칸 4번, 해당 과정. 포도당을 반으로 쪼개는 단계로 미토콘드리아 밖, 세포질에서 일어납니다.</p>
+    <p data-at="2">빈칸 5번, TCA 회로. 피루브산이 미토콘드리아 기질로 들어가 탄소를 모두 이산화 탄소로 내놓습니다. 이 과정에서 전자를 실은 NADH와 FADH₂가 많이 생겨요.</p>
+    <p data-at="3">빈칸 6번, 전자 전달계. NADH와 FADH₂가 실어 온 전자로 ATP를 가장 많이 만드는 단계입니다. 숫자는 이제부터 하나씩 따라가며 확인합니다.</p>
+  </aside>
+</section>
+
+<!-- 6 해당 과정 -->
+<section class="slide" id="s-gly" data-title="해당 과정" data-part="② 해당 과정과 TCA 회로">
+  <p class="kicker">② 해당 과정과 TCA 회로 · 포도당을 반으로</p>
+  <h2>2개를 투자해 4개를 돌려받는다</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="세포질에서 포도당 1분자가 ATP 2분자를 써서 활성화된 뒤, 3탄소 화합물 2분자로 나뉘고, ATP 4분자와 NADH 2분자를 만들며 피루브산 2분자가 된다">
+    <defs><marker id="gl-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <g id="gl-g"></g>
+    <line x1="290" y1="130" x2="470" y2="130" stroke="#495057" stroke-width="5" marker-end="url(#gl-a)"/>
+    <text x="380" y="112" font-size="20" font-weight="900" fill="#c92a2a" text-anchor="middle">ATP 2 사용</text><text x="380" y="160" font-size="17" font-weight="800" fill="#7b8598" text-anchor="middle">투자 단계</text>
+    <g data-step="2"><line x1="660" y1="130" x2="860" y2="130" stroke="#495057" stroke-width="5" marker-end="url(#gl-a)"/>
+      <text x="760" y="112" font-size="20" font-weight="900" fill="#2b8a3e" text-anchor="middle">ATP 4 · NADH 2 생성</text><text x="760" y="160" font-size="17" font-weight="800" fill="#7b8598" text-anchor="middle">회수 단계</text></g>
+    <g font-size="20" font-weight="900" fill="#161b28" text-anchor="middle"><text x="200" y="225">포도당 (6탄소)</text><text x="570" y="225">3탄소 화합물 × 2</text>
+      <text x="960" y="225" data-step="1">피루브산 × 2</text></g>
+    <g data-step="3"><rect x="1080" y="40" width="300" height="170" rx="18" fill="#fff9db" stroke="#f08c00" stroke-width="3"/>
+      <g font-size="21" font-weight="900" fill="#161b28"><text x="1100" y="80">장소: 세포질</text><text x="1100" y="122">산소 필요 없음</text><text x="1100" y="164">순생성 ATP</text><text x="1100" y="196" fill="#c92a2a">4 − 2 = 2</text></g></g>
+    <text x="1395" y="255" font-size="18" fill="#7b8598" text-anchor="end">⚠ 탄소 골격만 나타냄</text>
+  </svg>
+  <p class="big" data-step="1">세포질에서 포도당(6탄소) 1분자 → <b class="blank" data-n="7" data-step="1">피루브산</b>(3탄소) 2분자</p>
+  <p class="big" data-step="2">ATP 2분자를 쓰고 4분자를 만든다 · 수소를 받은 NADH 2분자가 생긴다</p>
+  <p class="big" data-step="3">순생성 ATP 2분자 · 산소가 없어도 일어난다 (다음 시간 발효와 연결)</p>
+  <aside class="script">
+    <p>해당 과정은 이름 그대로 당을 분해하는 과정입니다. 동그라미 하나가 탄소 하나예요.</p>
+    <p data-at="1">빈칸 7번, 피루브산. 탄소 여섯 개짜리 포도당이 탄소 세 개짜리 피루브산 두 분자가 됩니다.</p>
+    <p data-at="2">처음에 ATP 두 개를 써서 포도당을 반응하기 쉽게 만들고, 뒤에서 ATP 네 개를 만들어 돌려받습니다. 이때 떨어져 나온 수소와 전자를 NAD⁺가 받아 NADH가 돼요.</p>
+    <p data-at="3">그래서 남는 ATP는 두 개뿐입니다. 산소가 필요 없다는 점은 다음 시간 발효에서 중요하게 쓰입니다.</p>
+  </aside>
+</section>
+
+<!-- 7 피루브산 산화와 TCA 회로 -->
+<section class="slide soft" id="s-tca" data-title="피루브산 산화와 TCA 회로" data-part="② 해당 과정과 TCA 회로">
+  <p class="kicker">② 해당 과정과 TCA 회로 · 탄소를 모두 CO₂로</p>
+  <h2>돌고 도는 고리에서 탄소가 빠져나간다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="피루브산이 이산화 탄소를 내놓고 아세틸 CoA가 되어 TCA 회로로 들어가 옥살아세트산과 결합해 시트르산이 되고, 회로를 돌며 이산화 탄소, NADH, FADH2, ATP를 만든 뒤 옥살아세트산으로 돌아온다">
+    <defs><marker id="tc-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker>
+      <marker id="tc-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e8590c"/></marker></defs>
+    <g id="tc-g"></g>
+    <line x1="200" y1="100" x2="330" y2="100" stroke="#495057" stroke-width="5" marker-end="url(#tc-a)"/>
+    <line x1="265" y1="100" x2="265" y2="48" stroke="#868e96" stroke-width="3" marker-end="url(#tc-a)"/><text x="265" y="38" font-size="19" font-weight="900" fill="#495057" text-anchor="middle">CO₂</text>
+    <text x="265" y="138" font-size="19" font-weight="900" fill="#1c7ed6" text-anchor="middle">NADH</text>
+    <g font-size="19" font-weight="900" fill="#161b28" text-anchor="middle"><text x="130" y="150">피루브산</text><text x="130" y="174" font-size="16" fill="#7b8598">(3탄소)</text>
+      <text x="420" y="150" data-step="1">아세틸 CoA</text><text x="420" y="174" font-size="16" fill="#7b8598">(2탄소)</text></g>
+    <path d="M500 100 Q600 60 690 80" fill="none" stroke="#495057" stroke-width="5" marker-end="url(#tc-a)"/>
+    <g data-step="2">
+      <circle cx="770" cy="170" r="100" fill="none" stroke="#e8590c" stroke-width="7"/>
+      <path d="M865 200 A100 100 0 0 1 820 257" fill="none" stroke="#e8590c" stroke-width="7" marker-end="url(#tc-o)"/>
+      <text x="770" y="165" font-size="24" font-weight="900" fill="#d9480f" text-anchor="middle">TCA</text><text x="770" y="195" font-size="24" font-weight="900" fill="#d9480f" text-anchor="middle">회로</text>
+      <text x="855" y="66" font-size="19" font-weight="900" fill="#161b28">시트르산 (6탄소)</text>
+      <text x="676" y="270" font-size="19" font-weight="900" fill="#161b28" text-anchor="end">옥살아세트산 (4탄소)</text>
+      <line x1="872" y1="170" x2="1000" y2="170" stroke="#495057" stroke-width="4" marker-end="url(#tc-a)"/>
+      <rect x="1010" y="60" width="370" height="210" rx="18" fill="#fff" stroke="#e8590c" stroke-width="3"/>
+      <g font-size="21" font-weight="900" fill="#161b28"><text x="1030" y="98" fill="#d9480f">1회전마다</text><text x="1030" y="138">CO₂ 2 · ATP 1</text><text x="1030" y="178">NADH 3 · FADH₂ 1</text><text x="1030" y="240" fill="#7b8598" font-size="19">포도당 1분자당 2회전</text></g>
+    </g>
+    <text x="1395" y="295" font-size="18" fill="#7b8598" text-anchor="end">⚠ 중간 물질은 생략</text>
+  </svg>
+  <p class="big" data-step="1">피루브산이 미토콘드리아 기질로 들어가 CO₂를 내놓고 <b class="blank" data-n="8" data-step="1">아세틸 CoA</b>(2탄소)가 된다</p>
+  <p class="big" data-step="2">아세틸 CoA + 옥살아세트산(4탄소) → 시트르산(6탄소) → … → 옥살아세트산으로 되돌아온다</p>
+  <p class="big" data-step="3">⚠ 세포호흡에서 나오는 CO₂의 탄소는 포도당(유기물)의 탄소에서 나온다</p>
+  <aside class="script">
+    <p>해당 과정에서 생긴 피루브산은 미토콘드리아 안으로 들어갑니다.</p>
+    <p data-at="1">빈칸 8번, 아세틸 CoA. 피루브산에서 탄소 하나가 이산화 탄소로 빠지고, 남은 탄소 두 개짜리 아세틸기가 조효소 A, 즉 CoA에 붙습니다. 지난 단원의 조효소가 여기서 나옵니다.</p>
+    <p data-at="2">아세틸 CoA는 옥살아세트산과 결합해 시트르산이 되고, 회로를 한 바퀴 돌며 이산화 탄소 두 분자를 내놓고 다시 옥살아세트산이 됩니다. 포도당 하나에서 피루브산이 둘 나오니 회로는 두 바퀴 돕니다.</p>
+    <p data-at="3">포도당의 탄소 여섯 개는 피루브산 산화에서 두 개, TCA 회로에서 네 개, 모두 이산화 탄소로 나갑니다. 내쉬는 이산화 탄소의 탄소와 산소는 포도당에서 온 것이에요.</p>
+  </aside>
+</section>
+
+<!-- 8 전자 전달계 -->
+<section class="slide" id="s-etc" data-title="전자 전달계" data-part="③ 전자 전달계와 ATP 합성">
+  <p class="kicker">③ 전자 전달계와 ATP 합성 · 전자를 넘기며 H⁺를 퍼낸다</p>
+  <h2>전자가 내려가는 계단, 마지막에 산소가 받는다</h2>
+  <svg viewBox="0 0 1400 290" width="1400" height="290" aria-label="미토콘드리아 내막의 전자 운반체들이 NADH와 FADH2의 전자를 차례로 전달하고, 이때 나온 에너지로 수소 이온을 기질에서 막 사이 공간으로 퍼낸다. 전자는 마지막에 산소에 전달되어 물이 생긴다">
+    <defs><marker id="et-y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#f08c00"/></marker>
+      <marker id="et-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e03131"/></marker></defs>
+    <g id="et-g"></g>
+    <g data-step="1">
+      <text x="110" y="262" font-size="21" font-weight="900" fill="#1c7ed6" text-anchor="middle">NADH</text>
+      <text x="470" y="262" font-size="21" font-weight="900" fill="#1c7ed6" text-anchor="middle">FADH₂</text>
+      <polyline points="140,240 215,165 520,165 780,165 850,225" fill="none" stroke="#f08c00" stroke-width="6" stroke-dasharray="14 8" marker-end="url(#et-y)"/>
+      <line x1="470" y1="240" x2="505" y2="180" stroke="#f08c00" stroke-width="5" stroke-dasharray="10 6" marker-end="url(#et-y)"/>
+      <text x="380" y="190" font-size="20" font-weight="900" fill="#e67700">e⁻</text><text x="650" y="190" font-size="20" font-weight="900" fill="#e67700">e⁻</text>
+      <g id="et-h"></g>
+    </g>
+    <g data-step="2"><rect x="860" y="215" width="270" height="56" rx="14" fill="#fff" stroke="#1c7ed6" stroke-width="3"/>
+      <text x="995" y="252" font-size="22" font-weight="900" fill="#161b28" text-anchor="middle">½ <tspan fill="#c92a2a">O₂</tspan> + 2H⁺ → H₂O</text></g>
+    <text x="1395" y="20" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모식도</text>
+  </svg>
+  <p class="big" data-step="1">NADH · FADH₂의 전자가 전자 운반체를 따라 이동하며 H⁺를 막 사이 공간으로 퍼낸다</p>
+  <p class="big" data-step="2">전자를 마지막으로 받는 물질(최종 전자 수용체) → <b class="blank" data-n="9" data-step="2">산소</b> → H⁺와 결합해 물이 된다</p>
+  <p class="big" data-step="3">⚠ 산소가 없으면 전자가 빠져나가지 못해 전자 전달이 멈춘다</p>
+  <aside class="script">
+    <p>지금까지 모은 NADH와 FADH₂는 전자를 실은 배달차입니다. 배달 장소가 내막의 전자 전달계예요.</p>
+    <p data-at="1">전자는 높은 에너지에서 낮은 에너지 쪽으로 운반체를 차례로 건너갑니다. 계단을 내려오며 나온 에너지로 운반체가 수소 이온을 막 사이 공간으로 퍼 올려요.</p>
+    <p data-at="2">빈칸 9번, 산소. 마지막에 전자를 받는 것은 산소이고, 산소는 수소 이온과 결합해 물이 됩니다. 첫 추리의 답이 여기 있어요.</p>
+    <p data-at="3">산소가 없으면 전자가 갈 곳이 없어 줄이 막힙니다. 우리가 숨을 쉬어야 하는 진짜 까닭입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 화학 삼투 -->
+<section class="slide soft" id="s-chem" data-title="ATP 합성 효소와 화학 삼투" data-part="③ 전자 전달계와 ATP 합성">
+  <p class="kicker">③ 전자 전달계와 ATP 합성 · 댐에 고인 물이 터빈을 돌리듯</p>
+  <h2>H⁺가 돌아오는 힘으로 ATP를 만든다</h2>
+  <svg viewBox="0 0 1400 290" width="1400" height="290" aria-label="막 사이 공간에 수소 이온이 많이 쌓여 농도 기울기가 생기고, 수소 이온이 내막의 ATP 합성 효소를 통해 기질로 흘러 들어오면서 ADP와 무기 인산으로 ATP가 합성된다">
+    <defs><marker id="ch-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e03131"/></marker></defs>
+    <g id="ch-g"></g>
+    <g data-step="2"><line x1="700" y1="30" x2="700" y2="196" stroke="#e03131" stroke-width="7" marker-end="url(#ch-r)"/>
+      <text x="760" y="262" font-size="23" font-weight="900" fill="#161b28">ADP + Pᵢ → <tspan fill="#2b8a3e">ATP</tspan></text>
+      <text x="740" y="52" font-size="19" font-weight="900" fill="#c92a2a">H⁺가 농도 기울기를 따라 이동</text></g>
+    <g font-size="21" font-weight="900"><text x="20" y="40" fill="#c92a2a">막 사이 공간 · H⁺ 많음</text><text x="20" y="280" fill="#1864ab">기질 · H⁺ 적음</text></g>
+    <text x="1395" y="20" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모식도</text>
+  </svg>
+  <p class="big" data-step="1">전자 전달계가 H⁺를 퍼낸 결과: 막 사이 공간의 H⁺ 농도 &gt; 기질의 H⁺ 농도 (H⁺ 농도 기울기)</p>
+  <p class="big" data-step="2">H⁺가 기울기를 따라 기질로 돌아오는 통로이자 ATP를 만드는 효소 → <b class="blank" data-n="10" data-step="2">ATP 합성 효소</b></p>
+  <p class="big" data-step="3">막을 사이에 둔 H⁺ 농도 기울기를 이용해 ATP를 합성하는 방식 → <b class="blank" data-n="11" data-step="3">화학 삼투</b></p>
+  <aside class="script">
+    <p>전자 전달계가 수소 이온을 계속 퍼내면 막 사이 공간에 수소 이온이 가득 쌓입니다. 댐에 물이 고인 것과 같아요.</p>
+    <p data-at="1">내막은 수소 이온을 그냥 통과시키지 않으므로 농도 차이가 유지됩니다.</p>
+    <p data-at="2">빈칸 10번, ATP 합성 효소. 수소 이온이 지나갈 수 있는 유일한 통로입니다. 수소 이온이 흘러 들어오면 효소의 일부가 터빈처럼 돌면서 ADP와 무기 인산을 붙여 ATP를 만듭니다.</p>
+    <p data-at="3">빈칸 11번, 화학 삼투. 전자 전달과 ATP 합성이 수소 이온 농도 기울기로 이어져 있다는 것이 핵심입니다. 광합성 시간에 엽록체에서도 같은 방식을 다시 만납니다.</p>
+  </aside>
+</section>
+
+<!-- 10 두 가지 인산화 -->
+<section class="slide" id="s-phos" data-title="두 가지 인산화와 ATP 수" data-part="③ 전자 전달계와 ATP 합성">
+  <p class="kicker">③ 전자 전달계와 ATP 합성 · ATP를 만드는 두 방법</p>
+  <h2>ATP는 대부분 전자 전달계에서 나온다</h2>
+  <table class="ledger cmp">
+    <tr><th style="width:20%">구분</th><th data-step="1"><b class="blank" data-n="12" data-step="1">기질 수준 인산화</b></th><th data-step="2"><b class="blank" data-n="13" data-step="2">산화적 인산화</b></th></tr>
+    <tr><td>방식</td><td data-step="1">효소가 기질의 인산기를 ADP에 직접 옮김</td><td data-step="2">전자 전달계 + 화학 삼투 → ATP 합성 효소</td></tr>
+    <tr><td>장소</td><td data-step="1">세포질(해당 과정) · 기질(TCA 회로)</td><td data-step="2">미토콘드리아 내막</td></tr>
+    <tr><td>포도당 1분자당</td><td data-step="1">해당 과정 2 + TCA 회로 2 = ATP 4</td><td data-step="2">ATP 약 28</td></tr>
+  </table>
+  <p class="big mt" data-step="3">포도당 1분자 → ATP 최대 약 32분자 · 대부분은 산화적 인산화에서 만들어진다</p>
+  <p class="small" data-step="3">NADH 1분자 ≈ ATP 2.5분자, FADH₂ 1분자 ≈ ATP 1.5분자로 셈한 값 (NADH 10 · FADH₂ 2)</p>
+  <aside class="script">
+    <p>지금까지 ATP가 만들어진 곳을 두 가지 방식으로 나눠 봅니다.</p>
+    <p data-at="1">빈칸 12번, 기질 수준 인산화. 인산기를 가진 물질에서 효소가 인산기를 바로 ADP에 넘겨 줍니다. 해당 과정과 TCA 회로에서 일어나요.</p>
+    <p data-at="2">빈칸 13번, 산화적 인산화. NADH와 FADH₂가 산화되며 내놓은 전자로 만든 수소 이온 기울기를 이용합니다.</p>
+    <p data-at="3">합하면 포도당 한 분자에서 ATP가 최대 32개쯤 나오고, 그중 28개가 산화적 인산화에서 나옵니다. 세포호흡의 ATP 대부분이 해당 과정에서 나온다는 오개념을 여기서 바로잡습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide soft" id="s-check" data-title="확인 — 산소는 어디로" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>들이마신 산소는 결국 무엇이 될까?</h2>
+  <div class="opts" style="max-width:1250px">
+    <div class="opt wrong" data-step="1">㉠ 내쉬는 이산화 탄소</div>
+    <div class="opt right" data-step="1">㉡ 물</div>
+    <div class="opt wrong" data-step="1">㉢ ATP</div>
+  </div>
+  <p class="big mt2" data-step="1">정답 ㉡ — 산소는 전자 전달계의 최종 전자 수용체로 전자와 H⁺를 받아 물이 된다</p>
+  <p class="big" data-step="1">내쉬는 CO₂의 탄소와 산소는 포도당 등 유기물에서 나온다</p>
+  <aside class="script">
+    <p>첫 추리 질문으로 돌아왔습니다. 손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉡입니다. 이산화 탄소는 피루브산 산화와 TCA 회로에서 유기물이 분해되며 나옵니다. 처음 생각이 어떻게 바뀌었는지 한 명에게 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>쪼개고, 태우고, 전자로 ATP를 만든다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>세포호흡</b>의 무대 미토콘드리아: 외막 · 내막(<b>크리스타</b>) · <b>기질</b></li>
+    <li data-k="2" data-step="2"><b>해당 과정</b>(세포질): 포도당 → <b>피루브산</b> 2 · 순생성 ATP 2</li>
+    <li data-k="3" data-step="3">피루브산 → <b>아세틸 CoA</b> → <b>TCA 회로</b>(기질): CO₂ · NADH · FADH₂</li>
+    <li data-k="4" data-step="4"><b>전자 전달계</b>(내막) · 최종 전자 수용체 <b>산소</b> · <b>ATP 합성 효소</b> · <b>화학 삼투</b> · <b>기질 수준</b> / <b>산화적 인산화</b></li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">세 단계의 장소를 손가락으로 짚으며 말하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 해당 과정이 일어나는 장소는?</p>
+      <div class="opts">
+        <div class="opt right" data-step="1">㉠ 세포질</div>
+        <div class="opt wrong" data-step="1">㉡ 미토콘드리아 기질</div>
+        <div class="opt wrong" data-step="1">㉢ 미토콘드리아 내막</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. ATP가 가장 많이 만들어지는 단계는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 해당 과정</div>
+        <div class="opt wrong" data-step="2">㉡ TCA 회로</div>
+        <div class="opt right" data-step="2">㉢ 전자 전달계</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉠. 해당 과정만 미토콘드리아 밖에서 일어납니다.</p>
+    <p data-at="2">2번은 ㉢. 산화적 인산화로 약 28분자가 만들어집니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기 · 다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>사이안화물은 왜 그렇게 위험할까?</h2>
+  <div class="cols">
+    <div class="card"><h3>전자 전달계가 막히면</h3><p>사이안화물은 전자 전달계의 마지막 단계에서 전자가 산소로 넘어가지 못하게 막는다. 오늘 배운 흐름으로 사이안화물 중독이 치명적인 까닭을 설명해 봅시다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 발효</h3><p>산소가 없으면 전자 전달계는 멈춥니다. 그래도 효모와 근육 세포는 ATP를 얻어요. 해당 과정만으로 버티는 발효를 봅니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>전자 전달이 멈추면 수소 이온 기울기가 사라지고 산화적 인산화가 멈춰 ATP가 크게 줄어든다는 흐름으로 이끕니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  (function () {
+    var ns = "http://www.w3.org/2000/svg", uid = 0;
+    function el(tag, at, txt) { var e = document.createElementNS(ns, tag); for (var k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; return e; }
+    /* 미토콘드리아 단면: 외막, 내막(주름=크리스타), 기질 */
+    function mito(g, cx, cy, rx, ry, n, sw) {
+      sw = sw || 5; var irx = rx - 18, iry = ry - 18, id = "mtc" + (uid++);
+      g.appendChild(el("ellipse", { cx: cx, cy: cy, rx: rx, ry: ry, fill: "#fff4e6", stroke: "#e8590c", "stroke-width": sw }));
+      g.appendChild(el("ellipse", { cx: cx, cy: cy, rx: irx, ry: iry, fill: "#ffc078", stroke: "#d9480f", "stroke-width": sw - 1 }));
+      var cp = el("clipPath", { id: id }); cp.appendChild(el("ellipse", { cx: cx, cy: cy, rx: irx + sw, ry: iry + sw })); g.appendChild(cp);
+      var w = Math.max(14, irx * 0.06);
+      for (var k = 0; k < n; k++) {
+        var x = cx - irx + (k + 1) * 2 * irx / (n + 1), d = 1.1 * iry, top = k % 2 === 0;
+        var y = top ? cy - ry - 20 : cy + iry - d, h = top ? (cy - iry + d) - y : cy + ry + 20 - y;
+        g.appendChild(el("rect", { x: x - w / 2, y: y, width: w, height: h, rx: w / 2, fill: "#fff4e6", stroke: "#d9480f", "stroke-width": sw - 1, "clip-path": "url(#" + id + ")" }));
+      }
+    }
+    mito(document.getElementById("cv-g"), 800, 200, 430, 150, 9, 6);
+    mito(document.getElementById("mt-g"), 480, 150, 380, 130, 7, 5);
+    /* 탄소 동그라미 */
+    function cs(g, pts, fill, stroke) { pts.forEach(function (p) { g.appendChild(el("circle", { cx: p[0], cy: p[1], r: 16, fill: fill, stroke: stroke, "stroke-width": 3 })); g.appendChild(el("text", { x: p[0], y: p[1] + 6, "font-size": 16, "font-weight": 900, fill: "#161b28", "text-anchor": "middle" }, "C")); }); }
+    var gl = document.getElementById("gl-g"), hex = [];
+    for (var i = 0; i < 6; i++) { var a = Math.PI / 6 + i * Math.PI / 3; hex.push([200 + 52 * Math.cos(a), 130 + 52 * Math.sin(a)]); }
+    cs(gl, hex, "#ffec99", "#f08c00");
+    cs(gl, [[530, 95], [570, 95], [610, 95], [530, 165], [570, 165], [610, 165]], "#ffec99", "#f08c00");
+    var py = el("g", { "data-step": 1 }); gl.appendChild(py);
+    cs(py, [[920, 95], [960, 95], [1000, 95], [920, 165], [960, 165], [1000, 165]], "#b2f2bb", "#2b8a3e");
+    var tc = document.getElementById("tc-g");
+    cs(tc, [[90, 100], [130, 100], [170, 100]], "#b2f2bb", "#2b8a3e");
+    var ac = el("g", { "data-step": 1 }); tc.appendChild(ac);
+    cs(ac, [[370, 100], [410, 100]], "#ffd8a8", "#e8590c");
+    ac.appendChild(el("rect", { x: 432, y: 84, width: 58, height: 32, rx: 10, fill: "#d0bfff", stroke: "#5f3dc4", "stroke-width": 3 }));
+    ac.appendChild(el("text", { x: 461, y: 107, "font-size": 16, "font-weight": 900, fill: "#161b28", "text-anchor": "middle" }, "CoA"));
+    /* 내막 띠 */
+    function membrane(g) {
+      g.appendChild(el("rect", { x: 40, y: 120, width: 1320, height: 80, fill: "#ffd8a8" }));
+      g.appendChild(el("line", { x1: 40, y1: 120, x2: 1360, y2: 120, stroke: "#e8590c", "stroke-width": 4 }));
+      g.appendChild(el("line", { x1: 40, y1: 200, x2: 1360, y2: 200, stroke: "#e8590c", "stroke-width": 4 }));
+      g.appendChild(el("text", { x: 1350, y: 168, "font-size": 20, "font-weight": 900, fill: "#d9480f", "text-anchor": "end" }, "내막"));
+    }
+    var et = document.getElementById("et-g"); membrane(et);
+    et.appendChild(el("text", { x: 20, y: 40, "font-size": 21, "font-weight": 900, fill: "#c92a2a" }, "막 사이 공간"));
+    et.appendChild(el("text", { x: 1260, y: 280, "font-size": 21, "font-weight": 900, fill: "#1864ab" }, "기질"));
+    [250, 520, 780].forEach(function (x) { et.appendChild(el("rect", { x: x - 50, y: 100, width: 100, height: 120, rx: 22, fill: "#b197fc", stroke: "#5f3dc4", "stroke-width": 4 })); });
+    et.appendChild(el("text", { x: 520, y: 92, "font-size": 18, "font-weight": 900, fill: "#5f3dc4", "text-anchor": "middle" }, "전자 운반체"));
+    var eh = document.getElementById("et-h");
+    [250, 780].forEach(function (x) {
+      eh.appendChild(el("line", { x1: x + 75, y1: 250, x2: x + 75, y2: 55, stroke: "#e03131", "stroke-width": 4, "marker-end": "url(#et-r)" }));
+      eh.appendChild(el("text", { x: x + 95, y: 268, "font-size": 19, "font-weight": 900, fill: "#e03131" }, "H⁺"));
+      eh.appendChild(el("text", { x: x + 95, y: 62, "font-size": 19, "font-weight": 900, fill: "#e03131" }, "H⁺"));
+    });
+    eh.appendChild(el("line", { x1: 595, y1: 250, x2: 595, y2: 55, stroke: "#e03131", "stroke-width": 4, "marker-end": "url(#et-r)" }));
+    eh.appendChild(el("text", { x: 612, y: 62, "font-size": 19, "font-weight": 900, fill: "#e03131" }, "H⁺"));
+    var ch = document.getElementById("ch-g"); membrane(ch);
+    [[150, 75], [230, 95], [320, 70], [400, 98], [480, 72], [560, 92], [860, 80], [940, 100], [1020, 74], [1100, 96], [1180, 78], [1260, 98], [300, 104], [1000, 104]].forEach(function (p) {
+      ch.appendChild(el("text", { x: p[0], y: p[1], "font-size": 20, "font-weight": 900, fill: "#e03131", "text-anchor": "middle" }, "H⁺"));
+    });
+    [[300, 250], [1050, 245]].forEach(function (p) { ch.appendChild(el("text", { x: p[0], y: p[1], "font-size": 20, "font-weight": 900, fill: "#e03131", "text-anchor": "middle" }, "H⁺")); });
+    var syn = el("g", { "data-step": 2 }); ch.appendChild(syn);
+    syn.appendChild(el("rect", { x: 664, y: 106, width: 72, height: 108, rx: 16, fill: "#96f2d7", stroke: "#087f5b", "stroke-width": 4 }));
+    syn.appendChild(el("rect", { x: 690, y: 212, width: 20, height: 18, fill: "#087f5b" }));
+    syn.appendChild(el("circle", { cx: 700, cy: 252, r: 30, fill: "#96f2d7", stroke: "#087f5b", "stroke-width": 4 }));
+    syn.appendChild(el("text", { x: 640, y: 170, "font-size": 19, "font-weight": 900, fill: "#087f5b", "text-anchor": "end" }, "ATP 합성 효소"));
+  })();
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
