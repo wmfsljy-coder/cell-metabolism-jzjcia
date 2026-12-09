@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 세포의 구조와 기능 (세포와 물질대사 Ⅰ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .f3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; margin-top: 14px; }
+  .f2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 14px; }
+  .f3 .bk, .f2 .bk { background: #fff; border-radius: 20px; padding: 14px 22px; border-top: 10px solid var(--line); }
+  .f3 .bk h3, .f2 .bk h3 { font-size: 30px; margin: 0 0 4px; }
+  .f3 .bk p, .f2 .bk p { font-size: 24px; line-height: 1.42; margin: 0 0 4px; }
+  .c1 { border-top-color: var(--green) !important; } .c2 { border-top-color: var(--orange) !important; } .c3 { border-top-color: var(--violet) !important; } .c4 { border-top-color: var(--blue, #1c7ed6) !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #s-quiz .opt, #s-check .opt, #s-hook .opt { font-size: 27px; padding: 14px 22px; }
+  table.ledger.cmp { font-size: 26px; }
+  table.ledger.cmp td, table.ledger.cmp th { padding: 10px 14px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="세포 안에 핵, 소포체, 골지체, 미토콘드리아가 있고, 각각 본부, 작업장, 포장실, 발전소에 비유된다">
+      <ellipse cx="800" cy="200" rx="430" ry="175" fill="#1b2a3f" stroke="#74c0fc" stroke-width="6"/>
+      <circle cx="640" cy="200" r="80" fill="#3b2f63" stroke="#b197fc" stroke-width="5"/><circle cx="650" cy="190" r="24" fill="#9775fa"/>
+      <path d="M735 130 q30 15 0 35 q-30 15 0 35 q30 15 0 35 q-30 15 0 35" fill="none" stroke="#4dabf7" stroke-width="6"/>
+      <g fill="none" stroke="#ffd43b" stroke-width="7" stroke-linecap="round"><path d="M930 250 q45 -26 90 0"/><path d="M930 270 q45 -26 90 0"/><path d="M930 290 q45 -26 90 0"/></g>
+      <ellipse cx="1000" cy="130" rx="60" ry="28" fill="#5c3b1e" stroke="#ff922b" stroke-width="5"/><polyline points="955,130 970,115 985,145 1000,115 1015,145 1030,115 1045,130" fill="none" stroke="#ff922b" stroke-width="4"/>
+      <g data-step="1" font-size="28" font-weight="900" fill="#ffd43b" text-anchor="middle"><text x="640" y="310">본부 · 핵</text><text x="790" y="110">작업장 · 소포체</text><text x="975" y="335">포장실 · 골지체</text><text x="1010" y="192">발전소 · 미토콘드리아</text></g>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">세포와 물질대사 · Ⅰ 세포 · 02</p>
+    <h1>세포의 구조와 기능</h1>
+    <p class="sub" data-step="1">세포는 부서마다 맡은 일이 다른 작은 공장이다</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에 세포를 이루는 물질을 배웠습니다. 오늘은 그 물질을 만들고 쓰는 세포 속 작은 기관들, 세포소기관을 봅니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">세포를 공장에 비유해 봅시다. 핵은 설계도를 가진 본부, 소포체는 작업장, 골지체는 포장실, 미토콘드리아는 발전소입니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="원핵세포와 리보솜" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>핵이 없는 세균, 단백질은 어디서 만들까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>대장균 같은 세균은 핵막이 없는 원핵세포다.</p>
+      <p class="mt">그런데 세균도 살아가려면 효소 같은 단백질을 만들어야 한다.</p>
+      <p class="small mt">원핵세포에는 단백질을 만드는 리보솜이 있을까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 핵이 없으니 리보솜도 없다</div>
+        <div class="opt">㉡ 리보솜이 있지만 크기가 작다</div>
+        <div class="opt">㉢ 리보솜 대신 골지체가 단백질을 만든다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 오늘 수업 속에서 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 질문입니다. 핵이 없는 세균에도 리보솜이 있을까요?</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 핵이 없으면 다른 소기관도 없을 것이라는 ㉠을 고르는 학생이 많아요. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>핵 · 리보솜</b><span>설계도를 지키고, 단백질을 만든다</span></div>
+    <div class="card"><b>소포체 · 골지체</b><span>만든 단백질을 나르고 포장한다</span></div>
+    <div class="card"><b>에너지 전환</b><span>미토콘드리아와 엽록체</span></div>
+    <div class="card"><b>원핵 · 진핵세포</b><span>핵막이 있느냐 없느냐</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 동물·식물 세포 -->
+<section class="slide" id="s-cells" data-title="동물 세포와 식물 세포" data-part="① 세포의 생김새">
+  <p class="kicker">① 세포의 생김새 · 두 세포 나란히 보기</p>
+  <h2>식물 세포에만 있는 것은?</h2>
+  <svg viewBox="0 0 1400 345" width="1400" height="345" aria-label="왼쪽 동물 세포에는 핵, 소포체, 골지체, 미토콘드리아, 리소좀, 중심체가 있고, 오른쪽 식물 세포에는 세포벽, 큰 액포, 엽록체가 더 있다">
+    <ellipse cx="360" cy="170" rx="250" ry="140" fill="#fff4e6" stroke="#e8590c" stroke-width="4"/>
+    <circle cx="310" cy="165" r="55" fill="#e5dbff" stroke="#5f3dc4" stroke-width="4"/><circle cx="318" cy="150" r="16" fill="#9775fa"/>
+    <path d="M378 112 q22 12 0 26 q-22 12 0 26 q22 12 0 26 q-22 12 0 26" fill="none" stroke="#4dabf7" stroke-width="4"/>
+    <g fill="#1864ab"><circle cx="372" cy="118" r="3.5"/><circle cx="388" cy="132" r="3.5"/><circle cx="372" cy="146" r="3.5"/><circle cx="388" cy="160" r="3.5"/><circle cx="372" cy="172" r="3.5"/></g>
+    <g fill="none" stroke="#e67700" stroke-width="5" stroke-linecap="round"><path d="M450 200 q30 -18 60 0"/><path d="M450 214 q30 -18 60 0"/><path d="M450 228 q30 -18 60 0"/></g>
+    <ellipse cx="180" cy="110" rx="40" ry="18" fill="#ffd8a8" stroke="#d9480f" stroke-width="3"/><polyline points="148,110 158,100 168,120 178,100 188,120 198,100 210,110" fill="none" stroke="#d9480f" stroke-width="2.5"/>
+    <ellipse cx="200" cy="240" rx="40" ry="18" fill="#ffd8a8" stroke="#d9480f" stroke-width="3"/><polyline points="168,240 178,230 188,250 198,230 208,250 218,230 230,240" fill="none" stroke="#d9480f" stroke-width="2.5"/>
+    <circle cx="470" cy="120" r="13" fill="#ffc9c9" stroke="#e03131" stroke-width="3"/><circle cx="498" cy="138" r="10" fill="#ffc9c9" stroke="#e03131" stroke-width="3"/>
+    <g fill="#495057"><rect x="330" y="258" width="24" height="9" rx="3"/><rect x="360" y="250" width="9" height="24" rx="3"/></g>
+    <g font-size="19" font-weight="900" text-anchor="middle"><text x="310" y="200" fill="#5f3dc4">핵</text><text x="180" y="148" fill="#d9480f">미토콘드리아</text><text x="420" y="100" fill="#1864ab">소포체</text>
+      <text x="480" y="252" fill="#e67700">골지체</text><text x="530" y="118" fill="#c92a2a">리소좀</text><text x="400" y="290" fill="#495057">중심체</text></g>
+    <text x="360" y="338" font-size="26" font-weight="900" fill="#161b28" text-anchor="middle">동물 세포</text>
+    <rect x="760" y="25" width="560" height="282" rx="24" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="10"/>
+    <rect x="774" y="39" width="532" height="254" rx="16" fill="#f4fce3" stroke="#94d82d" stroke-width="3"/>
+    <rect x="940" y="66" width="290" height="190" rx="40" fill="#d0ebff" stroke="#74c0fc" stroke-width="3"/>
+    <circle cx="855" cy="110" r="42" fill="#e5dbff" stroke="#5f3dc4" stroke-width="4"/><circle cx="862" cy="100" r="13" fill="#9775fa"/>
+    <g fill="#8ce99a" stroke="#2b8a3e" stroke-width="3"><ellipse cx="855" cy="225" rx="36" ry="18"/><ellipse cx="1268" cy="110" rx="28" ry="15"/><ellipse cx="1268" cy="230" rx="28" ry="15"/></g>
+    <g stroke="#2b8a3e" stroke-width="2.5"><path d="M833 225 h44 M840 217 h30 M840 233 h30"/></g>
+    <ellipse cx="1020" cy="276" rx="34" ry="12" fill="#ffd8a8" stroke="#d9480f" stroke-width="3"/>
+    <g font-size="19" font-weight="900" text-anchor="middle"><text x="855" y="160" fill="#5f3dc4">핵</text><text x="855" y="262" fill="#2b8a3e">엽록체</text></g>
+    <g data-step="1"><text x="1333" y="172" font-size="20" font-weight="900" fill="#2b8a3e">세포벽</text></g>
+    <g data-step="2"><text x="1085" y="168" font-size="26" font-weight="900" fill="#1864ab" text-anchor="middle">액포</text></g>
+    <text x="1040" y="338" font-size="26" font-weight="900" fill="#161b28" text-anchor="middle">식물 세포</text>
+  </svg>
+  <p class="big" data-step="1">식물 세포의 바깥을 감싸 모양을 지탱하는 셀룰로스 틀 → <b class="blank" data-n="1" data-step="1">세포벽</b></p>
+  <p class="big" data-step="2">물 · 색소 · 노폐물을 저장하는 큰 주머니 (성숙한 식물 세포에서 크다) → <b class="blank" data-n="2" data-step="2">액포</b></p>
+  <p class="big" data-step="3">⚠ 동물 세포에는 세포벽이 없다 · 식물 세포에는 엽록체도 있다 · 중심체는 동물 세포에서 뚜렷하다</p>
+  <aside class="script">
+    <p>동물 세포와 식물 세포를 나란히 놓았습니다. 핵, 소포체, 골지체, 미토콘드리아는 둘 다 가지고 있어요.</p>
+    <p data-at="1">빈칸 1번, 세포벽. 식물 세포의 세포막 바깥을 셀룰로스 벽이 감쌉니다. 지난 시간 셀룰로스와 연결합니다.</p>
+    <p data-at="2">빈칸 2번, 액포. 식물 세포에는 물과 색소, 노폐물을 담는 큰 액포가 있어 세포 부피의 대부분을 차지하기도 합니다.</p>
+    <p data-at="3">동물 세포에도 세포벽이 있다고 생각하는 학생이 있습니다. 동물 세포의 가장 바깥은 세포막이라는 점을 분명히 짚습니다.</p>
+  </aside>
+</section>
+
+<!-- 5 핵·리보솜 -->
+<section class="slide" id="s-nucleus" data-title="핵과 리보솜" data-part="② 단백질을 만드는 소기관">
+  <p class="kicker">② 단백질을 만드는 소기관 · 설계도와 작업대</p>
+  <h2>설계도는 핵에, 만드는 곳은 리보솜</h2>
+  <div class="f2">
+    <div class="bk c3" data-step="1">
+      <svg viewBox="0 0 560 200" width="100%" height="200" aria-label="2중막에 구멍(핵공)이 난 핵. 안에 인과 염색질이 있다">
+        <circle cx="200" cy="100" r="90" fill="none" stroke="#5f3dc4" stroke-width="5" stroke-dasharray="64 10"/>
+        <circle cx="200" cy="100" r="80" fill="#f3f0ff" stroke="#5f3dc4" stroke-width="3" stroke-dasharray="56 10"/>
+        <circle cx="215" cy="85" r="24" fill="#9775fa"/>
+        <path d="M150 120 q15 -20 30 0 t30 0 t30 0 M160 145 q12 -15 25 0 t25 0 t25 0" fill="none" stroke="#7048e8" stroke-width="3"/>
+        <g font-size="20" font-weight="900" fill="#5f3dc4"><text x="310" y="50">핵막(2중막)</text><text x="310" y="85">핵공 (막의 구멍)</text><text x="310" y="120">인</text><text x="310" y="155">염색질 (DNA + 단백질)</text></g>
+      </svg>
+      <h3><b class="blank" data-n="3" data-step="1">핵</b></h3><p>DNA를 저장하고 유전자 발현을 조절해 세포 활동을 지휘한다</p>
+    </div>
+    <div class="bk c2" data-step="2">
+      <svg viewBox="0 0 560 200" width="100%" height="200" aria-label="큰 단위체와 작은 단위체로 된 리보솜이 mRNA를 따라 움직이며 아미노산 사슬을 만든다">
+        <path d="M30 150 H530" stroke="#1c7ed6" stroke-width="5"/>
+        <ellipse cx="260" cy="105" rx="80" ry="50" fill="#ffd8a8" stroke="#d9480f" stroke-width="4"/><ellipse cx="260" cy="160" rx="60" ry="22" fill="#ffe8cc" stroke="#d9480f" stroke-width="4"/>
+        <g fill="#b197fc" stroke="#5f3dc4" stroke-width="2"><circle cx="260" cy="45" r="11"/><circle cx="276" cy="27" r="11"/><circle cx="298" cy="20" r="11"/><circle cx="320" cy="26" r="11"/></g>
+        <g font-size="20" font-weight="900"><text x="360" y="100" fill="#d9480f">큰 단위체</text><text x="340" y="190" fill="#d9480f">작은 단위체</text><text x="340" y="30" fill="#5f3dc4">아미노산 사슬</text><text x="30" y="140" fill="#1864ab">mRNA</text></g>
+      </svg>
+      <h3><b class="blank" data-n="4" data-step="2">리보솜</b></h3><p>막이 없는 알갱이 · 단백질 합성 · 세포질에 떠 있거나 소포체에 붙어 있다</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>단백질을 만드는 데 꼭 필요한 두 소기관입니다.</p>
+    <p data-at="1">빈칸 3번, 핵. 핵막은 두 겹이고 핵공이라는 구멍으로 물질이 드나듭니다. 안에는 DNA가 단백질과 함께 염색질로 들어 있고, 인에서는 리보솜을 이루는 성분이 만들어집니다. DNA의 유전 정보로 어떤 단백질을 만들지 조절해요.</p>
+    <p data-at="2">빈칸 4번, 리보솜. 막이 없는 작은 알갱이로, 큰 단위체와 작은 단위체로 되어 있습니다. 핵에서 나온 유전 정보에 따라 아미노산을 이어 단백질을 만듭니다.</p>
+  </aside>
+</section>
+
+<!-- 6 소포체·골지체·리소좀 -->
+<section class="slide" id="s-membrane" data-title="소포체, 골지체, 리소좀" data-part="② 단백질을 만드는 소기관">
+  <p class="kicker">② 단백질을 만드는 소기관 · 나르고, 포장하고, 분해하고</p>
+  <h2>막으로 된 주머니들이 일을 나눈다</h2>
+  <div class="f3">
+    <div class="bk c4" data-step="1"><svg viewBox="0 0 380 150" width="100%" height="150" aria-label="리보솜이 붙은 거친면 소포체와 리보솜이 없는 매끈면 소포체">
+        <path d="M20 40 H170 q20 0 20 18 q0 18 -20 18 H40 q-20 0 -20 18 q0 18 20 18 H170" fill="none" stroke="#1c7ed6" stroke-width="6"/>
+        <g fill="#1864ab"><circle cx="40" cy="32" r="5"/><circle cx="70" cy="32" r="5"/><circle cx="100" cy="32" r="5"/><circle cx="130" cy="32" r="5"/><circle cx="160" cy="32" r="5"/><circle cx="60" cy="68" r="5"/><circle cx="100" cy="68" r="5"/><circle cx="140" cy="68" r="5"/></g>
+        <path d="M230 50 q25 -25 50 0 t50 0 M230 90 q25 -25 50 0 t50 0" fill="none" stroke="#74c0fc" stroke-width="6"/>
+        <g font-size="18" font-weight="900" fill="#1864ab" text-anchor="middle"><text x="100" y="140">거친면</text><text x="280" y="140">매끈면</text></g></svg>
+      <h3><b class="blank" data-n="5" data-step="1">소포체</b></h3><p>핵막과 이어진 막 · 거친면(리보솜 붙음): 단백질 운반 · 매끈면: 지질 합성, 해독</p></div>
+    <div class="bk c2" data-step="2"><svg viewBox="0 0 380 150" width="100%" height="150" aria-label="납작한 주머니가 여러 겹 쌓인 골지체와 떨어져 나가는 작은 주머니">
+        <g fill="none" stroke="#e67700" stroke-width="8" stroke-linecap="round"><path d="M110 50 q80 -30 160 0"/><path d="M100 72 q90 -30 180 0"/><path d="M100 94 q90 -30 180 0"/><path d="M110 116 q80 -30 160 0"/></g>
+        <g fill="#ffe066" stroke="#e67700" stroke-width="3"><circle cx="300" cy="50" r="11"/><circle cx="325" cy="80" r="9"/><circle cx="75" cy="105" r="10"/></g></svg>
+      <h3><b class="blank" data-n="6" data-step="2">골지체</b></h3><p>납작한 주머니가 겹친 구조 · 단백질을 가공 · 포장해 내보낸다 · 리소좀을 만든다</p></div>
+    <div class="bk c3" data-step="3"><svg viewBox="0 0 380 150" width="100%" height="150" aria-label="가수 분해 효소가 든 막 주머니인 리소좀">
+        <circle cx="190" cy="66" r="56" fill="#fff5f5" stroke="#e03131" stroke-width="5"/>
+        <g fill="#ff8787"><circle cx="165" cy="55" r="7"/><circle cx="205" cy="50" r="7"/><circle cx="215" cy="90" r="7"/><circle cx="170" cy="100" r="7"/><circle cx="190" cy="75" r="7"/><circle cx="230" cy="65" r="7"/></g>
+        <text x="190" y="144" font-size="18" font-weight="900" fill="#c92a2a" text-anchor="middle">● 가수 분해 효소</text></svg>
+      <h3><b class="blank" data-n="7" data-step="3">리소좀</b></h3><p>가수 분해 효소가 든 주머니 · 세포 안으로 들어온 물질, 낡은 소기관을 분해한다</p></div>
+  </div>
+  <aside class="script">
+    <p>리보솜에서 만든 단백질은 막으로 된 주머니들을 거쳐 갑니다.</p>
+    <p data-at="1">빈칸 5번, 소포체. 핵막과 이어진 막 구조입니다. 리보솜이 붙은 거친면 소포체는 단백질을 받아 운반하고, 리보솜이 없는 매끈면 소포체는 지질을 합성하고 해로운 물질을 해독합니다.</p>
+    <p data-at="2">빈칸 6번, 골지체. 소포체에서 온 단백질을 다듬고 포장해 필요한 곳으로 보냅니다. 공장의 포장실이에요.</p>
+    <p data-at="3">빈칸 7번, 리소좀. 골지체에서 떨어져 나온 주머니로, 가수 분해 효소가 들어 있어 세포 안에서 소화를 맡습니다.</p>
+  </aside>
+</section>
+
+<!-- 7 분비 경로 -->
+<section class="slide soft" id="s-path" data-title="분비 단백질의 이동" data-part="③ 소기관의 협력">
+  <p class="kicker">③ 소기관의 협력 · 단백질의 이동을 추적하라</p>
+  <h2>표시를 단 아미노산은 어디로 갈까?</h2>
+  <svg viewBox="0 0 1400 335" width="1400" height="335" aria-label="리보솜, 거친면 소포체, 골지체, 분비 소포, 세포막의 순서로 이어지는 화살표와, 시간에 따라 거친면 소포체, 골지체, 분비 소포 순서로 방사능이 커졌다가 줄어드는 그래프">
+    <defs><marker id="pa-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <g id="pa-flow"></g>
+    <g data-step="1">
+      <path d="M200 300 H1220 M200 300 V120" stroke="#495057" stroke-width="4" fill="none"/>
+      <text x="1225" y="326" font-size="20" font-weight="800" fill="#495057" text-anchor="end">시간 →</text>
+      <text x="190" y="135" font-size="20" font-weight="800" fill="#495057" text-anchor="end">방사능</text><text x="190" y="160" font-size="20" font-weight="800" fill="#495057" text-anchor="end">양</text>
+      <g id="pa-curves"></g>
+    </g>
+    <text x="1395" y="130" font-size="18" fill="#7b8598" text-anchor="end">⚠ 경향만 나타낸 그래프</text>
+  </svg>
+  <p class="big" data-step="1">방사성 동위 원소로 표시한 아미노산을 넣고 시간에 따라 위치를 추적하는 방법 → <b class="blank" data-n="8" data-step="1">자기 방사법</b></p>
+  <p class="big" data-step="2">분비 단백질: 리보솜 → 거친면 소포체 → 골지체 → 분비 소포 → 세포막 → 밖</p>
+  <aside class="script">
+    <p>이자 세포가 소화 효소를 분비하듯, 세포 밖으로 내보내는 단백질은 어떤 길로 갈까요? 위 화살표가 그 길입니다.</p>
+    <p data-at="1">빈칸 8번, 자기 방사법. 방사성 동위 원소를 단 아미노산을 잠깐 넣어 주고, 시간이 지나며 방사능이 어디에서 나타나는지 봅니다. 먼저 거친면 소포체, 다음 골지체, 마지막에 분비 소포에서 많아져요.</p>
+    <p data-at="2">그래서 분비 단백질은 리보솜에서 만들어져 거친면 소포체, 골지체, 분비 소포를 거쳐 세포막과 합쳐지며 밖으로 나갑니다. 소기관들이 따로 일하는 것이 아니라 이어서 협력한다는 점을 강조합니다.</p>
+  </aside>
+</section>
+
+<!-- 8 미토콘드리아·엽록체 -->
+<section class="slide" id="s-energy" data-title="미토콘드리아와 엽록체" data-part="④ 에너지 전환">
+  <p class="kicker">④ 에너지 전환 · 발전소 두 곳</p>
+  <h2>에너지를 바꾸는 두 겹의 막</h2>
+  <div class="f2">
+    <div class="bk c2" data-step="1">
+      <svg viewBox="0 0 560 190" width="100%" height="190" aria-label="바깥 막과 주름진 안쪽 막을 가진 미토콘드리아">
+        <ellipse cx="230" cy="95" rx="190" ry="80" fill="#fff4e6" stroke="#d9480f" stroke-width="5"/>
+        <path d="M70 95 L95 40 L120 150 L150 35 L180 155 L210 32 L240 158 L270 32 L300 155 L330 35 L360 150 L385 95" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round"/>
+        <g font-size="19" font-weight="900" fill="#d9480f"><text x="430" y="60">2중막</text><text x="430" y="100">안쪽 막 주름</text><text x="430" y="125">(크리스타)</text></g>
+      </svg>
+      <h3><b class="blank" data-n="9" data-step="1">미토콘드리아</b></h3><p>세포 호흡 · 유기물의 화학 에너지 → 생명 활동에 쓰는 ATP</p>
+    </div>
+    <div class="bk c1" data-step="2">
+      <svg viewBox="0 0 560 190" width="100%" height="190" aria-label="2중막 안에 납작한 틸라코이드가 동전처럼 쌓인 그라나가 있는 엽록체">
+        <ellipse cx="230" cy="95" rx="190" ry="80" fill="#ebfbee" stroke="#2b8a3e" stroke-width="5"/>
+        <g id="gr-g"></g>
+        <g font-size="19" font-weight="900" fill="#2b8a3e"><text x="430" y="60">2중막</text><text x="430" y="100">그라나</text><text x="430" y="125">(틸라코이드 더미)</text></g>
+      </svg>
+      <h3><b class="blank" data-n="10" data-step="2">엽록체</b></h3><p>광합성 · 빛에너지 → 화학 에너지(포도당) · 식물과 조류의 세포에 있다</p>
+    </div>
+  </div>
+  <p class="big mt" data-step="3">둘 다 2중막이며 자체 DNA와 리보솜을 가지고 있어 스스로 복제할 수 있다</p>
+  <aside class="script">
+    <p>에너지를 다른 형태로 바꾸는 두 소기관입니다.</p>
+    <p data-at="1">빈칸 9번, 미토콘드리아. 안쪽 막이 주름져 넓어진 곳에서 세포 호흡이 일어나 ATP가 만들어집니다. 운동을 많이 하는 근육 세포에 많아요.</p>
+    <p data-at="2">빈칸 10번, 엽록체. 틸라코이드가 쌓인 그라나에서 빛을 흡수하고, 광합성으로 포도당을 만듭니다.</p>
+    <p data-at="3">두 소기관은 모두 두 겹의 막을 가지고, 자기 DNA와 리보솜이 있어 스스로 분열해 늘어납니다. 2단원 물질대사에서 자세히 다룹니다.</p>
+  </aside>
+</section>
+
+<!-- 9 세포 분획법 -->
+<section class="slide" id="s-frac" data-title="세포 분획법" data-part="⑤ 연구 방법">
+  <p class="kicker">⑤ 연구 방법 · 소기관을 따로 모으기</p>
+  <h2>빨리 돌릴수록 작은 것까지 가라앉는다</h2>
+  <svg viewBox="0 0 1400 320" width="1400" height="320" aria-label="세포 파쇄액을 점점 빠르게 원심 분리하면 핵, 미토콘드리아, 소포체 조각, 리보솜 순서로 가라앉는다">
+    <defs><marker id="fr-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <g id="fr-g"></g><g id="fr-lab" data-step="2"></g>
+    <text x="1395" y="316" font-size="18" fill="#7b8598" text-anchor="end">⚠ 순서만 나타낸 모식도</text>
+  </svg>
+  <p class="big" data-step="1">세포를 부순 뒤 원심 분리 속도를 점점 높여 세포소기관을 나누는 방법 → <b class="blank" data-n="11" data-step="1">세포 분획법</b></p>
+  <p class="big" data-step="2">크고 무거운 것부터: 핵 → 미토콘드리아(식물은 엽록체 먼저) → 막 조각 → 리보솜</p>
+  <p class="big" data-step="3">그 밖의 방법: 전자 현미경(미세 구조 관찰) · 자기 방사법(물질 이동 추적)</p>
+  <aside class="script">
+    <p>소기관의 기능을 알려면 그 소기관만 따로 모아 실험해야 합니다.</p>
+    <p data-at="1">빈칸 11번, 세포 분획법. 세포를 갈아 부순 액을 원심 분리기에 넣고, 위에 뜬 액을 옮겨 가며 점점 빠르게 돌립니다.</p>
+    <p data-at="2">크고 무거운 핵이 가장 먼저 가라앉고, 다음 미토콘드리아, 그다음 소포체 같은 막 조각, 가장 빠르게 돌려야 작은 리보솜이 가라앉습니다.</p>
+    <p data-at="3">전자 현미경으로는 미세한 구조를 보고, 앞에서 본 자기 방사법으로는 물질이 이동하는 길을 추적합니다. 세 방법을 함께 써서 소기관의 구조와 기능을 밝혔어요.</p>
+  </aside>
+</section>
+
+<!-- 10 원핵·진핵 -->
+<section class="slide soft" id="s-pro" data-title="원핵세포와 진핵세포" data-part="⑥ 원핵세포와 진핵세포">
+  <p class="kicker">⑥ 원핵세포와 진핵세포 · 핵막이 가른다</p>
+  <h2>세균에게 없는 것, 있는 것</h2>
+  <svg viewBox="0 0 1400 130" width="1400" height="130" aria-label="작은 막대 모양의 원핵세포에는 세포벽, 세포막, 세포질에 놓인 DNA, 리보솜이 있다">
+    <rect x="80" y="20" width="330" height="96" rx="48" fill="#ebfbee" stroke="#2b8a3e" stroke-width="7"/><rect x="92" y="32" width="306" height="72" rx="36" fill="#fff" stroke="#94d82d" stroke-width="3"/>
+    <path d="M170 68 c20 -30 60 30 90 0 s60 -30 80 0 s-60 30 -90 10 s-60 -30 -80 -10" fill="none" stroke="#5f3dc4" stroke-width="4"/>
+    <g fill="#e8590c"><circle cx="130" cy="55" r="4"/><circle cx="140" cy="85" r="4"/><circle cx="360" cy="50" r="4"/><circle cx="370" cy="84" r="4"/><circle cx="215" cy="92" r="4"/><circle cx="300" cy="45" r="4"/></g>
+    <g font-size="20" font-weight="900"><text x="440" y="45" fill="#2b8a3e">세포벽 · 세포막</text><text x="440" y="75" fill="#5f3dc4">DNA (세포질에 있음)</text><text x="440" y="105" fill="#e8590c">● 리보솜 (작음)</text></g>
+    <text x="780" y="60" font-size="26" font-weight="900" fill="#161b28">원핵세포 (세균) · 대체로 1~10 μm</text>
+    <text x="780" y="100" font-size="22" font-weight="800" fill="#495057">진핵세포는 대체로 10~100 μm</text>
+  </svg>
+  <p class="big" data-step="1">핵막이 없어 DNA가 세포질에 있는 세포 → <b class="blank" data-n="12" data-step="1">원핵세포</b></p>
+  <p class="big" data-step="1">핵막으로 싸인 핵과 막으로 된 소기관이 있는 세포 → <b class="blank" data-n="13" data-step="1">진핵세포</b></p>
+  <table class="ledger cmp" data-step="2">
+    <tr><th>구분</th><th>원핵세포</th><th>진핵세포</th></tr>
+    <tr><td>핵막</td><td>없음 (DNA가 세포질에)</td><td>있음 (DNA가 핵 속에)</td></tr>
+    <tr><td>막으로 된 세포소기관</td><td>없음</td><td>있음 (미토콘드리아, 소포체 등)</td></tr>
+    <tr><td>리보솜</td><td><b>있음</b> (크기가 작음)</td><td>있음</td></tr>
+    <tr><td>세포벽</td><td>대부분 있음</td><td>식물 · 균류는 있음, 동물은 없음</td></tr>
+  </table>
+  <p class="big mt" data-step="3">공통: 세포막 · 세포질 · 리보솜 · DNA를 모두 가진다</p>
+  <aside class="script">
+    <p>세균 같은 원핵세포를 그렸습니다. 진핵세포보다 훨씬 작아요.</p>
+    <p data-at="1">빈칸 12번 원핵세포, 13번 진핵세포. 핵막이 있느냐가 둘을 가르는 기준입니다. 원핵세포의 DNA는 세포질에 그대로 놓여 있습니다.</p>
+    <p data-at="2">원핵세포에는 미토콘드리아나 소포체 같은 막으로 된 소기관이 없습니다. 그러나 리보솜은 있어요. 크기가 진핵세포의 것보다 작을 뿐입니다.</p>
+    <p data-at="3">두 세포 모두 세포막, 세포질, 리보솜, DNA를 가집니다. 단백질을 만들어야 살 수 있으니까요. 첫 추리의 답이 여기 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide" id="s-check" data-title="확인 — 원핵세포의 리보솜" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>원핵세포에는 리보솜이 있을까?</h2>
+  <div class="opts" style="max-width:1250px">
+    <div class="opt wrong" data-step="1">㉠ 핵이 없으니 리보솜도 없다</div>
+    <div class="opt right" data-step="1">㉡ 리보솜이 있지만 크기가 작다</div>
+    <div class="opt wrong" data-step="1">㉢ 리보솜 대신 골지체가 단백질을 만든다</div>
+  </div>
+  <p class="big mt2" data-step="1">정답 ㉡ — 원핵세포도 리보솜에서 단백질을 만든다 (골지체 같은 막 소기관은 없다)</p>
+  <aside class="script">
+    <p>첫 추리 질문으로 돌아왔습니다. 손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉡입니다. 리보솜은 막이 없는 알갱이라서 원핵세포에도 있습니다. ㉢의 골지체는 막으로 된 소기관이라 원핵세포에는 없어요. 처음 생각이 어떻게 바뀌었는지 한 명에게 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide soft" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>소기관은 일을 나누고, 이어서 협력한다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>핵</b>(DNA, 유전자 발현 조절) · <b>리보솜</b>(단백질 합성) · 식물 세포: <b>세포벽</b> · 큰 <b>액포</b> · 엽록체</li>
+    <li data-k="2" data-step="2">리보솜 → 거친면 <b>소포체</b> → <b>골지체</b> → 분비 소포 → 세포막 (<b>자기 방사법</b>으로 확인) · <b>리소좀</b>: 분해</li>
+    <li data-k="3" data-step="3"><b>미토콘드리아</b>: 세포 호흡(ATP) · <b>엽록체</b>: 광합성 · <b>세포 분획법</b>으로 소기관을 나눈다</li>
+    <li data-k="4" data-step="4"><b>원핵세포</b>: 핵막 · 막 소기관 없음, 리보솜은 있음 · <b>진핵세포</b>: 핵막 · 막 소기관 있음</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 공장 비유로, 본부, 작업장, 포장실, 발전소가 각각 어느 소기관인지 말하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 세포 호흡으로 ATP를 만드는 세포소기관은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 엽록체</div>
+        <div class="opt right" data-step="1">㉡ 미토콘드리아</div>
+        <div class="opt wrong" data-step="1">㉢ 골지체</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 원핵세포에도 있는 것은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 핵막</div>
+        <div class="opt wrong" data-step="2">㉡ 미토콘드리아</div>
+        <div class="opt right" data-step="2">㉢ 리보솜</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡ 미토콘드리아. 엽록체는 광합성을 합니다.</p>
+    <p data-at="2">2번은 ㉢ 리보솜. 핵막과 미토콘드리아는 진핵세포에만 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기 · 다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 우리 세포 공장 안내도</h2>
+  <div class="cols">
+    <div class="card"><h3>공장 부서를 배치해 보세요</h3><p>소화 효소를 만들어 내보내는 이자 세포를 공장으로 그리고, 주문(유전 정보) → 제작 → 포장 → 출하 순서로 각 부서가 어느 소기관인지 표시해 봅시다. 근육 세포라면 어느 부서를 늘려야 할지도 토의합니다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 03 세포막을 통한 물질 이동</h3><p>인지질 2중층으로 된 세포막은 무엇을 통과시키고 무엇을 막을까요? 확산, 삼투, 능동 수송을 봅니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 세포 공장 안내도를 그리는 활동을 합니다. 분비 단백질이 지나가는 길이 자기 방사법 결과와 같은지 확인해 줍니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  (function () {
+    var ns = "http://www.w3.org/2000/svg";
+    function el(tag, at, txt) { var e = document.createElementNS(ns, tag); for (var k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; return e; }
+    /* 7: 분비 경로 상자 + 그래프 */
+    var fl = document.getElementById("pa-flow");
+    var B = [["리보솜", "#ffe8cc", "#d9480f"], ["거친면 소포체", "#d0ebff", "#1c7ed6"], ["골지체", "#fff3bf", "#e67700"], ["분비 소포", "#ffe3e3", "#e03131"], ["세포막 → 밖", "#ebfbee", "#2b8a3e"]];
+    B.forEach(function (b, i) {
+      var x = 40 + i * 270;
+      fl.appendChild(el("rect", { x: x, y: 18, width: 210, height: 64, rx: 16, fill: b[1], stroke: b[2], "stroke-width": 4 }));
+      fl.appendChild(el("text", { x: x + 105, y: 59, "font-size": 25, "font-weight": 900, fill: "#161b28", "text-anchor": "middle" }, b[0]));
+      if (i < 4) fl.appendChild(el("line", { x1: x + 214, y1: 50, x2: x + 262, y2: 50, stroke: "#495057", "stroke-width": 5, "marker-end": "url(#pa-arr)" }));
+    });
+    var cv = document.getElementById("pa-curves");
+    [[1.2, 1.0, "#1c7ed6", "거친면 소포체"], [3.2, 0.85, "#e67700", "골지체"], [6.2, 0.75, "#e03131", "분비 소포"]].forEach(function (c) {
+      var p = []; for (var t = 0; t <= 8.0001; t += 0.1) { var y = 298 - 160 * c[1] * Math.exp(-Math.pow(t - c[0], 2) / (2 * (0.55 + c[0] * 0.12) * (0.55 + c[0] * 0.12))); p.push((200 + t * 125).toFixed(1) + "," + y.toFixed(1)); }
+      cv.appendChild(el("polyline", { points: p.join(" "), fill: "none", stroke: c[2], "stroke-width": 6 }));
+      cv.appendChild(el("text", { x: 200 + c[0] * 125, y: 298 - 160 * c[1] - 12, "font-size": 21, "font-weight": 900, fill: c[2], "text-anchor": "middle" }, c[3]));
+    });
+    /* 8: 그라나 */
+    var gr = document.getElementById("gr-g");
+    [[120, 95], [200, 70], [200, 125], [290, 95], [350, 100]].forEach(function (g) {
+      for (var k = 0; k < 4; k++) gr.appendChild(el("rect", { x: g[0] - 22, y: g[1] - 22 + k * 11, width: 44, height: 9, rx: 4, fill: "#40c057", stroke: "#2b8a3e", "stroke-width": 1.5 }));
+    });
+    gr.appendChild(el("path", { d: "M142 95 H178 M222 70 H268 M222 125 H268 M312 95 H328", stroke: "#2b8a3e", "stroke-width": 3 }));
+    /* 9: 원심 분리 관 4개 */
+    var fr = document.getElementById("fr-g");
+    var T = [["저속", "핵", "#9775fa"], ["중속", "미토콘드리아", "#ff922b"], ["고속", "소포체 등 막 조각", "#4dabf7"], ["초고속", "리보솜", "#e8590c"]];
+    T.forEach(function (t, i) {
+      var cx = 250 + i * 300, top = 60, bot = 220, w = 70;
+      fr.appendChild(el("text", { x: cx, y: 40, "font-size": 24, "font-weight": 900, fill: "#161b28", "text-anchor": "middle" }, t[0]));
+      fr.appendChild(el("path", { d: "M" + (cx - w / 2) + " " + (top + 30) + " V" + (bot - 30) + " Q" + (cx - w / 2) + " " + bot + " " + cx + " " + bot + " Q" + (cx + w / 2) + " " + bot + " " + (cx + w / 2) + " " + (bot - 30) + " V" + (top + 30) + " Z", fill: "#e7f5ff" }));
+      fr.appendChild(el("path", { d: "M" + (cx - w / 2) + " " + top + " V" + (bot - 30) + " Q" + (cx - w / 2) + " " + bot + " " + cx + " " + bot + " Q" + (cx + w / 2) + " " + bot + " " + (cx + w / 2) + " " + (bot - 30) + " V" + top, fill: "none", stroke: "#495057", "stroke-width": 4 }));
+      fr.appendChild(el("ellipse", { cx: cx, cy: bot - 14, rx: 22, ry: 10, fill: t[2] }));
+      var g = document.getElementById("fr-lab");
+      g.appendChild(el("text", { x: cx, y: 260, "font-size": 23, "font-weight": 900, fill: t[2], "text-anchor": "middle" }, t[1]));
+      if (i < 3) { fr.appendChild(el("line", { x1: cx + 50, y1: 110, x2: cx + 240, y2: 110, stroke: "#495057", "stroke-width": 4, "marker-end": "url(#fr-arr)" }));
+        fr.appendChild(el("text", { x: cx + 145, y: 98, "font-size": 19, "font-weight": 800, fill: "#495057", "text-anchor": "middle" }, "위층 액을 옮겨")); }
+    });
+    fr.appendChild(el("text", { x: 700, y: 300, "font-size": 21, "font-weight": 800, fill: "#495057", "text-anchor": "middle" }, "회전 속도 느림 ──────────────▶ 빠름"));
+  })();
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

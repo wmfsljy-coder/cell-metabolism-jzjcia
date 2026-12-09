@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 세포의 구조와 기능 (세포와 물질대사 Ⅰ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-01.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">세포와 물질대사 · Ⅰ 세포 · 02 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 세포의 구조와 기능</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 세포의 생김새</h2>
+  <ul>
+    <li>동물 세포와 식물 세포 모두: 핵, 소포체, 골지체, 미토콘드리아, 리보솜, 세포막</li>
+    <li>식물 세포의 바깥을 감싸 모양을 지탱하는 셀룰로스 틀 → <b class="blank" data-n="1">세포벽</b> (⚠ 동물 세포에는 없다)</li>
+    <li>물 · 색소 · 노폐물을 저장하는 큰 주머니 → <b class="blank" data-n="2">액포</b> · 식물 세포에는 엽록체도 있다 · 중심체는 동물 세포에서 뚜렷하다</li>
+  </ul>
+
+  <h2>② 단백질을 만드는 소기관</h2>
+  <table>
+    <tr><th style="width:22%">소기관</th><th>구조</th><th style="width:38%">기능</th></tr>
+    <tr><td><b class="blank" data-n="3">핵</b></td><td>핵막(2중막) · 핵공 · 인 · 염색질(DNA + 단백질)</td><td>DNA 저장, 유전자 발현 조절</td></tr>
+    <tr><td><b class="blank" data-n="4">리보솜</b></td><td>막이 없는 알갱이 · 큰 단위체 + 작은 단위체</td><td>단백질 합성</td></tr>
+    <tr><td><b class="blank" data-n="5">소포체</b></td><td>핵막과 이어진 막 · 거친면(리보솜 붙음) / 매끈면</td><td>거친면: 단백질 운반 · 매끈면: 지질 합성, 해독</td></tr>
+    <tr><td><b class="blank" data-n="6">골지체</b></td><td>납작한 주머니가 겹친 구조</td><td>단백질 가공 · 포장 · 분비, 리소좀 형성</td></tr>
+    <tr><td><b class="blank" data-n="7">리소좀</b></td><td>가수 분해 효소가 든 주머니</td><td>세포 안 물질, 낡은 소기관 분해</td></tr>
+  </table>
+
+  <h2>③ 소기관의 협력</h2>
+  <ul>
+    <li>방사성 동위 원소로 표시한 아미노산을 넣고 시간에 따라 위치를 추적하는 방법 → <b class="blank" data-n="8">자기 방사법</b></li>
+    <li>분비 단백질: 리보솜 → 거친면 소포체 → 골지체 → 분비 소포 → 세포막 → 세포 밖</li>
+  </ul>
+
+  <h2>④ 에너지 전환 · ⑤ 연구 방법</h2>
+  <ul>
+    <li><b class="blank" data-n="9">미토콘드리아</b>: 2중막, 안쪽 막 주름(크리스타) · 세포 호흡 → ATP</li>
+    <li><b class="blank" data-n="10">엽록체</b>: 2중막, 그라나(틸라코이드 더미) · 광합성 → 빛에너지를 화학 에너지로</li>
+    <li>둘 다 자체 DNA와 리보솜을 가져 스스로 복제할 수 있다</li>
+    <li>세포를 부순 뒤 원심 분리 속도를 점점 높여 세포소기관을 나누는 방법 → <b class="blank" data-n="11">세포 분획법</b></li>
+    <li>가라앉는 순서: 핵 → 미토콘드리아(식물은 엽록체가 먼저) → 소포체 등 막 조각 → 리보솜</li>
+  </ul>
+
+  <h2>⑥ 원핵세포와 진핵세포</h2>
+  <ul>
+    <li>핵막이 없어 DNA가 세포질에 있는 세포 → <b class="blank" data-n="12">원핵세포</b> (세균) · 핵막으로 싸인 핵과 막으로 된 소기관이 있는 세포 → <b class="blank" data-n="13">진핵세포</b></li>
+  </ul>
+  <table>
+    <tr><th style="width:26%">구분</th><th>원핵세포</th><th>진핵세포</th></tr>
+    <tr><td>핵막</td><td>없음 (DNA가 세포질에)</td><td>있음 (DNA가 핵 속에)</td></tr>
+    <tr><td>막으로 된 세포소기관</td><td>없음</td><td>있음</td></tr>
+    <tr><td>리보솜</td><td>있음 (크기가 작음)</td><td>있음</td></tr>
+    <tr><td>세포벽</td><td>대부분 있음</td><td>식물 · 균류는 있음, 동물은 없음</td></tr>
+  </table>
+  <ul><li>공통: 세포막 · 세포질 · 리보솜 · DNA</li></ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 세포 호흡으로 ATP를 만드는 세포소기관은? <span class="ans">→ ㉡</span><br>
+      ㉠ 엽록체 &nbsp; ㉡ 미토콘드리아 &nbsp; ㉢ 골지체</p>
+    <p>2. 원핵세포에도 있는 것은? <span class="ans">→ ㉢</span><br>
+      ㉠ 핵막 &nbsp; ㉡ 미토콘드리아 &nbsp; ㉢ 리보솜</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>이자 세포가 소화 효소(단백질)를 세포 밖으로 내보내기까지 거치는 세포소기관을 순서대로 한 문장으로 쓰세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-02.html · 세포와 물질대사 Ⅰ 02</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>
