@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 세포의 물질대사와 에너지 (세포와 물질대사 Ⅱ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .f2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 14px; }
+  .f2 .bk { background: #fff; border-radius: 20px; padding: 14px 22px; border-top: 10px solid var(--line); }
+  .f2 .bk h3 { font-size: 30px; margin: 0 0 4px; }
+  .f2 .bk p { font-size: 25px; line-height: 1.42; margin: 0 0 4px; }
+  .c1 { border-top-color: var(--green) !important; } .c2 { border-top-color: var(--orange) !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #s-quiz .opt, #s-check .opt, #s-hook .opt { font-size: 27px; padding: 14px 22px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="햇빛이 잎으로, 잎이 만든 양분이 음식으로, 음식의 에너지가 달리는 사람에게 이어진다">
+      <defs><marker id="cv-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ffd43b"/></marker></defs>
+      <g font-size="104" text-anchor="middle"><text x="260" y="200">☀️</text><text x="620" y="200">🌿</text><text x="980" y="200">🍚</text><text x="1340" y="200">🏃</text></g>
+      <g font-size="27" font-weight="900" fill="#e9ecef" text-anchor="middle"><text x="260" y="250">빛</text><text x="620" y="250">광합성</text><text x="980" y="250">양분</text><text x="1340" y="250">생명 활동</text></g>
+      <g data-step="1" stroke="#ffd43b" stroke-width="7" fill="none"><path d="M350 160 H520" marker-end="url(#cv-arr)"/><path d="M710 160 H880" marker-end="url(#cv-arr)"/><path d="M1070 160 H1240" marker-end="url(#cv-arr)"/></g>
+      <g data-step="1"><circle cx="1160" cy="300" r="40" fill="#ffd43b"/><text x="1160" y="310" font-size="26" font-weight="900" fill="#161b28" text-anchor="middle">ATP</text></g>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">세포와 물질대사 · Ⅱ 물질대사와 에너지 · 01</p>
+    <h1>세포의 물질대사와 에너지</h1>
+    <p class="sub" data-step="1">햇빛의 에너지는 어떻게 내 근육을 움직일까?</p>
+  </div>
+  <aside class="script">
+    <p>Ⅱ 단원을 시작합니다. 세포 안에서 물질이 바뀌고 에너지가 오가는 과정을 봅니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">햇빛의 에너지가 잎과 음식을 거쳐 근육까지 옵니다. 그 마지막 단계에서 세포가 직접 쓰는 에너지가 ATP입니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="ATP는 저금통일까" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>ATP는 몸속에 많이 쌓아 둘까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>근육이 움직이려면 ATP가 꼭 필요하다.</p>
+      <p class="mt">그런데 하루 종일 쉬지 않고 숨 쉬고, 심장이 뛰고, 걷는다.</p>
+      <p class="small mt">이 많은 ATP를 우리 몸은 어떻게 마련할까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 몸속에 많이 쌓아 두었다가 오래 쓴다</div>
+        <div class="opt">㉡ 조금만 있고 계속 다시 만들어 쓴다</div>
+        <div class="opt">㉢ 음식 속 ATP를 그대로 흡수해 쓴다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 오늘 수업 속에서 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 질문입니다. ATP는 몸속에 얼마나 있을까요?</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 에너지 물질이니 많이 저장해 둔다는 ㉠을 고르는 학생이 많아요. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>물질대사</b><span>세포 속 화학 반응 전체</span></div>
+    <div class="card"><b>동화 · 이화</b><span>합치면 흡수, 쪼개면 방출</span></div>
+    <div class="card"><b>ATP</b><span>세포가 바로 쓰는 에너지 화폐</span></div>
+    <div class="card"><b>에너지 균형</b><span>먹은 만큼, 쓴 만큼</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 물질대사 -->
+<section class="slide" id="s-meta" data-title="물질대사" data-part="① 물질대사">
+  <p class="kicker">① 물질대사 · 세포 속 화학 반응</p>
+  <h2>여러 단계로, 조금씩, 체온에서</h2>
+  <svg viewBox="0 0 1400 250" width="1400" height="250" aria-label="포도당이 효소의 도움으로 여러 단계를 거쳐 이산화 탄소와 물이 되며, 단계마다 에너지가 조금씩 나온다. 불에 태우면 한꺼번에 많은 열이 나온다">
+    <g id="mt-g"></g>
+    <g data-step="3">
+      <rect x="40" y="170" width="1320" height="70" rx="16" fill="#fff5f5" stroke="#ffa8a8" stroke-width="2"/>
+      <text x="70" y="214" font-size="24" font-weight="900" fill="#c92a2a">🔥 불에 태우면(연소): 한 단계로, 높은 온도에서, 에너지가 한꺼번에 빛과 열로 나온다</text>
+    </g>
+    <text x="1395" y="20" font-size="18" fill="#7b8598" text-anchor="end">⚠ 단계 수는 줄여 그린 모식도</text>
+  </svg>
+  <p class="big" data-step="1">생명을 유지하기 위해 세포에서 일어나는 모든 화학 반응 → <b class="blank" data-n="1" data-step="1">물질대사</b></p>
+  <p class="big" data-step="2">반응마다 생체 촉매인 <b class="blank" data-n="2" data-step="2">효소</b>가 관여하고, 에너지의 출입이 함께 일어난다</p>
+  <aside class="script">
+    <p>포도당이 세포 안에서 분해되는 과정을 단순하게 그렸습니다. 한 번에 끝나지 않고 여러 단계를 거칩니다.</p>
+    <p data-at="1">빈칸 1번, 물질대사. 물질을 합성하거나 분해하는 세포 속 화학 반응을 모두 이르는 말입니다.</p>
+    <p data-at="2">빈칸 2번, 효소. 단계마다 효소가 반응을 도와 체온 정도의 낮은 온도에서도 반응이 일어납니다. 효소는 다음 시간에 자세히 봅니다.</p>
+    <p data-at="3">같은 포도당을 불에 태우면 한 번에 높은 온도로 에너지가 빠져나갑니다. 물질대사는 에너지를 조금씩 나누어 내므로 세포가 그 에너지를 ATP에 담을 수 있어요.</p>
+  </aside>
+</section>
+
+<!-- 5 동화·이화 -->
+<section class="slide" id="s-ana" data-title="동화 작용과 이화 작용" data-part="① 물질대사">
+  <p class="kicker">① 물질대사 · 합치기와 쪼개기</p>
+  <h2>합치면 에너지가 들고, 쪼개면 에너지가 나온다</h2>
+  <div class="f2">
+    <div class="bk c1" data-step="1">
+      <svg viewBox="0 0 560 230" width="100%" height="230" aria-label="작은 분자의 에너지가 낮고 큰 분자의 에너지가 높아, 반응할 때 에너지를 흡수한다">
+        <defs><marker id="an-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2b8a3e"/></marker></defs>
+        <path d="M50 20 V210 H540" stroke="#495057" stroke-width="3" fill="none"/><text x="40" y="18" font-size="16" font-weight="800" fill="#495057">에너지</text>
+        <path d="M80 175 H220" stroke="#161b28" stroke-width="6"/><path d="M360 60 H500" stroke="#161b28" stroke-width="6"/>
+        <text x="150" y="200" font-size="18" font-weight="900" fill="#161b28" text-anchor="middle">작은 분자</text><text x="430" y="50" font-size="18" font-weight="900" fill="#161b28" text-anchor="middle">큰 분자</text>
+        <path d="M290 170 V70" stroke="#2b8a3e" stroke-width="7" marker-end="url(#an-a)"/><text x="305" y="130" font-size="19" font-weight="900" fill="#2b8a3e">에너지 흡수</text>
+      </svg>
+      <h3><b class="blank" data-n="3" data-step="1">동화 작용</b></h3>
+      <p>작은 분자 → 큰 분자 합성 · <b class="blank" data-n="4" data-step="1">흡열 반응</b> · 예: 광합성, 단백질 합성</p>
+    </div>
+    <div class="bk c2" data-step="2">
+      <svg viewBox="0 0 560 230" width="100%" height="230" aria-label="큰 분자의 에너지가 높고 작은 분자의 에너지가 낮아, 반응할 때 에너지를 방출한다">
+        <defs><marker id="an-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e8590c"/></marker></defs>
+        <path d="M50 20 V210 H540" stroke="#495057" stroke-width="3" fill="none"/><text x="40" y="18" font-size="16" font-weight="800" fill="#495057">에너지</text>
+        <path d="M80 60 H220" stroke="#161b28" stroke-width="6"/><path d="M360 175 H500" stroke="#161b28" stroke-width="6"/>
+        <text x="150" y="50" font-size="18" font-weight="900" fill="#161b28" text-anchor="middle">큰 분자</text><text x="430" y="200" font-size="18" font-weight="900" fill="#161b28" text-anchor="middle">작은 분자</text>
+        <path d="M290 70 V170" stroke="#e8590c" stroke-width="7" marker-end="url(#an-b)"/><text x="305" y="120" font-size="19" font-weight="900" fill="#e8590c">에너지 방출</text>
+      </svg>
+      <h3><b class="blank" data-n="5" data-step="2">이화 작용</b></h3>
+      <p>큰 분자 → 작은 분자 분해 · <b class="blank" data-n="6" data-step="2">발열 반응</b> · 예: 세포 호흡, 소화</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>물질대사는 방향에 따라 둘로 나뉩니다. 세로축은 물질이 가진 에너지입니다.</p>
+    <p data-at="1">빈칸 3번 동화 작용, 4번 흡열 반응. 작은 분자를 모아 큰 분자를 만들면 생성물의 에너지가 더 높으므로 에너지를 흡수해야 합니다. 광합성으로 포도당을 만들고, 아미노산으로 단백질을 만드는 것이 예입니다.</p>
+    <p data-at="2">빈칸 5번 이화 작용, 6번 발열 반응. 큰 분자를 작은 분자로 쪼개면 에너지가 나옵니다. 세포 호흡과 소화가 예예요. 동화는 ‘같게 만든다’, 이화는 ‘다르게 만든다’는 뜻이라고 덧붙입니다.</p>
+  </aside>
+</section>
+
+<!-- 6 ATP 구조 -->
+<section class="slide" id="s-atp" data-title="ATP의 구조" data-part="② ATP">
+  <p class="kicker">② ATP · 세포의 에너지 화폐</p>
+  <h2>아데닌, 리보스, 그리고 인산 세 개</h2>
+  <svg viewBox="0 0 1400 270" width="1400" height="270" aria-label="ATP는 아데닌과 리보스에 인산 세 개가 차례로 붙은 구조이며, 인산과 인산 사이의 결합 두 개가 고에너지 인산 결합이다">
+    <rect x="160" y="60" width="200" height="100" rx="18" fill="#d0ebff" stroke="#1c7ed6" stroke-width="4"/><text x="260" y="120" font-size="28" font-weight="900" fill="#1864ab" text-anchor="middle">아데닌</text>
+    <path d="M360 110 H420" stroke="#495057" stroke-width="5"/>
+    <polygon points="490,55 550,95 528,165 452,165 430,95" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="4"/><text x="490" y="122" font-size="26" font-weight="900" fill="#2b8a3e" text-anchor="middle">리보스</text>
+    <path d="M550 110 H640" stroke="#495057" stroke-width="5"/>
+    <g fill="#ffd8a8" stroke="#e8590c" stroke-width="4"><circle cx="690" cy="110" r="46"/><circle cx="870" cy="110" r="46"/><circle cx="1050" cy="110" r="46"/></g>
+    <g font-size="30" font-weight="900" fill="#d9480f" text-anchor="middle"><text x="690" y="121">P</text><text x="870" y="121">P</text><text x="1050" y="121">P</text></g>
+    <path d="M736 110 H824 M916 110 H1004" stroke="#495057" stroke-width="5"/>
+    <g data-step="2"><path d="M742 110 q11 -16 22 0 t22 0 t22 0 t22 0 M922 110 q11 -16 22 0 t22 0 t22 0 t22 0" fill="none" stroke="#e03131" stroke-width="7"/>
+      <text x="870" y="50" font-size="22" font-weight="900" fill="#e03131" text-anchor="middle">~ 고에너지 인산 결합 2개</text></g>
+    <g font-size="22" font-weight="900" fill="#495057" text-anchor="middle">
+      <path d="M160 195 V210 H560 V195" stroke="#1c7ed6" stroke-width="4" fill="none"/><text x="360" y="240" fill="#1864ab">아데노신</text>
+      <path d="M640 195 V210 H1100 V195" stroke="#e8590c" stroke-width="4" fill="none"/><text x="870" y="240" fill="#d9480f">인산 3개 (삼인산)</text>
+    </g>
+    <text x="1395" y="264" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모식도 · P = 인산</text>
+  </svg>
+  <p class="big" data-step="1">아데닌 + 리보스 + 인산 3개로 된, 세포가 바로 쓰는 에너지 저장 물질 → <b class="blank" data-n="7" data-step="1">ATP</b> (아데노신 삼인산)</p>
+  <p class="big" data-step="2">인산과 인산 사이의 결합으로, 끊어질 때 많은 에너지가 나온다 → <b class="blank" data-n="8" data-step="2">고에너지 인산 결합</b></p>
+  <aside class="script">
+    <p>세포가 생명 활동에 직접 쓰는 에너지는 ATP에 담겨 있습니다. 아데닌과 리보스를 합쳐 아데노신이라고 하고, 여기에 인산이 세 개 붙어 있어요.</p>
+    <p data-at="1">빈칸 7번, ATP. 아데노신 삼인산의 줄임말입니다. Ⅰ 단원에서 본 RNA의 뉴클레오타이드와 재료가 비슷하다는 점을 연결합니다.</p>
+    <p data-at="2">빈칸 8번, 고에너지 인산 결합. 인산끼리 이어진 두 결합에 에너지가 많이 들어 있어, 끝의 결합이 끊어질 때 에너지가 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 7 ATP ⇄ ADP -->
+<section class="slide soft" id="s-cycle" data-title="ATP와 ADP의 순환" data-part="② ATP">
+  <p class="kicker">② ATP · 쓰고, 다시 채우고</p>
+  <h2>인산 하나가 떨어지면 에너지가 나온다</h2>
+  <svg viewBox="0 0 1400 290" width="1400" height="290" aria-label="ATP가 ADP와 무기 인산으로 분해되며 에너지를 내놓아 생명 활동에 쓰이고, 세포 호흡의 에너지로 ADP와 무기 인산이 다시 ATP가 된다">
+    <defs><marker id="cy-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e8590c"/></marker>
+      <marker id="cy-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2b8a3e"/></marker></defs>
+    <rect x="260" y="100" width="220" height="90" rx="22" fill="#fff3bf" stroke="#e67700" stroke-width="5"/><text x="370" y="158" font-size="36" font-weight="900" fill="#161b28" text-anchor="middle">ATP</text>
+    <rect x="920" y="100" width="220" height="90" rx="22" fill="#f1f3f5" stroke="#868e96" stroke-width="5"/><text x="1030" y="158" font-size="32" font-weight="900" fill="#161b28" text-anchor="middle">ADP + Pᵢ</text>
+    <g data-step="1"><path d="M420 95 C520 45 880 45 980 95" fill="none" stroke="#e8590c" stroke-width="8" marker-end="url(#cy-a)"/>
+      <text x="700" y="30" font-size="24" font-weight="900" fill="#d9480f" text-anchor="middle">에너지 방출 (약 7.3 kcal/mol)</text>
+      <text x="700" y="100" font-size="22" font-weight="800" fill="#495057" text-anchor="middle">→ 근육 운동 · 능동 수송 · 물질 합성</text></g>
+    <g data-step="2"><path d="M980 195 C880 250 520 250 420 195" fill="none" stroke="#2b8a3e" stroke-width="8" marker-end="url(#cy-b)"/>
+      <text x="700" y="205" font-size="22" font-weight="800" fill="#495057" text-anchor="middle">세포 호흡에서 나온 에너지 →</text>
+      <text x="700" y="285" font-size="24" font-weight="900" fill="#2b8a3e" text-anchor="middle">에너지 흡수 (ATP 합성)</text></g>
+    <text x="1395" y="20" font-size="18" fill="#7b8598" text-anchor="end">Pᵢ = 무기 인산</text>
+  </svg>
+  <p class="big" data-step="1">ATP → <b class="blank" data-n="9" data-step="1">ADP</b>(아데노신 이인산) + 무기 인산 + 에너지</p>
+  <p class="big" data-step="2">세포 호흡의 에너지로 ADP + 무기 인산 → ATP가 다시 만들어진다 (계속 순환)</p>
+  <aside class="script">
+    <p>ATP는 쓰고 버리는 것이 아니라 다시 채워 쓰는 충전식 전지와 같습니다.</p>
+    <p data-at="1">빈칸 9번, ADP. 끝의 인산 하나가 떨어지면 인산이 두 개인 ADP가 되고, 1몰당 약 7.3 kcal의 에너지가 나와 생명 활동에 쓰입니다.</p>
+    <p data-at="2">세포 호흡에서 포도당을 분해한 에너지로 ADP에 다시 인산을 붙여 ATP를 만듭니다. 위쪽은 이화, 아래쪽은 동화에 해당한다는 점도 짚어 줍니다.</p>
+  </aside>
+</section>
+
+<!-- 8 에너지 흐름 -->
+<section class="slide" id="s-flow" data-title="에너지의 흐름" data-part="③ 에너지의 전환">
+  <p class="kicker">③ 에너지의 전환 · 빛에서 ATP까지</p>
+  <h2>엽록체가 담고, 미토콘드리아가 옮긴다</h2>
+  <svg viewBox="0 0 1400 270" width="1400" height="270" aria-label="빛에너지가 엽록체의 광합성으로 포도당의 화학 에너지가 되고, 미토콘드리아의 세포 호흡으로 ATP의 화학 에너지가 되어 생명 활동에 쓰인다. 이산화 탄소와 물, 산소는 둘 사이를 오간다">
+    <defs><marker id="fl-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <g id="fl-g"></g>
+    <g data-step="3" fill="none" stroke="#868e96" stroke-width="4" stroke-dasharray="10 7">
+      <path d="M770 190 C700 260 460 260 390 190" marker-end="url(#fl-a)"/><path d="M390 75 C460 0 700 0 770 75" marker-end="url(#fl-a)"/></g>
+    <g data-step="3" font-size="20" font-weight="900" fill="#495057" text-anchor="middle"><text x="580" y="262">CO₂ + H₂O</text><text x="580" y="18">O₂</text></g>
+    <text x="1395" y="266" font-size="18" fill="#7b8598" text-anchor="end">⚠ 흐름만 나타낸 모식도</text>
+  </svg>
+  <p class="big" data-step="1">엽록체에서 빛에너지를 포도당의 화학 에너지로 저장 → <b class="blank" data-n="10" data-step="1">광합성</b></p>
+  <p class="big" data-step="2">미토콘드리아에서 포도당의 화학 에너지를 ATP로 옮김 → <b class="blank" data-n="11" data-step="2">세포 호흡</b></p>
+  <aside class="script">
+    <p>빛에서 생명 활동까지 에너지가 어떻게 흐르는지 봅시다.</p>
+    <p data-at="1">빈칸 10번, 광합성. 엽록체가 빛에너지를 흡수해 이산화 탄소와 물로 포도당을 만듭니다. 빛에너지가 화학 에너지로 바뀌어 저장돼요.</p>
+    <p data-at="2">빈칸 11번, 세포 호흡. 미토콘드리아에서 포도당을 산소로 분해하며, 그 에너지의 일부가 ATP에 담깁니다. 나머지는 열로 나가요.</p>
+    <p data-at="3">광합성의 산물인 산소와 포도당은 세포 호흡의 재료가 되고, 세포 호흡의 산물인 이산화 탄소와 물은 다시 광합성의 재료가 됩니다. 물질은 돌고, 에너지는 한 방향으로 흐릅니다.</p>
+  </aside>
+</section>
+
+<!-- 9 ATP의 쓰임 -->
+<section class="slide" id="s-use" data-title="ATP 에너지의 쓰임" data-part="③ 에너지의 전환">
+  <p class="kicker">③ 에너지의 전환 · ATP 한 가지로 여러 일을</p>
+  <h2>화학 에너지가 여러 모습으로 바뀐다</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="ATP의 에너지가 근육 운동, 물질 합성과 능동 수송, 신경 전달, 반딧불이의 빛, 체온 유지에 쓰인다">
+    <g id="us-g"></g>
+    <text x="1395" y="254" font-size="18" fill="#7b8598" text-anchor="end">⚠ 대표 예만 나타냄</text>
+  </svg>
+  <p class="big" data-step="1">ATP의 화학 에너지가 기계 · 화학 · 전기 · 빛 · 열 에너지로 바뀌는 것 → <b class="blank" data-n="12" data-step="1">에너지 전환</b></p>
+  <p class="big" data-step="2">⚠ ATP는 바로 쓰는 ‘에너지 화폐’ — 오래 저장은 녹말 · 글리코젠 · 지방</p>
+  <aside class="script">
+    <p>ATP의 에너지는 여러 곳에 쓰입니다. 근육을 움직이고, 단백질을 합성하고, 지난 단원의 능동 수송을 하고, 신경 신호를 전달하며, 반딧불이는 빛을 냅니다. 일부는 열이 되어 체온을 유지해요.</p>
+    <p data-at="1">빈칸 12번, 에너지 전환. ATP의 화학 에너지가 기계 에너지, 전기 에너지, 빛에너지, 열에너지처럼 다른 형태로 바뀝니다.</p>
+    <p data-at="2">ATP는 오래 저장하는 물질이 아닙니다. 몸속 ATP의 양은 적고, 세포 호흡으로 계속 다시 만들어 바로 씁니다. 하루에 다시 만드는 양이 몸무게에 맞먹는다고도 알려져 있어요. 오래 저장할 때는 녹말, 글리코젠, 지방을 씁니다. 첫 추리의 답이 여기 있습니다.</p>
+  </aside>
+</section>
+
+<!-- 10 에너지 균형 -->
+<section class="slide soft" id="s-bal" data-title="에너지 균형" data-part="④ 에너지 균형">
+  <p class="kicker">④ 에너지 균형 · 먹은 만큼, 쓴 만큼</p>
+  <h2>섭취량과 소비량을 비교해 보자</h2>
+  <svg viewBox="0 0 1400 270" width="1400" height="270" aria-label="1일 에너지 섭취량 2800 kcal과 소비량 2400 kcal을 막대로 비교한다. 소비량은 기초 대사량 1500 kcal과 활동 대사량 900 kcal로 되어 있다">
+    <path d="M200 20 V240 H1300" stroke="#495057" stroke-width="3" fill="none"/>
+    <g id="bl-g"></g>
+    <text x="1395" y="264" font-size="18" fill="#7b8598" text-anchor="end">⚠ 수업용 가상의 자료</text>
+  </svg>
+  <p class="big" data-step="1">생명 유지(호흡, 심장 박동, 체온 유지)에 필요한 최소한의 에너지량 → <b class="blank" data-n="13" data-step="1">기초 대사량</b></p>
+  <p class="big" data-step="2">1일 에너지 소비량 = 기초 대사량 + 활동 대사량 (공부, 운동 등 활동에 쓰는 에너지)</p>
+  <p class="big" data-step="3">섭취 &gt; 소비 → 남는 에너지는 지방으로 저장 · 섭취 &lt; 소비 → 저장 에너지를 꺼내 씀</p>
+  <aside class="script">
+    <p>한 학생의 하루 에너지 섭취량과 소비량을 막대로 비교했습니다.</p>
+    <p data-at="1">빈칸 13번, 기초 대사량. 가만히 누워 있어도 숨 쉬고 심장이 뛰고 체온을 유지하는 데 드는 최소한의 에너지입니다. 소비량에서 가장 큰 몫을 차지해요.</p>
+    <p data-at="2">여기에 활동하면서 쓰는 활동 대사량을 더하면 하루 소비량이 됩니다.</p>
+    <p data-at="3">이 학생은 섭취가 400 kcal 많으니 남는 에너지가 지방으로 저장됩니다. 이런 상태가 오래가면 체중이 늘어요. 에너지 균형을 맞추려면 무엇을 바꿀 수 있을지 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide" id="s-check" data-title="확인 — ATP는 저금통?" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>ATP는 몸속에 많이 쌓아 둘까?</h2>
+  <div class="opts" style="max-width:1250px">
+    <div class="opt wrong" data-step="1">㉠ 몸속에 많이 쌓아 두었다가 오래 쓴다</div>
+    <div class="opt right" data-step="1">㉡ 조금만 있고 계속 다시 만들어 쓴다</div>
+    <div class="opt wrong" data-step="1">㉢ 음식 속 ATP를 그대로 흡수해 쓴다</div>
+  </div>
+  <p class="big mt2" data-step="1">정답 ㉡ — 세포 호흡으로 ADP를 다시 ATP로 만들어 바로 쓴다 (오래 저장은 녹말 · 글리코젠 · 지방)</p>
+  <aside class="script">
+    <p>첫 추리 질문으로 돌아왔습니다. 손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉡입니다. ATP는 저금통이 아니라 지갑 속 현금에 가깝습니다. 음식 속 포도당과 지방이 저금이고, 세포 호흡이 그 저금을 현금으로 바꿔 줍니다. 처음 생각이 어떻게 바뀌었는지 한 명에게 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide soft" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>물질은 바뀌고, 에너지는 ATP로 오간다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>물질대사</b>: 세포 속 화학 반응 전체 · <b>효소</b>가 관여 · 여러 단계로 조금씩 에너지 출입</li>
+    <li data-k="2" data-step="2"><b>동화 작용</b>(합성, <b>흡열 반응</b>: 광합성) · <b>이화 작용</b>(분해, <b>발열 반응</b>: 세포 호흡)</li>
+    <li data-k="3" data-step="3"><b>ATP</b> = 아데닌 + 리보스 + 인산 3개 · <b>고에너지 인산 결합</b> · ATP ⇄ <b>ADP</b> + Pᵢ</li>
+    <li data-k="4" data-step="4">빛 → <b>광합성</b> → 포도당 → <b>세포 호흡</b> → ATP → <b>에너지 전환</b> · 소비 = <b>기초 대사량</b> + 활동 대사량</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 질문, 햇빛의 에너지가 어떻게 내 근육을 움직이는지 한 문장으로 말하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 이화 작용에 해당하는 것은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 광합성</div>
+        <div class="opt wrong" data-step="1">㉡ 단백질 합성</div>
+        <div class="opt right" data-step="1">㉢ 세포 호흡</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. ATP에서 끝의 인산 1개가 떨어지면?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ ADP가 되며 에너지를 방출한다</div>
+        <div class="opt wrong" data-step="2">㉡ ADP가 되며 에너지를 흡수한다</div>
+        <div class="opt wrong" data-step="2">㉢ 포도당이 되며 에너지를 저장한다</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉢ 세포 호흡. 광합성과 단백질 합성은 동화 작용입니다.</p>
+    <p data-at="2">2번은 ㉠. 고에너지 인산 결합이 끊어지며 에너지가 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기 · 다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 나의 하루 에너지 장부</h2>
+  <div class="cols">
+    <div class="card"><h3>섭취와 소비를 비교해 보세요</h3><p>어제 먹은 음식의 열량을 식품 포장지나 영양 정보로 더해 섭취량을 구하고, 기초 대사량과 활동 시간으로 소비량을 어림해 봅시다. 차이가 생긴 까닭과 균형을 맞추는 방법을 모둠에서 이야기합니다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 효소</h3><p>물질대사가 체온에서도 빠르게 일어나는 비밀, 효소는 어떻게 반응을 돕고 무엇에 영향을 받을까요?</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 하루 에너지 장부를 만들어 봅니다. 숫자의 정확성보다 섭취와 소비를 비교하는 생각에 초점을 둡니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  (function () {
+    var ns = "http://www.w3.org/2000/svg";
+    function el(tag, at, txt) { var e = document.createElementNS(ns, tag); for (var k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; return e; }
+    function box(g, x, y, w, h, fill, stroke, t, fs, tc) {
+      g.appendChild(el("rect", { x: x, y: y, width: w, height: h, rx: 16, fill: fill, stroke: stroke, "stroke-width": 4 }));
+      String(t).split("\n").forEach(function (line, i, a) { g.appendChild(el("text", { x: x + w / 2, y: y + h / 2 + 8 + (i - (a.length - 1) / 2) * (fs + 6), "font-size": fs, "font-weight": 900, fill: tc || "#161b28", "text-anchor": "middle" }, line)); });
+    }
+    function arrow(g, x1, y1, x2, y2, c, w) { g.appendChild(el("line", { x1: x1, y1: y1, x2: x2, y2: y2, stroke: c || "#495057", "stroke-width": w || 5, "marker-end": "url(#fl-a)" })); }
+    /* 4: 물질대사 단계 */
+    var mt = document.getElementById("mt-g");
+    var S = ["포도당", "중간 물질 1", "중간 물질 2", "중간 물질 3", "CO₂ + H₂O"];
+    S.forEach(function (s, i) {
+      var x = 40 + i * 270;
+      box(mt, x, 50, 200, 64, i === 0 ? "#fff3bf" : (i === 4 ? "#e7f5ff" : "#f8f9fa"), i === 0 ? "#e67700" : (i === 4 ? "#1c7ed6" : "#adb5bd"), s, 22);
+      if (i < 4) {
+        mt.appendChild(el("line", { x1: x + 204, y1: 82, x2: x + 262, y2: 82, stroke: "#495057", "stroke-width": 5 }));
+        mt.appendChild(el("path", { d: "M" + (x + 254) + " 74 l10 8 -10 8", fill: "none", stroke: "#495057", "stroke-width": 5 }));
+        mt.appendChild(el("rect", { x: x + 206, y: 26, width: 54, height: 26, rx: 13, fill: "#e5dbff", stroke: "#7048e8", "stroke-width": 2 }));
+        mt.appendChild(el("text", { x: x + 233, y: 45, "font-size": 16, "font-weight": 900, fill: "#5f3dc4", "text-anchor": "middle" }, "효소"));
+        mt.appendChild(el("text", { x: x + 233, y: 140, "font-size": 18, "font-weight": 900, fill: "#e8590c", "text-anchor": "middle" }, "⚡ 조금"));
+      }
+    });
+    /* 8: 에너지 흐름 */
+    var fl = document.getElementById("fl-g");
+    box(fl, 20, 95, 170, 80, "#fff9db", "#fab005", "☀ 빛에너지", 22);
+    box(fl, 250, 80, 280, 110, "#d3f9d8", "#2b8a3e", "엽록체\n광합성", 24, "#2b8a3e");
+    box(fl, 590, 95, 180, 80, "#fff3bf", "#e67700", "포도당", 24);
+    box(fl, 830, 80, 280, 110, "#ffe8cc", "#d9480f", "미토콘드리아\n세포 호흡", 24, "#d9480f");
+    box(fl, 1170, 95, 100, 80, "#ffd43b", "#e67700", "ATP", 26);
+    arrow(fl, 192, 135, 244, 135); arrow(fl, 532, 135, 584, 135); arrow(fl, 772, 135, 824, 135); arrow(fl, 1112, 135, 1164, 135);
+    arrow(fl, 1272, 135, 1330, 135);
+    fl.appendChild(el("text", { x: 1340, y: 128, "font-size": 20, "font-weight": 900, fill: "#161b28" }, "생명"));
+    fl.appendChild(el("text", { x: 1340, y: 152, "font-size": 20, "font-weight": 900, fill: "#161b28" }, "활동"));
+    /* 9: ATP 쓰임 */
+    var us = document.getElementById("us-g");
+    us.appendChild(el("circle", { cx: 700, cy: 125, r: 62, fill: "#ffd43b", stroke: "#e67700", "stroke-width": 5 }));
+    us.appendChild(el("text", { x: 700, y: 137, "font-size": 34, "font-weight": 900, fill: "#161b28", "text-anchor": "middle" }, "ATP"));
+    var U = [["💪 근육 운동", "기계 에너지", 120, 50], ["🧱 물질 합성 · 능동 수송", "화학 에너지", 120, 180], ["⚡ 신경 신호 전달", "전기 에너지", 980, 30], ["✨ 반딧불이의 빛", "빛에너지", 980, 125], ["🌡 체온 유지", "열에너지", 980, 220]];
+    U.forEach(function (u) {
+      var left = u[2] < 700;
+      us.appendChild(el("line", { x1: left ? 636 : 764, y1: 125, x2: left ? u[2] + 320 : u[2] - 12, y2: u[3] - 6, stroke: "#adb5bd", "stroke-width": 4 }));
+      us.appendChild(el("text", { x: u[2], y: u[3], "font-size": 25, "font-weight": 900, fill: "#161b28" }, u[0]));
+      us.appendChild(el("text", { x: u[2], y: u[3] + 26, "font-size": 19, "font-weight": 800, fill: "#e8590c" }, u[1]));
+    });
+    /* 10: 에너지 막대 */
+    var bl = document.getElementById("bl-g"), K = 0.075;
+    function bar(y, segs, label) {
+      bl.appendChild(el("text", { x: 190, y: y + 38, "font-size": 23, "font-weight": 900, fill: "#161b28", "text-anchor": "end" }, label));
+      var x = 202, tot = 0;
+      segs.forEach(function (s) { var w = s[0] * K * 4.6; bl.appendChild(el("rect", { x: x, y: y, width: w, height: 60, fill: s[1] })); bl.appendChild(el("text", { x: x + w / 2, y: y + 38, "font-size": 21, "font-weight": 900, fill: "#161b28", "text-anchor": "middle" }, s[2])); x += w; tot += s[0]; });
+      bl.appendChild(el("text", { x: x + 12, y: y + 38, "font-size": 23, "font-weight": 900, fill: "#161b28" }, tot + " kcal"));
+    }
+    bar(40, [[2800, "#ffd8a8", "아침 · 점심 · 저녁 · 간식"]], "1일 섭취량");
+    bar(150, [[1500, "#d0bfff", "기초 대사량 1500"], [900, "#a5d8ff", "활동 대사량 900"]], "1일 소비량");
+  })();
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

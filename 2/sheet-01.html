@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 세포의 물질대사와 에너지 (세포와 물질대사 Ⅱ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-01.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">세포와 물질대사 · Ⅱ 물질대사와 에너지 · 01 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 세포의 물질대사와 에너지</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 물질대사</h2>
+  <ul>
+    <li>생명을 유지하기 위해 세포에서 일어나는 모든 화학 반응 → <b class="blank" data-n="1">물질대사</b></li>
+    <li>반응마다 생체 촉매인 <b class="blank" data-n="2">효소</b>가 관여하고, 에너지의 출입이 함께 일어난다</li>
+    <li>물질대사는 체온에서 여러 단계로 에너지를 조금씩 내놓는다 (연소: 한 단계로, 높은 온도에서 한꺼번에)</li>
+  </ul>
+  <table>
+    <tr><th style="width:22%">구분</th><th>물질 변화</th><th style="width:22%">에너지</th><th style="width:26%">예</th></tr>
+    <tr><td><b class="blank" data-n="3">동화 작용</b></td><td>작은 분자 → 큰 분자 (합성)</td><td><b class="blank" data-n="4">흡열 반응</b></td><td>광합성, 단백질 합성</td></tr>
+    <tr><td><b class="blank" data-n="5">이화 작용</b></td><td>큰 분자 → 작은 분자 (분해)</td><td><b class="blank" data-n="6">발열 반응</b></td><td>세포 호흡, 소화</td></tr>
+  </table>
+
+  <h2>② ATP</h2>
+  <ul>
+    <li>아데닌 + 리보스 + 인산 3개로 된, 세포가 바로 쓰는 에너지 저장 물질 → <b class="blank" data-n="7">ATP</b> (아데노신 삼인산)</li>
+    <li>인산과 인산 사이의 결합으로, 끊어질 때 많은 에너지가 나온다 → <b class="blank" data-n="8">고에너지 인산 결합</b></li>
+    <li>ATP → <b class="blank" data-n="9">ADP</b>(아데노신 이인산) + 무기 인산 + 에너지(약 7.3 kcal/mol)</li>
+    <li>세포 호흡의 에너지로 ADP + 무기 인산 → ATP가 다시 만들어진다 (계속 순환)</li>
+  </ul>
+
+  <h2>③ 에너지의 전환 · ④ 에너지 균형</h2>
+  <ul>
+    <li>엽록체에서 빛에너지를 포도당의 화학 에너지로 저장 → <b class="blank" data-n="10">광합성</b></li>
+    <li>미토콘드리아에서 포도당의 화학 에너지를 ATP로 옮김 → <b class="blank" data-n="11">세포 호흡</b></li>
+    <li>ATP의 화학 에너지가 기계 · 화학 · 전기 · 빛 · 열 에너지로 바뀌는 것 → <b class="blank" data-n="12">에너지 전환</b> (근육 운동, 물질 합성 · 능동 수송, 신경 전달, 반딧불이 발광, 체온 유지)</li>
+    <li>⚠ ATP는 오래 저장하는 물질이 아니다 — 바로 쓰는 ‘에너지 화폐’ · 오래 저장은 녹말 · 글리코젠 · 지방</li>
+    <li>생명 유지에 필요한 최소한의 에너지량 → <b class="blank" data-n="13">기초 대사량</b> · 1일 소비량 = 기초 대사량 + 활동 대사량</li>
+    <li>섭취 &gt; 소비 → 남는 에너지가 지방으로 저장(체중 증가) · 섭취 &lt; 소비 → 저장 에너지 사용(체중 감소)</li>
+  </ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 이화 작용에 해당하는 것은? <span class="ans">→ ㉢</span><br>
+      ㉠ 광합성 &nbsp; ㉡ 단백질 합성 &nbsp; ㉢ 세포 호흡</p>
+    <p>2. ATP에서 끝의 인산 1개가 떨어지면? <span class="ans">→ ㉠</span><br>
+      ㉠ ADP가 되며 에너지를 방출한다 &nbsp; ㉡ ADP가 되며 에너지를 흡수한다 &nbsp; ㉢ 포도당이 되며 에너지를 저장한다</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>햇빛의 에너지가 내 근육을 움직이기까지의 과정을 ‘광합성’, ‘세포 호흡’, ‘ATP’를 넣어 한 문장으로 쓰세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-01.html · 세포와 물질대사 Ⅱ 01</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>
