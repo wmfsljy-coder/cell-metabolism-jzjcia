@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 발효 (세포와 물질대사 Ⅲ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .g4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 10px; }
+  .g4 .bk { background: #fff; border-radius: 20px; padding: 16px 20px; border-top: 10px solid var(--line); }
+  .g4 .bk h3 { font-size: 30px; margin: 0 0 6px; }
+  .g4 .bk p { font-size: 23px; line-height: 1.42; margin: 0 0 4px; }
+  .c1 { border-top-color: var(--orange) !important; } .c2 { border-top-color: var(--green) !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #s-quiz .opt, #s-check .opt, #s-hook .opt { font-size: 27px; padding: 14px 22px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="싹이 나는 효모 세포들 사이로 기체 방울이 올라온다">
+      <g id="cv-g"></g>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">세포와 물질대사 · Ⅲ 세포호흡과 광합성 · 02</p>
+    <h1>발효</h1>
+    <p class="sub" data-step="1">산소가 없어도 세포는 ATP를 얻는다</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에 산소가 없으면 전자 전달계가 멈춘다고 했습니다. 그런데 효모는 산소 없이도 살아가며 빵을 부풀게 해요. 오늘은 그 방법을 봅니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">그림의 동글동글한 세포가 효모, 올라오는 방울이 오늘의 주인공 기체입니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="산소를 막은 효모" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>산소를 막아 두면 효모는 ATP를 얻을까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>포도당 용액에 효모를 넣고 공기가 들어가지 못하게 마개로 막았다.</p>
+      <p class="mt">산소가 없으니 전자 전달계는 작동하지 못한다.</p>
+      <p class="small mt">이때 효모 세포는 포도당에서 ATP를 얻을 수 있을까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 산소가 없으니 ATP를 전혀 얻지 못한다</div>
+        <div class="opt">㉡ 산소 호흡과 같은 양의 ATP를 얻는다</div>
+        <div class="opt">㉢ 적은 양이지만 ATP를 얻는다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 오늘 수업 속에서 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 질문입니다. 지난 시간에 배운 세포호흡의 세 단계 가운데 산소가 필요 없는 단계가 있었는지 떠올리게 합니다.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>발효</b><span>산소 없이 ATP를 얻는 방법</span></div>
+    <div class="card"><b>NAD⁺ 재생</b><span>해당 과정을 멈추지 않게 하는 열쇠</span></div>
+    <div class="card"><b>알코올 발효</b><span>에탄올과 이산화 탄소가 생긴다</span></div>
+    <div class="card"><b>젖산 발효</b><span>김치 · 요구르트 · 근육 세포</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 갈림길 -->
+<section class="slide" id="s-fork" data-title="피루브산의 갈림길" data-part="① 산소 호흡과 발효">
+  <p class="kicker">① 산소 호흡과 발효 · 피루브산의 갈림길</p>
+  <h2>산소가 있느냐 없느냐에 따라 길이 갈린다</h2>
+  <svg viewBox="0 0 1400 290" width="1400" height="290" aria-label="포도당은 해당 과정으로 피루브산이 된 뒤, 산소가 있으면 미토콘드리아에서 이산화 탄소와 물까지 분해되어 ATP를 약 32분자 얻고, 산소가 없으면 세포질에서 에탄올과 이산화 탄소 또는 젖산이 되어 ATP를 2분자 얻는다">
+    <defs><marker id="fk-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <rect x="30" y="115" width="150" height="56" rx="14" fill="#fff9db" stroke="#f08c00" stroke-width="3"/><text x="105" y="151" font-size="22" font-weight="900" fill="#161b28" text-anchor="middle">포도당</text>
+    <line x1="182" y1="143" x2="385" y2="143" stroke="#495057" stroke-width="5" marker-end="url(#fk-a)"/><text x="283" y="130" font-size="19" font-weight="900" fill="#e67700" text-anchor="middle">해당 과정</text><text x="283" y="168" font-size="17" font-weight="800" fill="#7b8598" text-anchor="middle">세포질 · ATP 2</text>
+    <rect x="395" y="115" width="160" height="56" rx="14" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="3"/><text x="475" y="151" font-size="22" font-weight="900" fill="#161b28" text-anchor="middle">피루브산</text>
+    <g data-step="1">
+      <path d="M555 128 L715 62" stroke="#1c7ed6" stroke-width="5" marker-end="url(#fk-a)" fill="none"/><text x="600" y="78" font-size="20" font-weight="900" fill="#1c7ed6">O₂ 있음</text>
+      <rect x="725" y="30" width="400" height="60" rx="14" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="3"/><text x="925" y="68" font-size="21" font-weight="900" fill="#161b28" text-anchor="middle">미토콘드리아: TCA 회로 → 전자 전달계</text>
+      <text x="1145" y="56" font-size="20" font-weight="900" fill="#161b28">CO₂ + H₂O</text><text x="1145" y="84" font-size="20" font-weight="900" fill="#1864ab">ATP 약 32</text>
+    </g>
+    <g data-step="2">
+      <path d="M555 158 L715 224" stroke="#e8590c" stroke-width="5" marker-end="url(#fk-a)" fill="none"/><text x="600" y="232" font-size="20" font-weight="900" fill="#e8590c">O₂ 없음</text>
+      <rect x="725" y="196" width="400" height="60" rx="14" fill="#fff4e6" stroke="#e8590c" stroke-width="3"/><text x="925" y="234" font-size="21" font-weight="900" fill="#161b28" text-anchor="middle">세포질: 에탄올 + CO₂ 또는 젖산</text>
+      <text x="1145" y="234" font-size="20" font-weight="900" fill="#d9480f">ATP 2</text>
+    </g>
+    <text x="1395" y="285" font-size="18" fill="#7b8598" text-anchor="end">포도당 1분자 기준</text>
+  </svg>
+  <p class="big" data-step="1">산소가 있을 때: 피루브산이 미토콘드리아에서 CO₂와 H₂O까지 완전히 분해 → <b class="blank" data-n="1" data-step="1">산소 호흡</b></p>
+  <p class="big" data-step="2">산소가 없을 때: 세포질에서 유기물을 불완전하게 분해해 ATP를 얻는 과정 → <b class="blank" data-n="2" data-step="2">발효</b></p>
+  <aside class="script">
+    <p>해당 과정까지는 산소가 있든 없든 똑같이 일어납니다. 갈림길은 피루브산 다음입니다.</p>
+    <p data-at="1">빈칸 1번, 산소 호흡. 지난 시간에 배운 세포호흡이 바로 산소를 쓰는 산소 호흡입니다.</p>
+    <p data-at="2">빈칸 2번, 발효. 산소가 없으면 피루브산은 미토콘드리아로 가지 않고 세포질에서 에탄올이나 젖산으로 바뀝니다. 발효는 미토콘드리아가 필요 없어요.</p>
+  </aside>
+</section>
+
+<!-- 5 NAD+ 재생 -->
+<section class="slide soft" id="s-nad" data-title="NAD⁺ 재생" data-part="① 산소 호흡과 발효">
+  <p class="kicker">① 산소 호흡과 발효 · 발효가 꼭 필요한 까닭</p>
+  <h2>빈 바구니를 돌려줘야 해당 과정이 계속된다</h2>
+  <svg viewBox="0 0 1400 270" width="1400" height="270" aria-label="해당 과정에서 NAD+가 수소와 전자를 받아 NADH가 되고, 발효 단계에서 NADH가 수소를 피루브산 쪽으로 넘기면서 다시 NAD+가 되어 해당 과정으로 돌아간다">
+    <defs><marker id="nd-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1c7ed6"/></marker>
+      <marker id="nd-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2b8a3e"/></marker></defs>
+    <rect x="120" y="95" width="420" height="90" rx="18" fill="#fff9db" stroke="#f08c00" stroke-width="4"/>
+    <text x="330" y="135" font-size="24" font-weight="900" fill="#161b28" text-anchor="middle">해당 과정</text><text x="330" y="168" font-size="19" font-weight="800" fill="#495057" text-anchor="middle">포도당 → 피루브산 2 · ATP 2</text>
+    <rect x="860" y="95" width="420" height="90" rx="18" fill="#fff4e6" stroke="#e8590c" stroke-width="4"/>
+    <text x="1070" y="135" font-size="24" font-weight="900" fill="#161b28" text-anchor="middle">발효 단계</text><text x="1070" y="168" font-size="19" font-weight="800" fill="#495057" text-anchor="middle">피루브산 → 에탄올 또는 젖산</text>
+    <path d="M540 110 Q700 10 855 110" fill="none" stroke="#1c7ed6" stroke-width="6" marker-end="url(#nd-b)"/><text x="700" y="48" font-size="21" font-weight="900" fill="#1c7ed6" text-anchor="middle">NADH (수소 · 전자를 실음)</text>
+    <g data-step="3"><path d="M860 170 Q700 270 545 170" fill="none" stroke="#2b8a3e" stroke-width="6" marker-end="url(#nd-g)"/><text x="700" y="250" font-size="21" font-weight="900" fill="#2b8a3e" text-anchor="middle">NAD⁺ (빈 바구니로 돌아옴)</text></g>
+    <text x="1395" y="22" font-size="18" font-weight="800" fill="#c92a2a" text-anchor="end">전자 전달계 ✕ (O₂ 없음)</text>
+  </svg>
+  <p class="big" data-step="1">해당 과정이 계속되려면 수소와 전자를 받아 갈 <b class="blank" data-n="3" data-step="1">NAD⁺</b>가 있어야 한다</p>
+  <p class="big" data-step="2">산소가 없으면 전자 전달계가 멈춰 NADH가 쌓이고 NAD⁺가 바닥난다 → 해당 과정도 멈출 위기</p>
+  <p class="big" data-step="3">발효: NADH의 수소를 피루브산 쪽에 넘겨 NAD⁺를 재생 → 해당 과정이 계속되어 ATP 2분자씩 얻는다</p>
+  <aside class="script">
+    <p>NAD⁺는 수소와 전자를 담아 나르는 바구니라고 생각하면 됩니다. 바구니가 차면 NADH가 돼요.</p>
+    <p data-at="1">빈칸 3번, NAD⁺. 해당 과정에서 포도당의 수소를 받아 가는 것이 NAD⁺입니다. 빈 바구니가 없으면 해당 과정이 멈춥니다.</p>
+    <p data-at="2">산소 호흡에서는 전자 전달계가 NADH를 비워 줬지만, 산소가 없으면 그 길이 막힙니다.</p>
+    <p data-at="3">그래서 발효 단계는 ATP를 만들려고 있는 것이 아니라, 바구니를 비워 해당 과정을 계속 돌리려고 있는 것입니다. 이 점이 오늘 수업의 핵심이에요.</p>
+  </aside>
+</section>
+
+<!-- 6 알코올 발효 -->
+<section class="slide" id="s-alc" data-title="알코올 발효" data-part="② 알코올 발효와 젖산 발효">
+  <p class="kicker">② 알코올 발효와 젖산 발효 · 효모의 방법</p>
+  <h2>탄소 하나를 CO₂로 내보내고 에탄올이 된다</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="피루브산이 이산화 탄소를 내놓고 아세트알데하이드가 된 뒤, NADH의 수소를 받아 에탄올이 되며 NAD+가 재생된다">
+    <defs><marker id="al-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <g id="al-g"></g>
+    <line x1="230" y1="110" x2="430" y2="110" stroke="#495057" stroke-width="5" marker-end="url(#al-a)"/>
+    <line x1="330" y1="110" x2="330" y2="48" stroke="#868e96" stroke-width="3" marker-end="url(#al-a)"/><text x="330" y="38" font-size="21" font-weight="900" fill="#c92a2a" text-anchor="middle">CO₂</text>
+    <line x1="580" y1="110" x2="790" y2="110" stroke="#495057" stroke-width="5" marker-end="url(#al-a)"/>
+    <text x="685" y="150" font-size="19" font-weight="900" fill="#1c7ed6" text-anchor="middle">NADH → NAD⁺</text>
+    <g font-size="20" font-weight="900" fill="#161b28" text-anchor="middle"><text x="140" y="165">피루브산</text><text x="140" y="190" font-size="17" fill="#7b8598">(3탄소)</text>
+      <text x="505" y="165">아세트알데하이드</text><text x="505" y="190" font-size="17" fill="#7b8598">(2탄소)</text>
+      <g data-step="3"><text x="880" y="165">에탄올</text><text x="880" y="190" font-size="17" fill="#7b8598">(2탄소)</text></g></g>
+    <g data-step="1"><rect x="1030" y="40" width="350" height="180" rx="18" fill="#fff9db" stroke="#f08c00" stroke-width="3"/>
+      <g font-size="21" font-weight="900" fill="#161b28"><text x="1050" y="80">누가: 효모 등</text><text x="1050" y="120">어디서: 세포질</text><text x="1050" y="160">포도당 1분자 →</text><text x="1050" y="196" fill="#d9480f">에탄올 2 + CO₂ 2</text></g></g>
+    <text x="1395" y="255" font-size="18" fill="#7b8598" text-anchor="end">⚠ 탄소 골격만 나타냄</text>
+  </svg>
+  <p class="big" data-step="1">알코올 발효를 하는 대표적인 생물 → <b class="blank" data-n="4" data-step="1">효모</b> (산소가 없을 때)</p>
+  <p class="big" data-step="2">피루브산 → 아세트알데하이드 + CO₂ → … : 이 발효 → <b class="blank" data-n="5" data-step="2">알코올 발효</b></p>
+  <p class="big" data-step="3">아세트알데하이드가 NADH의 수소를 받아 <b class="blank" data-n="6" data-step="3">에탄올</b>이 되며 NAD⁺가 재생된다</p>
+  <aside class="script">
+    <p>먼저 효모의 방법입니다. 동그라미 하나가 탄소 하나예요.</p>
+    <p data-at="1">빈칸 4번, 효모. 효모는 산소가 있으면 산소 호흡을, 없으면 알코올 발효를 하는 곰팡이 무리의 미생물입니다.</p>
+    <p data-at="2">빈칸 5번, 알코올 발효. 피루브산에서 탄소 하나가 이산화 탄소로 빠져 아세트알데하이드가 됩니다. 알코올 발효에서는 기체가 나와요.</p>
+    <p data-at="3">빈칸 6번, 에탄올. 아세트알데하이드가 NADH의 수소를 받아 에탄올이 되고, 이때 NAD⁺가 다시 생깁니다. 앞 장면의 빈 바구니가 여기서 돌아오는 거예요.</p>
+  </aside>
+</section>
+
+<!-- 7 발효관 실험 -->
+<section class="slide soft" id="s-tube" data-title="효모 발효관 실험" data-part="② 알코올 발효와 젖산 발효">
+  <p class="kicker">② 알코올 발효와 젖산 발효 · 실험으로 확인</p>
+  <h2>막힌 관 꼭대기에 기체가 모인다</h2>
+  <svg viewBox="0 0 1400 290" width="1400" height="290" aria-label="발효관 세 개에 효모와 포도당 용액, 효모와 증류수, 증류수와 포도당 용액을 넣었더니 효모와 포도당을 넣은 발효관의 막힌 관에만 기체가 많이 모였다">
+    <g id="tb-g"></g>
+    <g data-step="2"><rect x="1000" y="40" width="380" height="200" rx="18" fill="#fff" stroke="#2b8a3e" stroke-width="3"/>
+      <g font-size="21" font-weight="900" fill="#161b28"><text x="1020" y="80">A에 수산화 칼륨(KOH)</text><text x="1020" y="112">용액을 넣으면</text><text x="1020" y="152" fill="#2b8a3e">→ 기체가 흡수되어</text><text x="1020" y="184" fill="#2b8a3e">　부피가 줄어든다</text><text x="1020" y="222" font-size="18" fill="#7b8598">KOH는 CO₂를 흡수한다</text></g></g>
+    <text x="1395" y="285" font-size="18" fill="#7b8598" text-anchor="end">⚠ 실험 모식도 · 약 35 ℃에서 같은 시간</text>
+  </svg>
+  <p class="big" data-step="1">효모 + 포도당 용액(A)에서만 기체가 많이 모인다 → 효모가 포도당을 발효해 기체를 만든다</p>
+  <p class="big" data-step="2">수산화 칼륨 용액에 흡수되는 이 기체 → <b class="blank" data-n="7" data-step="2">이산화 탄소</b></p>
+  <p class="big" data-step="3">효모 또는 포도당을 뺀 B, C → 결과를 비교하기 위한 <b class="blank" data-n="8" data-step="3">대조군</b></p>
+  <aside class="script">
+    <p>발효관은 한쪽 관이 막혀 있어 생긴 기체가 막힌 관 꼭대기에 모입니다. A는 효모와 포도당, B는 효모와 증류수, C는 증류수와 포도당입니다.</p>
+    <p data-at="1">효모와 포도당이 모두 있어야 기체가 생깁니다.</p>
+    <p data-at="2">빈칸 7번, 이산화 탄소. 수산화 칼륨 용액은 이산화 탄소를 흡수하므로 기체 부피가 줄어듭니다.</p>
+    <p data-at="3">빈칸 8번, 대조군. B와 C에서 기체가 거의 생기지 않으니 기체는 효모가 포도당을 발효해 만든 것입니다. A 용액에서 술 냄새가 나는 것으로 에탄올도 확인할 수 있어요. 알코올 발효에서는 기체가 생기지 않는다고 생각하는 학생이 많으니 이 실험으로 바로잡습니다.</p>
+  </aside>
+</section>
+
+<!-- 8 젖산 발효 -->
+<section class="slide" id="s-lac" data-title="젖산 발효" data-part="② 알코올 발효와 젖산 발효">
+  <p class="kicker">② 알코올 발효와 젖산 발효 · 젖산균과 근육 세포의 방법</p>
+  <h2>탄소를 버리지 않고 곧바로 젖산이 된다</h2>
+  <svg viewBox="0 0 1400 240" width="1400" height="240" aria-label="피루브산이 NADH의 수소를 받아 곧바로 젖산이 되며 NAD+가 재생된다. 이산화 탄소는 나오지 않는다">
+    <defs><marker id="lc-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <g id="lc-g"></g>
+    <line x1="230" y1="100" x2="530" y2="100" stroke="#495057" stroke-width="5" marker-end="url(#lc-a)"/>
+    <text x="380" y="140" font-size="19" font-weight="900" fill="#1c7ed6" text-anchor="middle">NADH → NAD⁺</text>
+    <text x="380" y="70" font-size="19" font-weight="900" fill="#7b8598" text-anchor="middle">CO₂ 나오지 않음</text>
+    <g font-size="20" font-weight="900" fill="#161b28" text-anchor="middle"><text x="140" y="155">피루브산</text><text x="140" y="180" font-size="17" fill="#7b8598">(3탄소)</text>
+      <g data-step="2"><text x="620" y="155">젖산</text><text x="620" y="180" font-size="17" fill="#7b8598">(3탄소)</text></g></g>
+    <g data-step="3"><rect x="800" y="30" width="580" height="180" rx="18" fill="#ebfbee" stroke="#2b8a3e" stroke-width="3"/>
+      <g font-size="21" font-weight="900" fill="#161b28"><text x="820" y="70">누가: 젖산균 · 산소가 부족한 근육 세포</text><text x="820" y="110">어디서: 세포질</text><text x="820" y="150">포도당 1분자 → 젖산 2</text><text x="820" y="190" fill="#2b8a3e">알코올 발효와 달리 기체가 생기지 않는다</text></g></g>
+    <text x="1395" y="235" font-size="18" fill="#7b8598" text-anchor="end">⚠ 탄소 골격만 나타냄</text>
+  </svg>
+  <p class="big" data-step="1">피루브산이 NADH의 수소를 직접 받아 바뀌는 발효 → <b class="blank" data-n="9" data-step="1">젖산 발효</b></p>
+  <p class="big" data-step="2">피루브산(3탄소) → <b class="blank" data-n="10" data-step="2">젖산</b>(3탄소) · NAD⁺ 재생 · CO₂ 없음</p>
+  <p class="big" data-step="3">격렬한 운동으로 산소 공급이 모자란 근육 세포도 젖산 발효로 ATP를 보충한다</p>
+  <aside class="script">
+    <p>두 번째 방법입니다. 알코올 발효와 비교하며 보게 합니다.</p>
+    <p data-at="1">빈칸 9번, 젖산 발효. 피루브산이 곧바로 NADH의 수소를 받습니다. 단계가 하나뿐이에요.</p>
+    <p data-at="2">빈칸 10번, 젖산. 탄소 세 개가 그대로 남으니 이산화 탄소가 나오지 않습니다.</p>
+    <p data-at="3">사람의 근육 세포도 산소가 모자라면 젖산 발효를 합니다. 숨이 가쁠 정도로 달릴 때 근육에서 일어나는 일이에요.</p>
+  </aside>
+</section>
+
+<!-- 9 효율 비교 -->
+<section class="slide soft" id="s-eff" data-title="산소 호흡과 발효의 효율" data-part="③ 발효의 효율과 이용">
+  <p class="kicker">③ 발효의 효율과 이용 · 남는 에너지</p>
+  <h2>발효는 산소 호흡의 약 16분의 1만 얻는다</h2>
+  <svg viewBox="0 0 1400 200" width="1400" height="200" aria-label="포도당 1분자당 ATP는 산소 호흡이 약 32분자, 발효가 2분자이다">
+    <g font-size="23" font-weight="900" fill="#161b28"><text x="190" y="66" text-anchor="end">산소 호흡</text><text x="190" y="156" text-anchor="end">발효</text></g>
+    <g data-step="1"><rect x="210" y="34" width="960" height="50" rx="10" fill="#74c0fc"/><text x="1185" y="68" font-size="23" font-weight="900" fill="#1864ab">ATP 약 32</text></g>
+    <g data-step="2"><rect x="210" y="124" width="60" height="50" rx="10" fill="#ffa94d"/><text x="285" y="158" font-size="23" font-weight="900" fill="#d9480f">ATP 2</text></g>
+    <line x1="210" y1="20" x2="210" y2="190" stroke="#495057" stroke-width="3"/>
+    <text x="1395" y="195" font-size="18" fill="#7b8598" text-anchor="end">포도당 1분자 기준</text>
+  </svg>
+  <p class="big" data-step="1">발효는 미토콘드리아 없이 <b class="blank" data-n="11" data-step="1">세포질</b>에서만 일어난다</p>
+  <p class="big" data-step="2">발효의 ATP 순생성 → 포도당 1분자당 <b class="blank" data-n="12" data-step="2">2분자</b> (해당 과정에서만 생김)</p>
+  <p class="big" data-step="3">⚠ 에탄올 · 젖산에는 에너지가 아직 많이 남아 있다 → 불완전 분해라서 효율이 낮다</p>
+  <aside class="script">
+    <p>같은 포도당 한 분자에서 얻는 ATP를 비교합니다.</p>
+    <p data-at="1">빈칸 11번, 세포질. 발효는 해당 과정과 그 뒤 단계 모두 세포질에서 일어납니다. 발효가 미토콘드리아에서 일어난다는 오개념을 짚어 줍니다.</p>
+    <p data-at="2">빈칸 12번, 2분자. 발효 단계에서는 ATP가 생기지 않아 해당 과정의 2분자가 전부입니다.</p>
+    <p data-at="3">에탄올이 불에 잘 타는 것을 떠올리게 합니다. 에너지가 많이 남아 있다는 증거예요. 그래서 같은 ATP를 얻으려면 발효는 포도당을 훨씬 많이 써야 합니다.</p>
+  </aside>
+</section>
+
+<!-- 10 이용 -->
+<section class="slide" id="s-use" data-title="생활 속 발효" data-part="③ 발효의 효율과 이용">
+  <p class="kicker">③ 발효의 효율과 이용 · 식탁 위의 발효</p>
+  <h2>빵 · 술 · 김치 · 요구르트</h2>
+  <div class="g4">
+    <div class="bk c1" data-step="1"><h3>🍞 빵</h3><p>효모의 알코올 발효로 생긴 <b>CO₂</b>가 반죽을 부풀린다 · 에탄올은 굽는 동안 날아간다</p></div>
+    <div class="bk c1" data-step="1"><h3>🍶 막걸리 · 포도주</h3><p>효모가 당을 발효해 <b>에탄올</b>을 만든다</p></div>
+    <div class="bk c2" data-step="2"><h3>🥬 김치</h3><p>젖산이 쌓여 신맛이 나고, 산성이 되어 다른 세균이 잘 자라지 못한다</p></div>
+    <div class="bk c2" data-step="2"><h3>🥛 요구르트 · 치즈</h3><p>우유의 젖당을 발효해 <b>젖산</b>을 만든다 · 단백질이 엉겨 걸쭉해진다</p></div>
+  </div>
+  <p class="big mt" data-step="2">김치 · 요구르트에서 젖산 발효를 하는 미생물 → <b class="blank" data-n="13" data-step="2">젖산균</b></p>
+  <p class="big" data-step="3">발효 식품은 맛 · 향이 좋아지고 오래 보관할 수 있다</p>
+  <aside class="script">
+    <p>발효는 오래전부터 음식을 만드는 데 쓰였습니다.</p>
+    <p data-at="1">빵과 술은 효모의 알코올 발효입니다. 빵은 이산화 탄소를, 술은 에탄올을 이용해요.</p>
+    <p data-at="2">빈칸 13번, 젖산균. 김치와 요구르트의 신맛은 젖산 때문입니다.</p>
+    <p data-at="3">발효 산물이 다른 미생물이 자라기 어려운 환경을 만들어 음식을 오래 보관할 수 있게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide soft" id="s-check" data-title="확인 — 산소를 막은 효모" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>산소를 막아 두면 효모는 ATP를 얻을까?</h2>
+  <div class="opts" style="max-width:1250px">
+    <div class="opt wrong" data-step="1">㉠ 산소가 없으니 ATP를 전혀 얻지 못한다</div>
+    <div class="opt wrong" data-step="1">㉡ 산소 호흡과 같은 양의 ATP를 얻는다</div>
+    <div class="opt right" data-step="1">㉢ 적은 양이지만 ATP를 얻는다</div>
+  </div>
+  <p class="big mt2" data-step="1">정답 ㉢ — 알코올 발효로 NAD⁺를 재생해 해당 과정을 계속하며 포도당 1분자당 ATP 2분자를 얻는다</p>
+  <aside class="script">
+    <p>첫 추리 질문으로 돌아왔습니다. 손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉢입니다. 해당 과정은 산소가 필요 없고, 발효가 NAD⁺를 돌려줘 해당 과정이 멈추지 않습니다. 처음 생각이 어떻게 바뀌었는지 한 명에게 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>산소가 없으면 바구니를 비우는 발효로</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">O₂ 있음 → <b>산소 호흡</b>(ATP 약 32) · O₂ 없음 → <b>발효</b>(ATP 2, <b>세포질</b>)</li>
+    <li data-k="2" data-step="2">발효의 핵심: NADH → <b>NAD⁺</b> 재생 → 해당 과정이 계속된다</li>
+    <li data-k="3" data-step="3"><b>효모</b>의 <b>알코올 발효</b>: 피루브산 → 아세트알데하이드 + <b>이산화 탄소</b> → <b>에탄올</b></li>
+    <li data-k="4" data-step="4"><b>젖산균</b> · 근육 세포의 <b>젖산 발효</b>: 피루브산 → <b>젖산</b> (CO₂ 없음)</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">두 발효의 차이를 이산화 탄소가 나오느냐로 한 문장으로 말하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 빵 반죽을 부풀게 하는 기체는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 산소</div>
+        <div class="opt right" data-step="1">㉡ 이산화 탄소</div>
+        <div class="opt wrong" data-step="1">㉢ 수소</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 젖산 발효에 대한 설명으로 옳은 것은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 미토콘드리아에서 일어난다</div>
+        <div class="opt wrong" data-step="2">㉡ CO₂가 발생한다</div>
+        <div class="opt right" data-step="2">㉢ NAD⁺가 재생된다</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. 효모의 알코올 발효로 생긴 이산화 탄소입니다.</p>
+    <p data-at="2">2번은 ㉢. 젖산 발효는 세포질에서 일어나고 이산화 탄소가 나오지 않습니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기 · 다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>발효 식품 조사 계획 세우기</h2>
+  <div class="cols">
+    <div class="card"><h3>우리 식탁의 발효</h3><p>된장, 식빵, 김치, 요구르트 가운데 하나를 골라 어떤 미생물이 어떤 발효를 하는지, 무엇이 생기는지, 어떻게 확인할지 조사 계획을 세워 봅시다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 03 엽록체와 광합성의 과정</h3><p>세포호흡이 포도당을 분해한다면, 포도당은 어디서 만들어질까요? 빛에너지로 포도당을 만드는 엽록체를 봅니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>조사 계획은 모둠별로 미생물, 발효 종류, 생성물, 확인 방법 네 칸으로 정리하게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  (function () {
+    var ns = "http://www.w3.org/2000/svg";
+    function el(tag, at, txt) { var e = document.createElementNS(ns, tag); for (var k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; return e; }
+    /* 표지: 효모와 기체 방울 */
+    var cv = document.getElementById("cv-g");
+    [[520, 240, 1.2], [800, 180, 1.4], [1080, 250, 1.1], [660, 330, 0.9], [960, 340, 0.95]].forEach(function (y, i) {
+      cv.appendChild(el("ellipse", { cx: y[0], cy: y[1], rx: 80 * y[2], ry: 62 * y[2], fill: "#ffe066", stroke: "#f08c00", "stroke-width": 5 }));
+      cv.appendChild(el("ellipse", { cx: y[0] + 78 * y[2], cy: y[1] - 40 * y[2], rx: 26 * y[2], ry: 22 * y[2], fill: "#ffe066", stroke: "#f08c00", "stroke-width": 5 }));
+      cv.appendChild(el("circle", { cx: y[0] - 12 * y[2], cy: y[1] + 6 * y[2], r: 18 * y[2], fill: "#ffd43b", stroke: "#e67700", "stroke-width": 3 }));
+    });
+    [[420, 120, 14], [460, 70, 9], [700, 90, 12], [740, 40, 8], [930, 80, 16], [980, 30, 10], [1180, 140, 12], [1220, 90, 8], [620, 160, 8]].forEach(function (b) {
+      cv.appendChild(el("circle", { cx: b[0], cy: b[1], r: b[2], fill: "none", stroke: "#a5d8ff", "stroke-width": 4 }));
+    });
+    /* 탄소 동그라미 */
+    function cs(g, pts, fill, stroke) { pts.forEach(function (p) { g.appendChild(el("circle", { cx: p[0], cy: p[1], r: 18, fill: fill, stroke: stroke, "stroke-width": 3 })); g.appendChild(el("text", { x: p[0], y: p[1] + 6, "font-size": 17, "font-weight": 900, fill: "#161b28", "text-anchor": "middle" }, "C")); }); }
+    var al = document.getElementById("al-g");
+    cs(al, [[95, 110], [140, 110], [185, 110]], "#b2f2bb", "#2b8a3e");
+    cs(al, [[483, 110], [528, 110]], "#ffd8a8", "#e8590c");
+    var et = el("g", { "data-step": 3 }); al.appendChild(et); cs(et, [[858, 110], [903, 110]], "#ffec99", "#f08c00");
+    var lc = document.getElementById("lc-g");
+    cs(lc, [[95, 100], [140, 100], [185, 100]], "#b2f2bb", "#2b8a3e");
+    var lq = el("g", { "data-step": 2 }); lc.appendChild(lq); cs(lq, [[575, 100], [620, 100], [665, 100]], "#d0bfff", "#5f3dc4");
+    /* 발효관 */
+    var tb = document.getElementById("tb-g");
+    function tube(x, gas, lab, sub, step) {
+      var g = el("g", {}); tb.appendChild(g);
+      var parts = [["rect", { x: x, y: 30, width: 50, height: 200, rx: 25 }], ["rect", { x: x, y: 195, width: 175, height: 45, rx: 22 }], ["rect", { x: x + 125, y: 120, width: 50, height: 120 }], ["ellipse", { cx: x + 150, cy: 115, rx: 62, ry: 30 }]];
+      parts.forEach(function (p) { var a = Object.assign({}, p[1], { fill: "#495057", stroke: "#495057", "stroke-width": 8 }); g.appendChild(el(p[0], a)); });
+      parts.forEach(function (p) { var a = Object.assign({}, p[1], { fill: "#ffec99" }); g.appendChild(el(p[0], a)); });
+      g.appendChild(el("ellipse", { cx: x + 150, cy: 115, rx: 62, ry: 30, fill: "none", stroke: "#495057", "stroke-width": 4 }));
+      if (gas) { var gg = el("g", { "data-step": step }); g.appendChild(gg);
+        gg.appendChild(el("rect", { x: x + 4, y: 34, width: 42, height: gas, rx: 21, fill: "#fff" }));
+        if (gas > 40) gg.appendChild(el("text", { x: x + 25, y: 34 + gas / 2 + 7, "font-size": 18, "font-weight": 900, fill: "#c92a2a", "text-anchor": "middle" }, "기체"));
+        else gg.appendChild(el("text", { x: x - 10, y: 48, "font-size": 18, "font-weight": 900, fill: "#c92a2a", "text-anchor": "end" }, "아주 조금")); }
+      g.appendChild(el("text", { x: x + 88, y: 264, "font-size": 20, "font-weight": 900, fill: "#161b28", "text-anchor": "middle" }, lab));
+      g.appendChild(el("text", { x: x + 88, y: 286, "font-size": 17, "font-weight": 800, fill: "#7b8598", "text-anchor": "middle" }, sub));
+    }
+    tube(90, 110, "A", "효모 + 포도당 용액", 1);
+    tube(390, 12, "B", "효모 + 증류수", 1);
+    tube(690, 0, "C", "증류수 + 포도당 용액", 1);
+  })();
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
