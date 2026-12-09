@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 세포막을 통한 물질 이동 (세포와 물질대사 Ⅰ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-01.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">세포와 물질대사 · Ⅰ 세포 · 03 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 세포막을 통한 물질 이동</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 세포막의 구조</h2>
+  <ul>
+    <li>인지질 2중층에 박혀 있거나 붙어 있는 단백질 → <b class="blank" data-n="1">막단백질</b> (통로 단백질, 운반체 단백질 등)</li>
+    <li>인지질과 단백질이 모자이크처럼 배열되어 옆으로 움직인다 → <b class="blank" data-n="2">유동 모자이크 모델</b></li>
+  </ul>
+
+  <h2>② 에너지를 쓰지 않는 이동</h2>
+  <ul>
+    <li>세포막이 물질을 골라서 통과시키는 성질 → <b class="blank" data-n="3">선택적 투과성</b></li>
+    <li>물질이 농도가 높은 쪽에서 낮은 쪽으로 퍼져 나가는 이동(에너지 쓰지 않음) → <b class="blank" data-n="4">확산</b> · O₂, CO₂, 지용성 물질은 인지질층을 그대로 통과</li>
+    <li>막단백질을 통해 농도 기울기를 따라 이동 → <b class="blank" data-n="5">촉진 확산</b> (포도당, 이온)</li>
+    <li><b class="blank" data-n="6">통로 단백질</b>: 물질이 지나가는 구멍(이온, 물) · 운반체 단백질: 물질과 결합 후 모양을 바꿔 운반(포도당)</li>
+    <li>⚠ 촉진 확산도 농도 기울기를 따르므로 ATP를 쓰지 않는다</li>
+  </ul>
+
+  <h2>③ 삼투</h2>
+  <ul>
+    <li>물(용매)은 지나가고 용질은 지나가지 못하는 막 → <b class="blank" data-n="7">반투과성 막</b></li>
+    <li>반투과성 막을 사이에 두고 물이 용질 농도가 낮은 쪽에서 높은 쪽으로 이동하는 현상 → <b class="blank" data-n="8">삼투</b> (⚠ 진한 쪽 → 묽은 쪽이 아니다)</li>
+  </ul>
+  <table>
+    <tr><th style="width:18%">용액</th><th>적혈구</th><th>식물 세포</th></tr>
+    <tr><td>저장액</td><td>물이 들어와 부풀다 터짐 (용혈)</td><td>팽팽해짐 (세포벽 덕분에 안 터짐)</td></tr>
+    <tr><td>등장액</td><td>변화 없음</td><td>변화 거의 없음</td></tr>
+    <tr><td>고장액</td><td>물이 빠져나가 쭈그러듦</td><td>세포막이 세포벽에서 떨어짐 → <b class="blank" data-n="9">원형질 분리</b></td></tr>
+  </table>
+
+  <h2>④ 에너지를 쓰는 이동</h2>
+  <ul>
+    <li>에너지를 써서 농도가 낮은 쪽에서 높은 쪽으로 물질을 옮기는 것 → <b class="blank" data-n="10">능동 수송</b></li>
+    <li>Na⁺-K⁺ 펌프: <b class="blank" data-n="11">ATP</b> 1개를 써서 Na⁺ 3개를 밖으로, K⁺ 2개를 안으로 · 예: 신경 세포, 뿌리털의 무기 염류 흡수</li>
+    <li><b class="blank" data-n="12">세포내 섭취</b>: 세포막이 큰 물질을 감싸 소낭으로 들여온다 (백혈구가 세균을 삼킴)</li>
+    <li><b class="blank" data-n="13">세포외 배출</b>: 소낭이 세포막과 합쳐져 물질을 내보낸다 (이자 세포의 소화 효소 분비)</li>
+  </ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 폐포의 산소가 세포막을 지나 혈액으로 들어가는 방식은? <span class="ans">→ ㉡</span><br>
+      ㉠ 능동 수송 &nbsp; ㉡ 확산 &nbsp; ㉢ 세포외 배출</p>
+    <p>2. 적혈구를 진한 소금물(고장액)에 넣으면? <span class="ans">→ ㉠</span><br>
+      ㉠ 물이 빠져나가 쭈그러든다 &nbsp; ㉡ 물이 들어와 터진다 &nbsp; ㉢ 원형질 분리가 일어난다</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>소금에 절인 배추가 흐물흐물해지는 까닭을 ‘삼투’와 ‘원형질 분리’를 넣어 한 문장으로 쓰세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-03.html · 세포와 물질대사 Ⅰ 03</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 세포막을 통한 물질 이동 (세포와 물질대사 Ⅰ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .f2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 14px; }
+  .f2 .bk { background: #fff; border-radius: 20px; padding: 14px 22px; border-top: 10px solid var(--line); }
+  .f2 .bk h3 { font-size: 30px; margin: 0 0 4px; }
+  .f2 .bk p { font-size: 24px; line-height: 1.42; margin: 0 0 4px; }
+  .c1 { border-top-color: var(--green) !important; } .c2 { border-top-color: var(--orange) !important; } .c3 { border-top-color: var(--violet) !important; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #s-quiz .opt, #s-check .opt, #s-hook .opt { font-size: 27px; padding: 14px 22px; }
+  table.ledger.cmp { font-size: 26px; }
+  table.ledger.cmp td, table.ledger.cmp th { padding: 11px 14px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="인지질 2중층으로 된 세포막을 작은 분자는 그대로 지나가고, 다른 분자는 막단백질을 통해 지나간다">
+      <g id="cv-mem"></g>
+      <rect x="760" y="150" width="80" height="170" rx="26" fill="#9775fa" opacity=".9"/>
+      <g data-step="1">
+        <g fill="#ff6b6b"><circle cx="420" cy="90" r="11"/><circle cx="500" cy="120" r="11"/><circle cx="460" cy="60" r="11"/><circle cx="560" cy="80" r="11"/><circle cx="470" cy="380" r="11"/></g>
+        <path d="M480 130 V350" stroke="#ff8787" stroke-width="6" stroke-dasharray="14 10"/>
+        <g fill="#ffd43b"><circle cx="780" cy="80" r="13"/><circle cx="820" cy="100" r="13"/><circle cx="800" cy="390" r="13"/></g>
+        <path d="M800 120 V360" stroke="#ffd43b" stroke-width="6" stroke-dasharray="14 10"/>
+        <g fill="#74c0fc"><circle cx="1120" cy="70" r="9"/><circle cx="1160" cy="95" r="9"/><circle cx="1100" cy="110" r="9"/><circle cx="1180" cy="60" r="9"/><circle cx="1140" cy="390" r="9"/></g>
+      </g>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">세포와 물질대사 · Ⅰ 세포 · 03</p>
+    <h1>세포막을 통한 물질 이동</h1>
+    <p class="sub" data-step="1">세포막은 아무것이나 들여보내지 않는다</p>
+  </div>
+  <aside class="script">
+    <p>Ⅰ 단원의 마지막 시간입니다. 첫 시간에 본 인지질 2중층이 세포막이었죠. 오늘은 물질이 이 막을 어떻게 드나드는지 봅니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">어떤 분자는 막을 그대로 지나가고, 어떤 분자는 단백질 문을 거쳐야 합니다. 세포막은 문지기예요.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="배추 절이기" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>소금에 절인 배추는 왜 숨이 죽을까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>김치를 담글 때 배추를 진한 소금물에 담가 두면 빳빳하던 배추가 흐물흐물해진다.</p>
+      <p class="mt">그릇 바닥에는 물이 고인다.</p>
+      <p class="small mt">물은 어느 쪽으로 이동했을까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 소금물이 배추 세포 안으로 들어갔다</div>
+        <div class="opt">㉡ 배추 세포 안의 물이 소금물 쪽으로 빠져나왔다</div>
+        <div class="opt">㉢ 물은 이동하지 않고 소금만 들어갔다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 오늘 수업 속에서 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 질문입니다. 절인 배추에서 물은 어디로 갔을까요?</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 진한 소금물이 안으로 스며든다는 ㉠을 고르는 학생이 많아요. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>세포막 구조</b><span>인지질 2중층과 막단백질</span></div>
+    <div class="card"><b>확산</b><span>진한 곳에서 묽은 곳으로 저절로</span></div>
+    <div class="card"><b>삼투</b><span>막을 사이에 둔 물의 이동</span></div>
+    <div class="card"><b>능동 수송</b><span>에너지를 써서 거꾸로</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 세포막 구조 -->
+<section class="slide" id="s-mem" data-title="세포막의 구조" data-part="① 세포막의 구조">
+  <p class="kicker">① 세포막의 구조 · 기름 바다에 뜬 단백질</p>
+  <h2>인지질 2중층에 단백질이 박혀 있다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="인지질 2중층 사이에 통로 단백질과 운반체 단백질이 박혀 있고, 바깥쪽에 붙어 있는 단백질도 있다. 성분들은 옆으로 움직인다">
+    <g id="mem-g"></g>
+    <rect x="395" y="38" width="34" height="224" rx="14" fill="#b197fc" stroke="#5f3dc4" stroke-width="3"/><rect x="451" y="38" width="34" height="224" rx="14" fill="#b197fc" stroke="#5f3dc4" stroke-width="3"/>
+    <path d="M760 40 C700 40 700 140 730 150 C700 160 700 262 760 262 H840 C900 262 900 160 870 150 C900 140 900 40 840 40 Z" fill="#ffc078" stroke="#d9480f" stroke-width="3"/>
+    <ellipse cx="1120" cy="52" rx="60" ry="22" fill="#8ce99a" stroke="#2b8a3e" stroke-width="3"/>
+    <text x="30" y="24" font-size="21" font-weight="800" fill="#495057">세포 밖</text><text x="30" y="292" font-size="21" font-weight="800" fill="#495057">세포 안</text>
+    <g data-step="1" font-size="21" font-weight="900" text-anchor="middle"><text x="440" y="22" fill="#5f3dc4">통로 단백질</text><text x="800" y="22" fill="#d9480f">운반체 단백질</text><text x="1120" y="22" fill="#2b8a3e">표면 단백질</text></g>
+    <g data-step="1" font-size="21" font-weight="900" fill="#1864ab"><text x="1230" y="155">인지질</text><text x="1230" y="180">2중층</text></g>
+    <g data-step="2" fill="none" stroke="#e03131" stroke-width="5" stroke-linecap="round"><path d="M200 150 h110 M210 140 l-10 10 10 10 M300 140 l10 10 -10 10"/><path d="M960 150 h110 M970 140 l-10 10 10 10 M1060 140 l10 10 -10 10"/></g>
+    <text x="1395" y="298" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모식도</text>
+  </svg>
+  <p class="big" data-step="1">인지질 2중층에 박혀 있거나 붙어 있는 단백질 → <b class="blank" data-n="1" data-step="1">막단백질</b> (통로 단백질, 운반체 단백질 등)</p>
+  <p class="big" data-step="2">인지질과 단백질이 모자이크처럼 배열되어 옆으로 움직인다 → <b class="blank" data-n="2" data-step="2">유동 모자이크 모델</b></p>
+  <aside class="script">
+    <p>세포막을 옆에서 자른 모습입니다. 파란 머리와 회색 꼬리가 지난 시간에 본 인지질 2중층이에요.</p>
+    <p data-at="1">빈칸 1번, 막단백질. 막을 관통하는 통로 단백질과 운반체 단백질, 표면에 붙은 단백질이 있습니다. 물질이 드나드는 문 역할을 합니다.</p>
+    <p data-at="2">빈칸 2번, 유동 모자이크 모델. 단백질이 모자이크처럼 박혀 있고, 인지질과 단백질이 고정되지 않고 옆으로 움직입니다. 기름 바다에 단백질 배가 떠 있는 모습을 떠올리게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 5 선택적 투과성·확산 -->
+<section class="slide" id="s-diff" data-title="선택적 투과성과 확산" data-part="② 에너지를 쓰지 않는 이동">
+  <p class="kicker">② 에너지를 쓰지 않는 이동 · 진한 곳에서 묽은 곳으로</p>
+  <h2>작은 분자는 인지질층을 그대로 지나간다</h2>
+  <svg viewBox="0 0 1400 280" width="1400" height="280" aria-label="산소와 이산화 탄소는 인지질층을 통과해 농도가 낮은 쪽으로 이동하고, 포도당과 이온은 인지질층에 막힌다">
+    <g id="df-g"></g>
+    <text x="30" y="34" font-size="21" font-weight="800" fill="#495057">세포 밖 (O₂ 농도 높음)</text><text x="30" y="272" font-size="21" font-weight="800" fill="#495057">세포 안 (O₂ 농도 낮음)</text>
+    <g fill="#ff6b6b" stroke="#c92a2a" stroke-width="2"><circle cx="360" cy="40" r="11"/><circle cx="420" cy="58" r="11"/><circle cx="480" cy="34" r="11"/><circle cx="540" cy="60" r="11"/><circle cx="600" cy="38" r="11"/><circle cx="450" cy="250" r="11"/></g>
+    <g data-step="2" fill="none" stroke="#e03131" stroke-width="5"><path d="M430 75 V215" marker-end="url(#df-arr)"/><path d="M530 75 V215" marker-end="url(#df-arr)"/></g>
+    <defs><marker id="df-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e03131"/></marker></defs>
+    <g font-size="21" font-weight="900" fill="#c92a2a"><text x="632" y="40">O₂ · CO₂ · 지용성 물질</text><text x="632" y="66" font-size="18" fill="#495057">→ 인지질층을 그대로 통과</text></g>
+    <polygon points="1010,30 1030,42 1030,64 1010,76 990,64 990,42" fill="#ffe066" stroke="#e67700" stroke-width="3"/>
+    <circle cx="1120" cy="52" r="16" fill="#d0bfff" stroke="#5f3dc4" stroke-width="3"/><text x="1120" y="59" font-size="20" font-weight="900" fill="#5f3dc4" text-anchor="middle">+</text>
+    <g font-size="40" font-weight="900" fill="#e03131" text-anchor="middle"><text x="1010" y="108">✕</text><text x="1120" y="108">✕</text></g>
+    <g font-size="21" font-weight="900" fill="#e67700"><text x="1160" y="40">포도당 · 이온</text><text x="1160" y="66" font-size="18" fill="#495057">→ 막단백질이 필요</text></g>
+  </svg>
+  <p class="big" data-step="1">세포막이 물질을 골라서 통과시키는 성질 → <b class="blank" data-n="3" data-step="1">선택적 투과성</b></p>
+  <p class="big" data-step="2">물질이 농도가 높은 쪽에서 낮은 쪽으로 퍼져 나가는 이동 (에너지를 쓰지 않는다) → <b class="blank" data-n="4" data-step="2">확산</b></p>
+  <aside class="script">
+    <p>세포막을 지나가려는 분자들입니다. 빨간 점이 산소예요. 바깥에 많고 안에 적습니다.</p>
+    <p data-at="1">빈칸 3번, 선택적 투과성. 산소처럼 작고 기름에 잘 녹는 분자는 지나가지만, 포도당이나 이온은 인지질층을 바로 지나지 못합니다. 막이 물질을 고른다는 뜻이에요.</p>
+    <p data-at="2">빈칸 4번, 확산. 잉크가 물에 퍼지듯, 분자는 농도가 높은 쪽에서 낮은 쪽으로 저절로 이동합니다. 에너지가 들지 않아요. 폐포에서 산소가 혈액으로 들어가는 것이 예입니다.</p>
+  </aside>
+</section>
+
+<!-- 6 촉진 확산 -->
+<section class="slide" id="s-fac" data-title="촉진 확산" data-part="② 에너지를 쓰지 않는 이동">
+  <p class="kicker">② 에너지를 쓰지 않는 이동 · 단백질 문으로</p>
+  <h2>막단백질을 거쳐도 방향은 같다</h2>
+  <p class="big" data-step="1">막단백질을 통해 농도 기울기를 따라 이동하는 것 → <b class="blank" data-n="5" data-step="1">촉진 확산</b> (포도당, 이온)</p>
+  <div class="f2">
+    <div class="bk c3" data-step="2">
+      <svg viewBox="0 0 560 200" width="100%" height="200" aria-label="통로 단백질의 구멍으로 이온이 지나간다">
+        <rect x="20" y="70" width="200" height="60" fill="#e7f5ff"/><rect x="340" y="70" width="200" height="60" fill="#e7f5ff"/>
+        <rect x="220" y="55" width="40" height="90" rx="12" fill="#b197fc" stroke="#5f3dc4" stroke-width="3"/><rect x="300" y="55" width="40" height="90" rx="12" fill="#b197fc" stroke="#5f3dc4" stroke-width="3"/>
+        <g fill="#d0bfff" stroke="#5f3dc4" stroke-width="2"><circle cx="250" cy="25" r="11"/><circle cx="300" cy="20" r="11"/><circle cx="350" cy="32" r="11"/><circle cx="280" cy="100" r="11"/><circle cx="280" cy="180" r="11"/></g>
+        <path d="M280 40 V160" stroke="#5f3dc4" stroke-width="4" stroke-dasharray="8 6"/>
+        <text x="550" y="40" font-size="19" font-weight="900" fill="#495057" text-anchor="end">밖 (농도 높음)</text><text x="550" y="190" font-size="19" font-weight="900" fill="#495057" text-anchor="end">안 (농도 낮음)</text>
+      </svg>
+      <h3><b class="blank" data-n="6" data-step="2">통로 단백질</b></h3><p>물질이 지나가는 구멍을 가진 단백질 · 이온, 물(아쿠아포린)</p>
+    </div>
+    <div class="bk c2" data-step="2">
+      <svg viewBox="0 0 560 200" width="100%" height="200" aria-label="운반체 단백질이 포도당과 결합한 뒤 모양을 바꿔 반대쪽으로 내보낸다">
+        <rect x="20" y="70" width="520" height="60" fill="#e7f5ff"/>
+        <path d="M110 55 L150 100 L110 145 H190 L230 100 L190 55 Z" fill="#ffc078" stroke="#d9480f" stroke-width="3"/>
+        <polygon points="170,22 184,30 184,46 170,54 156,46 156,30" fill="#ffe066" stroke="#e67700" stroke-width="3"/>
+        <path d="M260 100 H300" stroke="#495057" stroke-width="4"/><path d="M292 92 l10 8 -10 8" fill="none" stroke="#495057" stroke-width="4"/>
+        <path d="M360 55 L400 100 L360 145 H440 L480 100 L440 55 Z" fill="#ffc078" stroke="#d9480f" stroke-width="3" transform="rotate(180 420 100)"/>
+        <polygon points="420,152 434,160 434,176 420,184 406,176 406,160" fill="#ffe066" stroke="#e67700" stroke-width="3"/>
+      </svg>
+      <h3>운반체 단백질</h3><p>물질과 결합한 뒤 모양을 바꿔 반대쪽으로 내보낸다 · 포도당</p>
+    </div>
+  </div>
+  <p class="big mt" data-step="3">⚠ 촉진 확산도 확산이다 — 농도 기울기를 따르므로 ATP를 쓰지 않는다</p>
+  <aside class="script">
+    <p>포도당과 이온은 인지질층을 바로 지나지 못했죠. 그래서 단백질 문을 씁니다.</p>
+    <p data-at="1">빈칸 5번, 촉진 확산. 막단백질의 도움을 받지만, 여전히 농도가 높은 쪽에서 낮은 쪽으로 이동합니다.</p>
+    <p data-at="2">빈칸 6번, 통로 단백질. 이온이나 물이 지나가는 구멍입니다. 운반체 단백질은 포도당과 결합한 뒤 모양을 바꿔 반대쪽에 내려놓아요.</p>
+    <p data-at="3">단백질을 쓰니까 에너지가 든다고 생각하는 학생이 많습니다. 방향이 농도 기울기를 따르면 에너지는 들지 않는다는 점을 분명히 합니다.</p>
+  </aside>
+</section>
+
+<!-- 7 삼투 -->
+<section class="slide soft" id="s-osmo" data-title="삼투" data-part="③ 삼투">
+  <p class="kicker">③ 삼투 · 물만 지나가는 막</p>
+  <h2>물은 진한 용액 쪽으로 간다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="반투과성 막으로 나눈 그릇의 왼쪽에 묽은 설탕물, 오른쪽에 진한 설탕물을 넣으면 시간이 지나 물이 오른쪽으로 이동해 오른쪽 수면이 높아진다">
+    <defs><marker id="os-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1c7ed6"/></marker></defs>
+    <rect x="140" y="110" width="200" height="150" fill="#d0ebff"/><rect x="340" y="110" width="200" height="150" fill="#d0ebff"/>
+    <path d="M140 40 V260 H540 V40" fill="none" stroke="#495057" stroke-width="5"/>
+    <path d="M340 60 V260" stroke="#e8590c" stroke-width="4" stroke-dasharray="10 7"/>
+    <g id="os-a"></g>
+    <text x="340" y="292" font-size="23" font-weight="900" fill="#161b28" text-anchor="middle">처음</text>
+    <text x="240" y="95" font-size="19" font-weight="800" fill="#495057" text-anchor="middle">묽은 설탕물</text><text x="440" y="95" font-size="19" font-weight="800" fill="#495057" text-anchor="middle">진한 설탕물</text>
+    <text x="350" y="40" font-size="18" font-weight="900" fill="#e8590c">반투과성 막</text>
+    <g data-step="2">
+      <path d="M600 170 H720" stroke="#495057" stroke-width="5" marker-end="url(#os-arr)"/><text x="660" y="155" font-size="19" font-weight="800" fill="#495057" text-anchor="middle">시간이 지나면</text>
+      <rect x="800" y="140" width="200" height="120" fill="#d0ebff"/><rect x="1000" y="80" width="200" height="180" fill="#d0ebff"/>
+      <path d="M800 40 V260 H1200 V40" fill="none" stroke="#495057" stroke-width="5"/>
+      <path d="M1000 60 V260" stroke="#e8590c" stroke-width="4" stroke-dasharray="10 7"/>
+      <g id="os-b"></g>
+      <path d="M940 200 H1060" stroke="#1c7ed6" stroke-width="7" marker-end="url(#os-arr)"/><text x="1000" y="232" font-size="22" font-weight="900" fill="#1864ab" text-anchor="middle">물</text>
+      <text x="1000" y="292" font-size="23" font-weight="900" fill="#161b28" text-anchor="middle">나중</text>
+    </g>
+    <text x="1395" y="24" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모식도 · ● 설탕 분자</text>
+  </svg>
+  <p class="big" data-step="1">물(용매)은 지나가고 설탕(용질)은 지나가지 못하는 막 → <b class="blank" data-n="7" data-step="1">반투과성 막</b></p>
+  <p class="big" data-step="2">반투과성 막을 사이에 두고 물이 용질 농도가 낮은 쪽에서 높은 쪽으로 이동하는 현상 → <b class="blank" data-n="8" data-step="2">삼투</b></p>
+  <aside class="script">
+    <p>그릇을 막으로 나누고 왼쪽에 묽은 설탕물, 오른쪽에 진한 설탕물을 넣었습니다.</p>
+    <p data-at="1">빈칸 7번, 반투과성 막. 작은 물 분자는 지나가지만 큰 설탕 분자는 못 지나가는 막입니다. 세포막도 이런 성질이 있어요.</p>
+    <p data-at="2">빈칸 8번, 삼투. 설탕은 못 움직이니 물이 움직입니다. 물은 묽은 쪽에서 진한 쪽으로 이동해 진한 쪽 수면이 올라갑니다. 물이 진한 쪽에서 묽은 쪽으로 간다고 거꾸로 외우는 경우가 많으니, ‘물은 진한 용액을 묽게 하러 간다’로 기억하게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 8 적혈구·식물 세포 -->
+<section class="slide" id="s-cell" data-title="용액 속의 세포" data-part="③ 삼투">
+  <p class="kicker">③ 삼투 · 세포를 용액에 넣으면</p>
+  <h2>적혈구는 터지고, 식물 세포는 버틴다</h2>
+  <svg viewBox="0 0 1400 330" width="1400" height="330" aria-label="저장액에서 적혈구는 부풀어 터지고 식물 세포는 팽팽해진다. 등장액에서는 변화가 없다. 고장액에서 적혈구는 쭈그러들고 식물 세포는 세포막이 세포벽에서 떨어진다">
+    <g font-size="25" font-weight="900" fill="#161b28" text-anchor="middle"><text x="420" y="30">저장액</text><text x="780" y="30">등장액</text><text x="1140" y="30">고장액</text></g>
+    <g font-size="18" font-weight="800" fill="#495057" text-anchor="middle"><text x="420" y="54">세포 안보다 묽다 · 물이 들어옴</text><text x="780" y="54">세포 안과 같다</text><text x="1140" y="54">세포 안보다 진하다 · 물이 나감</text></g>
+    <g font-size="24" font-weight="900" fill="#161b28"><text x="40" y="128">적혈구</text><text x="40" y="258">식물 세포</text></g>
+    <circle cx="420" cy="118" r="48" fill="#ffa8a8" stroke="#c92a2a" stroke-width="4" stroke-dasharray="24 9"/>
+    <g stroke="#c92a2a" stroke-width="4"><path d="M478 80 l14 -10 M482 118 h18 M478 156 l14 10"/></g>
+    <ellipse cx="780" cy="118" rx="62" ry="36" fill="#ff8787" stroke="#c92a2a" stroke-width="4"/><ellipse cx="780" cy="118" rx="30" ry="14" fill="#ffc9c9"/>
+    <polygon id="crenate" fill="#ff8787" stroke="#c92a2a" stroke-width="4"/>
+    <g font-size="18" font-weight="800" fill="#c92a2a" text-anchor="middle"><text x="420" y="186">부풀다 터짐 (용혈)</text><text x="780" y="186">변화 없음</text><text x="1140" y="186">쭈그러듦</text></g>
+    <rect x="345" y="205" width="150" height="100" rx="10" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="7"/><rect x="353" y="213" width="134" height="84" rx="6" fill="#8ce99a"/>
+    <rect x="705" y="205" width="150" height="100" rx="10" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="7"/><rect x="716" y="216" width="128" height="78" rx="10" fill="#8ce99a"/>
+    <rect x="1065" y="205" width="150" height="100" rx="10" fill="#f8f9fa" stroke="#2b8a3e" stroke-width="7"/><ellipse cx="1140" cy="255" rx="44" ry="28" fill="#8ce99a" stroke="#2b8a3e" stroke-width="2"/>
+    <g font-size="18" font-weight="800" fill="#2b8a3e" text-anchor="middle"><text x="420" y="326">팽팽해짐 (세포벽 덕분에 안 터짐)</text><text x="780" y="326">변화 거의 없음</text><text x="1140" y="326" data-step="2">원형질 분리</text></g>
+  </svg>
+  <p class="big" data-step="1">저장액: 물이 들어온다 → 적혈구는 터지고, 식물 세포는 세포벽 덕분에 팽팽해질 뿐 터지지 않는다</p>
+  <p class="big" data-step="2">고장액: 물이 빠져나가 식물 세포의 세포막이 세포벽에서 떨어지는 현상 → <b class="blank" data-n="9" data-step="2">원형질 분리</b></p>
+  <aside class="script">
+    <p>세포를 농도가 다른 용액에 넣으면 삼투로 물이 드나듭니다. 세포 안보다 묽은 용액이 저장액, 같은 것이 등장액, 진한 것이 고장액입니다.</p>
+    <p data-at="1">저장액에서는 물이 세포 안으로 들어옵니다. 세포벽이 없는 적혈구는 부풀다 터지지만, 식물 세포는 세포벽이 버텨 팽팽해질 뿐입니다. 시든 채소를 물에 담그면 싱싱해지는 까닭이에요.</p>
+    <p data-at="2">빈칸 9번, 원형질 분리. 고장액에서는 물이 빠져나가 적혈구는 쭈그러들고, 식물 세포는 세포막이 세포벽에서 떨어집니다. 첫 추리의 절인 배추가 바로 이것입니다.</p>
+  </aside>
+</section>
+
+<!-- 9 능동 수송 -->
+<section class="slide" id="s-active" data-title="능동 수송" data-part="④ 에너지를 쓰는 이동">
+  <p class="kicker">④ 에너지를 쓰는 이동 · 거꾸로 퍼 올리기</p>
+  <h2>ATP를 써서 농도 기울기를 거스른다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="세포막의 Na⁺-K⁺ 펌프가 ATP 1개를 써서 Na⁺ 3개를 세포 밖으로, K⁺ 2개를 세포 안으로 옮긴다">
+    <defs><marker id="ac-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e8590c"/></marker>
+      <marker id="ac-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#7048e8"/></marker></defs>
+    <g id="ac-g"></g>
+    <rect x="560" y="85" width="280" height="130" rx="40" fill="#ffc078" stroke="#d9480f" stroke-width="4"/>
+    <text x="712" y="157" font-size="20" font-weight="900" fill="#161b28" text-anchor="middle">Na⁺-K⁺ 펌프</text>
+    <text x="30" y="34" font-size="21" font-weight="800" fill="#495057">세포 밖 · Na⁺ 많음</text><text x="30" y="294" font-size="21" font-weight="800" fill="#495057">세포 안 · K⁺ 많음</text>
+    <g id="ac-ion"></g>
+    <g data-step="2">
+      <g stroke-width="5" fill="none"><path d="M590 240 V40" stroke="#e8590c" marker-end="url(#ac-a)"/><path d="M612 240 V40" stroke="#e8590c" marker-end="url(#ac-a)"/><path d="M634 240 V40" stroke="#e8590c" marker-end="url(#ac-a)"/>
+        <path d="M792 40 V250" stroke="#7048e8" marker-end="url(#ac-b)"/><path d="M814 40 V250" stroke="#7048e8" marker-end="url(#ac-b)"/></g>
+      <rect x="870" y="232" width="230" height="50" rx="14" fill="#fff3bf" stroke="#e67700" stroke-width="3"/><text x="985" y="265" font-size="22" font-weight="900" fill="#e67700" text-anchor="middle">ATP → ADP + P</text>
+      <path d="M870 257 H842" stroke="#e67700" stroke-width="4"/>
+      <g font-size="21" font-weight="900"><text x="570" y="32" fill="#e8590c" text-anchor="end">Na⁺ 3개 → 밖</text><text x="836" y="32" fill="#7048e8">K⁺ 2개 → 안</text></g>
+    </g>
+    <text x="1395" y="24" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모식도</text>
+  </svg>
+  <p class="big" data-step="1">에너지를 써서 농도가 낮은 쪽에서 높은 쪽으로 물질을 옮기는 것 → <b class="blank" data-n="10" data-step="1">능동 수송</b></p>
+  <p class="big" data-step="2">Na⁺-K⁺ 펌프: <b class="blank" data-n="11" data-step="2">ATP</b> 1개를 써서 Na⁺ 3개를 밖으로, K⁺ 2개를 안으로 옮긴다</p>
+  <p class="big" data-step="3">예: 신경 세포의 이온 농도 차이 유지 · 뿌리털 세포의 무기 염류 흡수</p>
+  <aside class="script">
+    <p>세포 밖에는 Na⁺이 많고 세포 안에는 K⁺이 많습니다. 그런데 세포는 이 차이를 오히려 더 벌려 유지합니다.</p>
+    <p data-at="1">빈칸 10번, 능동 수송. 운반체 단백질이 에너지를 써서 농도 기울기를 거슬러, 곧 낮은 쪽에서 높은 쪽으로 물질을 퍼 올립니다. 언덕 위로 공을 밀어 올리는 것과 같아요.</p>
+    <p data-at="2">빈칸 11번, ATP. Na⁺-K⁺ 펌프는 ATP 1개를 분해한 에너지로 Na⁺ 3개를 밖으로, K⁺ 2개를 안으로 옮깁니다. 숫자 3과 2를 짚어 줍니다.</p>
+    <p data-at="3">신경 세포가 신호를 전달하려면 이 이온 차이가 필요하고, 뿌리털은 흙보다 진한 무기 염류를 능동 수송으로 흡수합니다.</p>
+  </aside>
+</section>
+
+<!-- 10 세포내 섭취·세포외 배출 -->
+<section class="slide" id="s-bulk" data-title="세포내 섭취와 세포외 배출" data-part="④ 에너지를 쓰는 이동">
+  <p class="kicker">④ 에너지를 쓰는 이동 · 큰 물질은 주머니째로</p>
+  <h2>막이 감싸서 들이고, 합쳐져서 내보낸다</h2>
+  <div class="f2">
+    <div class="bk c1" data-step="1">
+      <svg viewBox="0 0 560 200" width="100%" height="200" aria-label="세포막이 바깥의 큰 물질을 감싸 안쪽으로 오목하게 들어가 소낭을 만든다">
+        <path d="M20 60 H170 C200 60 195 160 260 160 C325 160 320 60 350 60 H540" fill="none" stroke="#2b8a3e" stroke-width="7"/>
+        <circle cx="260" cy="100" r="30" fill="#ffa94d" stroke="#d9480f" stroke-width="3"/>
+        <path d="M370 130 H420" stroke="#495057" stroke-width="4"/><path d="M412 122 l10 8 -10 8" fill="none" stroke="#495057" stroke-width="4"/>
+        <circle cx="480" cy="140" r="44" fill="none" stroke="#2b8a3e" stroke-width="7"/><circle cx="480" cy="140" r="28" fill="#ffa94d" stroke="#d9480f" stroke-width="3"/>
+        <text x="20" y="30" font-size="19" font-weight="800" fill="#495057">세포 밖</text><text x="20" y="190" font-size="19" font-weight="800" fill="#495057">세포 안</text>
+      </svg>
+      <h3><b class="blank" data-n="12" data-step="1">세포내 섭취</b></h3><p>세포막이 큰 물질을 감싸 소낭으로 들여온다 · 예: 백혈구가 세균을 삼킴</p>
+    </div>
+    <div class="bk c2" data-step="2">
+      <svg viewBox="0 0 560 200" width="100%" height="200" aria-label="안쪽의 소낭이 세포막과 합쳐지며 안의 물질을 세포 밖으로 내보낸다">
+        <path d="M20 60 H230 C250 60 250 110 280 110 C310 110 310 60 330 60 H540" fill="none" stroke="#e8590c" stroke-width="7"/>
+        <g fill="#b197fc"><circle cx="260" cy="40" r="8"/><circle cx="285" cy="25" r="8"/><circle cx="305" cy="45" r="8"/><circle cx="280" cy="85" r="8"/></g>
+        <circle cx="110" cy="145" r="40" fill="none" stroke="#e8590c" stroke-width="7"/><g fill="#b197fc"><circle cx="98" cy="138" r="8"/><circle cx="122" cy="150" r="8"/><circle cx="108" cy="160" r="7"/></g>
+        <path d="M160 135 C200 130 230 125 250 118" fill="none" stroke="#495057" stroke-width="4"/>
+        <text x="540" y="30" font-size="19" font-weight="800" fill="#495057" text-anchor="end">세포 밖</text><text x="540" y="190" font-size="19" font-weight="800" fill="#495057" text-anchor="end">세포 안</text>
+      </svg>
+      <h3><b class="blank" data-n="13" data-step="2">세포외 배출</b></h3><p>소낭이 세포막과 합쳐져 물질을 내보낸다 · 예: 이자 세포의 소화 효소 분비</p>
+    </div>
+  </div>
+  <p class="big mt" data-step="3">막단백질로 지나갈 수 없는 큰 물질이 이동하며, 막이 움직이는 데 에너지(ATP)가 든다</p>
+  <aside class="script">
+    <p>단백질처럼 아주 큰 물질은 막단백질로도 지나갈 수 없습니다. 그래서 막 자체가 움직입니다.</p>
+    <p data-at="1">빈칸 12번, 세포내 섭취. 세포막이 물질을 감싸며 오목하게 들어가 소낭을 만듭니다. 백혈구가 세균을 잡아먹는 것이 예예요.</p>
+    <p data-at="2">빈칸 13번, 세포외 배출. 소낭이 세포막과 합쳐지며 안의 물질을 밖으로 내보냅니다. 지난 시간 분비 소포가 세포막과 합쳐지던 마지막 단계가 바로 이것입니다.</p>
+    <p data-at="3">막을 움직이는 데에도 에너지가 들어요. 그래서 능동 수송과 함께 에너지를 쓰는 이동으로 묶습니다.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide" id="s-check" data-title="확인 — 절인 배추" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>절인 배추에서 물은 어느 쪽으로 갔을까?</h2>
+  <div class="opts" style="max-width:1250px">
+    <div class="opt wrong" data-step="1">㉠ 소금물이 배추 세포 안으로 들어갔다</div>
+    <div class="opt right" data-step="1">㉡ 배추 세포 안의 물이 소금물 쪽으로 빠져나왔다</div>
+    <div class="opt wrong" data-step="1">㉢ 물은 이동하지 않고 소금만 들어갔다</div>
+  </div>
+  <p class="big mt2" data-step="1">정답 ㉡ — 진한 소금물(고장액) 쪽으로 물이 삼투로 빠져나와 원형질 분리가 일어났다</p>
+  <aside class="script">
+    <p>첫 추리 질문으로 돌아왔습니다. 손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉡입니다. 물은 용질 농도가 낮은 세포 안에서 높은 소금물 쪽으로 빠져나왔고, 그래서 배추가 흐물흐물해지고 바닥에 물이 고였습니다. 처음 생각이 어떻게 바뀌었는지 한 명에게 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide soft" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>방향과 에너지로 다섯 가지 이동을 가른다</h2>
+  <table class="ledger cmp">
+    <tr><th>이동 방식</th><th>방향</th><th>ATP</th><th>무엇을 거치나</th><th>예</th></tr>
+    <tr data-step="1"><td><b>확산</b></td><td>농도 높음 → 낮음</td><td>안 씀</td><td>인지질층</td><td>O₂, CO₂</td></tr>
+    <tr data-step="1"><td><b>촉진 확산</b></td><td>농도 높음 → 낮음</td><td>안 씀</td><td>통로 · 운반체 단백질</td><td>포도당, 이온</td></tr>
+    <tr data-step="2"><td><b>삼투</b></td><td>물: 용질 농도 낮음 → 높음</td><td>안 씀</td><td>반투과성 막</td><td>적혈구 용혈, 원형질 분리</td></tr>
+    <tr data-step="3"><td><b>능동 수송</b></td><td>농도 낮음 → 높음</td><td><b>씀</b></td><td>운반체 단백질(펌프)</td><td>Na⁺-K⁺ 펌프</td></tr>
+    <tr data-step="4"><td><b>세포내 섭취 · 세포외 배출</b></td><td>큰 물질을 소낭째</td><td><b>씀</b></td><td>세포막이 움직임</td><td>백혈구, 효소 분비</td></tr>
+  </table>
+  <p class="big mt" data-step="4">세포막 = 인지질 2중층 + 막단백질 (유동 모자이크 모델) · 선택적 투과성</p>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다. 방향과 ATP 두 칸만 보면 다섯 가지를 가를 수 있다는 점을 강조합니다.</p>
+    <p data-at="4">표지의 질문, 세포막은 왜 문지기인지 오늘 배운 낱말로 한 문장씩 말하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 폐포의 산소가 세포막을 지나 혈액으로 들어가는 방식은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 능동 수송</div>
+        <div class="opt right" data-step="1">㉡ 확산</div>
+        <div class="opt wrong" data-step="1">㉢ 세포외 배출</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 적혈구를 진한 소금물(고장액)에 넣으면?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 물이 빠져나가 쭈그러든다</div>
+        <div class="opt wrong" data-step="2">㉡ 물이 들어와 터진다</div>
+        <div class="opt wrong" data-step="2">㉢ 원형질 분리가 일어난다</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡ 확산. 산소는 작은 분자라 인지질층을 그대로 지나 농도가 낮은 혈액 쪽으로 갑니다.</p>
+    <p data-at="2">2번은 ㉠. 원형질 분리는 세포벽이 있는 식물 세포에서 일어나는 현상이라 적혈구에는 쓰지 않는다는 점을 짚습니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기 · 다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 감자 막대 무게 재기 실험 설계</h2>
+  <div class="cols">
+    <div class="card"><h3>설탕물 농도를 바꿔 보세요</h3><p>같은 크기의 감자 막대를 증류수와 농도가 다른 설탕물 네 가지에 30분 담근 뒤 무게 변화를 잽니다. 무게가 변하지 않는 농도를 그래프에서 찾아, 감자 세포 안의 농도를 추리해 봅시다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · Ⅱ 물질대사와 에너지</h3><p>세포막을 지나 들어온 포도당은 세포 안에서 어떻게 에너지로 바뀔까요? 물질대사와 ATP를 봅니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 감자 막대 실험을 설계합니다. 무게가 늘면 저장액, 줄면 고장액이라는 해석을 학생 스스로 끌어내게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  (function () {
+    var ns = "http://www.w3.org/2000/svg";
+    function el(tag, at, txt) { var e = document.createElementNS(ns, tag); for (var k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; return e; }
+    /* 인지질 2중층 그리기: skip = 비워 둘 x 구간 */
+    function bilayer(g, x0, x1, yt, yb, step, skip, head, tail) {
+      var mid = (yt + yb) / 2;
+      for (var x = x0; x <= x1; x += step) {
+        if (skip.some(function (s) { return x > s[0] && x < s[1]; })) continue;
+        [[yt, 1], [yb, -1]].forEach(function (s) {
+          var y = s[0], d = s[1];
+          g.appendChild(el("line", { x1: x - 5, y1: y + d * 10, x2: x - 5, y2: mid - d * 4, stroke: tail, "stroke-width": 3 }));
+          g.appendChild(el("line", { x1: x + 5, y1: y + d * 10, x2: x + 5, y2: mid - d * 4, stroke: tail, "stroke-width": 3 }));
+          g.appendChild(el("circle", { cx: x, cy: y, r: 12, fill: head, stroke: "#1c7ed6", "stroke-width": 2 }));
+        });
+      }
+    }
+    bilayer(document.getElementById("cv-mem"), 120, 1480, 175, 295, 30, [[745, 855]], "#4dabf7", "#adb5bd");
+    bilayer(document.getElementById("mem-g"), 60, 1200, 72, 228, 30, [[380, 500], [690, 910]], "#74c0fc", "#868e96");
+    bilayer(document.getElementById("df-g"), 300, 1340, 90, 200, 30, [], "#74c0fc", "#868e96");
+    bilayer(document.getElementById("ac-g"), 60, 1340, 95, 205, 30, [[545, 855]], "#74c0fc", "#868e96");
+    /* 7: 삼투 설탕 분자 */
+    function dots(g, pts) { pts.forEach(function (p) { g.appendChild(el("circle", { cx: p[0], cy: p[1], r: 9, fill: "#ff922b", stroke: "#d9480f", "stroke-width": 2 })); }); }
+    dots(document.getElementById("os-a"), [[200, 170], [280, 220], [400, 140], [440, 180], [480, 150], [380, 220], [470, 230], [420, 240], [510, 200]]);
+    dots(document.getElementById("os-b"), [[860, 190], [940, 235], [1060, 120], [1100, 170], [1140, 110], [1050, 230], [1130, 230], [1170, 200], [1090, 250]]);
+    /* 8: 쭈그러든 적혈구 */
+    var p = []; for (var i = 0; i < 28; i++) { var a = i / 28 * Math.PI * 2, r = (i % 2 ? 30 : 42); p.push((1140 + r * Math.cos(a) * 1.25).toFixed(1) + "," + (118 + r * Math.sin(a) * 0.85).toFixed(1)); }
+    document.getElementById("crenate").setAttribute("points", p.join(" "));
+    /* 9: 이온 */
+    var io = document.getElementById("ac-ion");
+    function ion(x, y, t, c) { io.appendChild(el("circle", { cx: x, cy: y, r: 15, fill: c, opacity: .9 })); io.appendChild(el("text", { x: x, y: y + 6, "font-size": 15, "font-weight": 900, fill: "#fff", "text-anchor": "middle" }, t)); }
+    [[140, 62], [220, 56], [300, 64], [380, 58], [1110, 60], [1190, 54], [1260, 62], [1330, 56]].forEach(function (q) { ion(q[0], q[1], "Na⁺", "#e8590c"); });
+    [[1040, 60]].forEach(function (q) { ion(q[0], q[1], "K⁺", "#7048e8"); });
+    [[150, 242], [240, 248], [330, 240], [1150, 246], [1230, 240], [1310, 248]].forEach(function (q) { ion(q[0], q[1], "K⁺", "#7048e8"); });
+    [[420, 246]].forEach(function (q) { ion(q[0], q[1], "Na⁺", "#e8590c"); });
+  })();
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
