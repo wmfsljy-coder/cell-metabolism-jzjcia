@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 효소 (세포와 물질대사 Ⅱ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .f2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 14px; }
+  .f2 .bk { background: #fff; border-radius: 20px; padding: 14px 22px; border-top: 10px solid var(--line); }
+  .f2 .bk h3 { font-size: 30px; margin: 0 0 4px; }
+  .f2 .bk p { font-size: 24px; line-height: 1.42; margin: 0 0 4px; }
+  .c1 { border-top-color: var(--green) !important; } .c2 { border-top-color: var(--orange) !important; } .c3 { border-top-color: var(--violet) !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #s-quiz .opt, #s-check .opt, #s-hook .opt { font-size: 27px; padding: 14px 22px; }
+  table.ledger.cmp { font-size: 25px; }
+  table.ledger.cmp td, table.ledger.cmp th { padding: 9px 14px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="효소의 오목한 자리에 꼭 맞는 기질이 들어가 두 조각으로 나뉘고, 효소는 그대로 남는다">
+      <g id="cv-g"></g>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">세포와 물질대사 · Ⅱ 물질대사와 에너지 · 02</p>
+    <h1>효소</h1>
+    <p class="sub" data-step="1">체온에서도 반응을 빠르게 하는 열쇠와 자물쇠</p>
+  </div>
+  <aside class="script">
+    <p>지난 시간에 물질대사의 반응마다 효소가 관여한다고 했습니다. 오늘은 효소가 어떻게 반응을 돕는지 봅니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">보라색이 효소, 주황색이 기질입니다. 기질이 효소의 오목한 자리에 꼭 맞게 들어가 반응한 뒤, 효소는 그대로 남아요.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="간 조각과 과산화 수소" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>거품이 멈춘 뒤 과산화 수소수를 더 부으면?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>과산화 수소수에 생간 조각을 넣으면 거품(산소)이 많이 생긴다. 간 속 효소가 과산화 수소를 물과 산소로 분해하기 때문이다.</p>
+      <p class="mt">시간이 지나 거품이 멈췄다.</p>
+      <p class="small mt">같은 시험관에 과산화 수소수를 더 부으면 어떻게 될까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 효소가 다 쓰여 없어져 거품이 나지 않는다</div>
+        <div class="opt">㉡ 다시 거품이 생긴다</div>
+        <div class="opt">㉢ 간 조각을 새로 넣어야만 거품이 생긴다</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 오늘 수업 속에서 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 질문입니다. 거품이 멈춘 것은 무엇이 바닥났기 때문일까요?</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 효소가 반응에 쓰여 없어졌다는 ㉠을 고르는 학생이 많아요. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>활성화 에너지</b><span>반응이 넘어야 할 언덕</span></div>
+    <div class="card"><b>활성 부위</b><span>기질이 꼭 맞게 들어가는 자리</span></div>
+    <div class="card"><b>온도 · pH</b><span>효소가 가장 잘 일하는 조건</span></div>
+    <div class="card"><b>저해제</b><span>효소의 일을 막는 물질</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 활성화 에너지 -->
+<section class="slide" id="s-ea" data-title="활성화 에너지" data-part="① 효소의 작용">
+  <p class="kicker">① 효소의 작용 · 언덕을 낮춘다</p>
+  <h2>효소가 있으면 낮은 언덕만 넘으면 된다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="효소가 없을 때보다 효소가 있을 때 반응이 넘어야 할 에너지 언덕이 낮다. 반응물과 생성물의 에너지 차이인 반응열은 같다">
+    <defs><marker id="ea-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#e03131"/></marker>
+      <marker id="ea-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1c7ed6"/></marker>
+      <marker id="ea-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2b8a3e"/></marker></defs>
+    <path d="M180 10 V280 H1180" stroke="#495057" stroke-width="3" fill="none"/>
+    <text x="170" y="24" font-size="19" font-weight="800" fill="#495057" text-anchor="end">에너지</text><text x="1180" y="300" font-size="19" font-weight="800" fill="#495057" text-anchor="end">반응 진행 →</text>
+    <polyline id="ea-c1" fill="none" stroke="#e03131" stroke-width="6"/>
+    <g data-step="2"><polyline id="ea-c2" fill="none" stroke="#1c7ed6" stroke-width="6"/>
+      <path d="M560 172 V44" stroke="#e03131" stroke-width="4" marker-start="url(#ea-r)" marker-end="url(#ea-r)"/><text x="548" y="40" font-size="19" font-weight="900" fill="#e03131" text-anchor="end">효소 없을 때</text>
+      <path d="M720 172 V118" stroke="#1c7ed6" stroke-width="4" marker-start="url(#ea-b)" marker-end="url(#ea-b)"/><text x="735" y="150" font-size="19" font-weight="900" fill="#1c7ed6">효소 있을 때</text></g>
+    <g data-step="3"><path d="M1120 172 V236" stroke="#2b8a3e" stroke-width="4" marker-start="url(#ea-g)" marker-end="url(#ea-g)"/><text x="1135" y="210" font-size="19" font-weight="900" fill="#2b8a3e">반응열</text></g>
+    <path d="M200 172 H1140" stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 6"/>
+    <g font-size="20" font-weight="900" fill="#161b28"><text x="200" y="160">반응물</text><text x="1000" y="262">생성물</text></g>
+    <text x="1395" y="24" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모식 그래프</text>
+  </svg>
+  <p class="big" data-step="1">생명체에서 만들어져 화학 반응을 빠르게 하는 생체 촉매 (주성분: 단백질) → <b class="blank" data-n="1" data-step="1">효소</b></p>
+  <p class="big" data-step="2">반응이 일어나는 데 필요한 최소한의 에너지 → <b class="blank" data-n="2" data-step="2">활성화 에너지</b> · 효소는 이것을 낮춘다</p>
+  <p class="big" data-step="3">⚠ 효소는 반응열(반응 전후 에너지 차이)을 바꾸지 않는다</p>
+  <aside class="script">
+    <p>반응물이 생성물이 되려면 에너지 언덕을 넘어야 합니다. 빨간 선은 효소가 없을 때입니다.</p>
+    <p data-at="1">빈칸 1번, 효소. 세포에서 만들어지는 촉매로, 주성분은 단백질입니다.</p>
+    <p data-at="2">빈칸 2번, 활성화 에너지. 반응이 시작되려면 넘어야 하는 언덕의 높이예요. 효소가 있으면 파란 선처럼 언덕이 낮아져, 체온에서도 많은 분자가 언덕을 넘어 반응이 빨라집니다.</p>
+    <p data-at="3">출발점과 도착점의 높이 차이인 반응열은 같습니다. 효소는 길을 바꿀 뿐, 반응물과 생성물은 바꾸지 않는다는 점을 강조합니다.</p>
+  </aside>
+</section>
+
+<!-- 5 작용 기작 -->
+<section class="slide" id="s-mech" data-title="효소의 작용 기작" data-part="① 효소의 작용">
+  <p class="kicker">① 효소의 작용 · 자물쇠와 열쇠</p>
+  <h2>꼭 맞는 기질만 들어가고, 효소는 다시 쓰인다</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="효소의 활성 부위에 모양이 맞는 기질이 결합해 효소·기질 복합체가 되고, 반응 뒤 생성물이 떨어져 나가며 효소는 그대로 남는다. 모양이 다른 물질은 결합하지 못한다">
+    <defs><marker id="me-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <g id="me-g"></g><g id="me-s2" data-step="2"></g><g id="me-s3" data-step="3"></g>
+    <g data-step="1"><path d="M200 168 L235 128" stroke="#5f3dc4" stroke-width="3"/><text x="240" y="122" font-size="20" font-weight="900" fill="#5f3dc4">활성 부위</text>
+      <circle cx="80" cy="60" r="26" fill="#a5d8ff" stroke="#1c7ed6" stroke-width="3"/><text x="80" y="28" font-size="34" font-weight="900" fill="#e03131" text-anchor="middle">✕</text><text x="80" y="110" font-size="17" font-weight="800" fill="#1864ab" text-anchor="middle">모양이 다름</text></g>
+    <g font-size="22" font-weight="900" text-anchor="middle"><text x="200" y="252" fill="#161b28">효소 + 기질</text>
+      <text x="650" y="252" fill="#161b28" data-step="2">효소·기질 복합체</text><text x="1120" y="252" fill="#161b28" data-step="3">효소 + 생성물</text></g>
+    <text x="1395" y="20" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모식도</text>
+  </svg>
+  <p class="big" data-step="1">효소에서 기질이 결합하는 자리 → <b class="blank" data-n="3" data-step="1">활성 부위</b></p>
+  <p class="big" data-step="2">기질이 활성 부위에 결합한 상태 → <b class="blank" data-n="4" data-step="2">효소·기질 복합체</b> → 반응 후 효소는 변하지 않아 다시 쓰인다</p>
+  <p class="big" data-step="3">활성 부위와 모양이 맞는 특정 기질하고만 반응하는 성질 → <b class="blank" data-n="5" data-step="3">기질 특이성</b></p>
+  <aside class="script">
+    <p>효소가 반응하는 물질을 기질이라고 합니다. 효소에는 기질이 꼭 맞게 들어가는 오목한 자리가 있어요.</p>
+    <p data-at="1">빈칸 3번, 활성 부위. 왼쪽 위 파란 동그라미처럼 모양이 맞지 않는 물질은 들어가지 못합니다.</p>
+    <p data-at="2">빈칸 4번, 효소·기질 복합체. 기질이 활성 부위에 결합하면 활성화 에너지가 낮아져 반응이 쉽게 일어납니다.</p>
+    <p data-at="3">빈칸 5번, 기질 특이성. 반응이 끝나면 생성물이 떨어져 나가고 효소는 처음 모양 그대로 남아 다른 기질과 또 반응합니다. 첫 추리에서 거품이 멈춘 까닭은 효소가 아니라 기질인 과산화 수소가 바닥났기 때문이에요.</p>
+  </aside>
+</section>
+
+<!-- 6 온도·pH -->
+<section class="slide soft" id="s-tp" data-title="온도와 pH" data-part="② 효소 반응에 영향을 주는 요인">
+  <p class="kicker">② 효소 반응에 영향을 주는 요인 · 가장 일 잘하는 조건</p>
+  <h2>너무 뜨겁거나, 산성도가 맞지 않으면 멈춘다</h2>
+  <div class="f2">
+    <div class="bk c2" data-step="1">
+      <svg viewBox="0 0 560 230" width="100%" height="230" aria-label="온도가 오르면 반응 속도가 빨라지다가 약 37도 부근에서 가장 빠르고, 그보다 높으면 급히 느려진다">
+        <path d="M50 15 V200 H540" stroke="#495057" stroke-width="3" fill="none"/>
+        <polyline id="tp-t" fill="none" stroke="#e8590c" stroke-width="6"/>
+        <g font-size="16" font-weight="800" fill="#495057"><text x="56" y="14">반응 속도</text><text x="540" y="222" text-anchor="end">온도(℃) →</text><text x="62" y="222">0</text><text x="262" y="222">37</text><text x="430" y="222">60</text></g>
+        <text x="370" y="70" font-size="18" font-weight="900" fill="#c92a2a">변성 → 급히 감소</text>
+      </svg>
+      <h3><b class="blank" data-n="6" data-step="1">최적 온도</b></h3><p>효소 활성이 가장 큰 온도 · 사람 몸속 효소는 약 35~40 ℃</p>
+    </div>
+    <div class="bk c3" data-step="2">
+      <svg viewBox="0 0 560 230" width="100%" height="230" aria-label="펩신은 pH 2 부근, 아밀레이스는 pH 7 부근, 트립신은 pH 8 부근에서 반응 속도가 가장 빠르다">
+        <path d="M50 15 V200 H540" stroke="#495057" stroke-width="3" fill="none"/>
+        <g id="tp-p"></g>
+        <g font-size="16" font-weight="800" fill="#495057"><text x="56" y="14">반응 속도</text><text x="540" y="222" text-anchor="end">pH →</text><text x="50" y="222" text-anchor="middle">0</text><text x="123" y="222" text-anchor="middle">2</text><text x="306" y="222" text-anchor="middle">7</text><text x="343" y="222" text-anchor="middle">8</text><text x="415" y="222" text-anchor="middle">10</text></g>
+      </svg>
+      <h3><b class="blank" data-n="7" data-step="2">최적 pH</b></h3><p>효소마다 다르다 · 펩신 약 2, 침 아밀레이스 약 7, 트립신 약 8</p>
+    </div>
+  </div>
+  <p class="big mt" data-step="3">⚠ 최적 온도보다 높으면 단백질의 입체 구조가 변해(변성) 활성을 잃는다</p>
+  <aside class="script">
+    <p>효소의 주성분은 단백질입니다. 그래서 온도와 pH에 민감해요.</p>
+    <p data-at="1">빈칸 6번, 최적 온도. 온도가 오르면 분자 운동이 활발해져 반응이 빨라지다가, 최적 온도를 넘으면 효소가 변성되어 급히 느려집니다. 사람 몸속 효소는 체온 부근에서 가장 잘 일해요.</p>
+    <p data-at="2">빈칸 7번, 최적 pH. 위에서 일하는 펩신은 강한 산성에서, 입의 아밀레이스는 중성에서, 작은창자의 트립신은 약한 염기성에서 가장 잘 일합니다. 일하는 장소와 연결해 기억하게 합니다.</p>
+    <p data-at="3">높은 온도에서 변성된 효소는 온도를 낮춰도 되돌아오지 않습니다. 반면 낮은 온도에서는 느려질 뿐 변성되지 않아 온도를 올리면 다시 활성을 찾아요.</p>
+  </aside>
+</section>
+
+<!-- 7 기질 농도 -->
+<section class="slide" id="s-sub" data-title="기질 농도" data-part="② 효소 반응에 영향을 주는 요인">
+  <p class="kicker">② 효소 반응에 영향을 주는 요인 · 일손이 모자라면</p>
+  <h2>기질을 늘려도 끝없이 빨라지지는 않는다</h2>
+  <svg viewBox="0 0 1400 280" width="1400" height="280" aria-label="기질 농도가 높아지면 반응 속도가 빨라지다가 점점 일정해진다. 낮은 농도에서는 빈 효소가 많고, 높은 농도에서는 모든 효소가 기질과 결합해 있다">
+    <path d="M200 20 V250 H900" stroke="#495057" stroke-width="3" fill="none"/>
+    <polyline id="sb-c" fill="none" stroke="#7048e8" stroke-width="6"/>
+    <g font-size="19" font-weight="800" fill="#495057"><text x="190" y="34" text-anchor="end">반응</text><text x="190" y="58" text-anchor="end">속도</text><text x="900" y="276" text-anchor="end">기질 농도 →</text></g>
+    <path d="M200 70 H880" stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 6"/><text x="880" y="62" font-size="18" font-weight="800" fill="#7b8598" text-anchor="end">최대 속도</text>
+    <g data-step="1"><circle cx="290" cy="185" r="12" fill="#ffd43b" stroke="#e67700" stroke-width="3"/><text x="310" y="215" font-size="19" font-weight="900" fill="#e67700">Ⓐ 빈 효소가 많다</text></g>
+    <g data-step="2"><circle cx="760" cy="76" r="12" fill="#ffd43b" stroke="#e67700" stroke-width="3"/><text x="650" y="120" font-size="19" font-weight="900" fill="#e67700">Ⓑ 효소가 모두 일하는 중</text></g>
+    <g id="sb-pic"></g>
+    <text x="1395" y="276" font-size="18" fill="#7b8598" text-anchor="end">⚠ 효소 양은 일정 · 모식 그래프</text>
+  </svg>
+  <p class="big" data-step="1">기질 농도가 낮을 때: 기질이 늘수록 효소·기질 복합체가 늘어 반응 속도가 빨라진다</p>
+  <p class="big" data-step="2">모든 효소의 활성 부위가 기질과 결합한 <b class="blank" data-n="8" data-step="2">포화</b> 상태가 되면 기질을 더 넣어도 반응 속도가 일정하다</p>
+  <aside class="script">
+    <p>효소의 양은 그대로 두고 기질의 농도만 늘려 가며 반응 속도를 쟀습니다.</p>
+    <p data-at="1">처음에는 빈 효소가 많아서 기질을 넣는 만큼 복합체가 늘고 반응이 빨라집니다.</p>
+    <p data-at="2">빈칸 8번, 포화. 모든 효소가 기질과 결합해 일하고 있으면 기질을 더 넣어도 기다려야 하니 속도가 더 빨라지지 않습니다. 계산대가 모두 찬 마트를 떠올리게 해요. 이때 속도를 더 높이려면 효소의 양을 늘려야 합니다.</p>
+  </aside>
+</section>
+
+<!-- 8 저해제 -->
+<section class="slide soft" id="s-inh" data-title="저해제" data-part="③ 저해제와 보조 인자">
+  <p class="kicker">③ 저해제와 보조 인자 · 효소의 일을 막는 물질</p>
+  <h2>자리를 빼앗거나, 자물쇠 모양을 바꾸거나</h2>
+  <div class="f2">
+    <div class="bk c2" data-step="1">
+      <svg viewBox="0 0 560 190" width="100%" height="190" aria-label="기질과 모양이 비슷한 저해제가 활성 부위에 먼저 들어가 기질이 결합하지 못한다">
+        <g id="in-a"></g>
+        <text x="20" y="182" font-size="17" font-weight="800" fill="#495057">기질과 모양이 비슷한 저해제가 활성 부위를 차지</text>
+      </svg>
+      <h3><b class="blank" data-n="9" data-step="1">경쟁적 저해제</b></h3><p>기질과 활성 부위를 두고 경쟁 · 기질 농도를 높이면 저해 효과가 줄어든다</p>
+    </div>
+    <div class="bk c3" data-step="2">
+      <svg viewBox="0 0 560 190" width="100%" height="190" aria-label="저해제가 활성 부위가 아닌 다른 자리에 결합해 활성 부위의 모양이 바뀌어 기질이 결합하지 못한다">
+        <g id="in-b"></g>
+        <text x="20" y="182" font-size="17" font-weight="800" fill="#495057">다른 자리에 붙어 활성 부위 모양을 바꿈</text>
+      </svg>
+      <h3><b class="blank" data-n="10" data-step="2">비경쟁적 저해제</b></h3><p>활성 부위가 아닌 곳에 결합 · 기질 농도를 높여도 저해 효과가 줄지 않는다</p>
+    </div>
+  </div>
+  <p class="big mt" data-step="3">예: 일부 약물과 독은 저해제 · 세포는 생성물로 효소를 저해해 반응 양을 조절한다</p>
+  <aside class="script">
+    <p>효소의 작용을 방해하는 물질을 저해제라고 합니다. 두 가지 방식이 있어요.</p>
+    <p data-at="1">빈칸 9번, 경쟁적 저해제. 기질과 모양이 비슷해 활성 부위를 두고 기질과 자리다툼을 합니다. 기질을 아주 많이 넣으면 기질이 이길 확률이 커져 저해 효과가 줄어요.</p>
+    <p data-at="2">빈칸 10번, 비경쟁적 저해제. 활성 부위가 아닌 다른 자리에 붙어 효소 모양을 바꿉니다. 활성 부위가 망가지니 기질을 아무리 넣어도 소용이 없어요.</p>
+    <p data-at="3">약물 가운데 많은 것이 특정 효소의 저해제입니다. 세포도 최종 생성물이 앞 단계 효소를 막는 방식으로 필요한 만큼만 만들도록 조절합니다.</p>
+  </aside>
+</section>
+
+<!-- 9 보조 인자 -->
+<section class="slide" id="s-cof" data-title="보조 인자" data-part="③ 저해제와 보조 인자">
+  <p class="kicker">③ 저해제와 보조 인자 · 짝이 있어야 일하는 효소</p>
+  <h2>단백질 부분만으로는 일하지 못하는 효소도 있다</h2>
+  <svg viewBox="0 0 1400 250" width="1400" height="250" aria-label="단백질 부분인 주효소에 보조 인자가 결합해야 활성 부위가 완성되어 기질과 반응할 수 있는 전효소가 된다">
+    <defs><marker id="cf-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <g id="cf-g"></g>
+    <g font-size="22" font-weight="900" text-anchor="middle"><text x="230" y="240" fill="#5f3dc4">주효소 (단백질 부분)</text><text x="520" y="240" fill="#2b8a3e">보조 인자</text><text x="1000" y="240" fill="#161b28">전효소 → 기질과 반응</text></g>
+    <text x="1395" y="20" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모식도</text>
+  </svg>
+  <p class="big" data-step="1">효소가 작용하는 데 필요한 단백질이 아닌 부분 → <b class="blank" data-n="11" data-step="1">보조 인자</b> (주효소 + 보조 인자 = 전효소)</p>
+  <p class="big" data-step="2">보조 인자 = 금속 이온(Fe²⁺, Mg²⁺, Zn²⁺ 등) 또는 비타민 등에서 오는 유기물인 <b class="blank" data-n="12" data-step="2">조효소</b></p>
+  <aside class="script">
+    <p>어떤 효소는 단백질 부분만으로는 활성 부위가 완성되지 않습니다.</p>
+    <p data-at="1">빈칸 11번, 보조 인자. 단백질 부분인 주효소에 보조 인자가 결합해야 일할 수 있는 전효소가 됩니다.</p>
+    <p data-at="2">빈칸 12번, 조효소. 보조 인자는 철, 마그네슘, 아연 같은 금속 이온이거나, 비타민에서 만들어지는 유기물인 조효소입니다. 비타민과 무기 염류가 적은 양으로도 꼭 필요한 까닭이 여기 있어요. 조효소는 세포 호흡 단원에서 다시 만납니다.</p>
+  </aside>
+</section>
+
+<!-- 10 종류와 이용 -->
+<section class="slide soft" id="s-kind" data-title="효소의 종류와 이용" data-part="④ 효소의 종류와 이용">
+  <p class="kicker">④ 효소의 종류와 이용 · 여섯 무리</p>
+  <h2>하는 일에 따라 여섯 가지로 나눈다</h2>
+  <table class="ledger cmp">
+    <tr><th style="width:26%">종류</th><th>하는 일</th><th style="width:30%">예</th></tr>
+    <tr><td>산화 환원 효소</td><td>수소나 전자를 주고받게 한다</td><td>탈수소 효소</td></tr>
+    <tr><td>전이 효소</td><td>작용기를 다른 분자로 옮긴다</td><td>아미노기 전이 효소</td></tr>
+    <tr data-step="1"><td><b class="blank" data-n="13" data-step="1">가수 분해 효소</b></td><td>물을 더해 큰 분자를 분해한다</td><td>아밀레이스, 펩신, 라이페이스</td></tr>
+    <tr><td>제거 부가 효소</td><td>작용기를 떼거나 붙인다</td><td>탈탄산 효소</td></tr>
+    <tr><td>이성질화 효소</td><td>분자 안의 원자 배치를 바꾼다</td><td>이성질화 효소</td></tr>
+    <tr><td>연결 효소</td><td>ATP를 써서 두 분자를 잇는다</td><td>DNA 연결 효소</td></tr>
+  </table>
+  <p class="big mt" data-step="2">이용: 효소 세제 · 소화제 · 연육제(파인애플, 키위) · 혈당 측정지 · 바이오 연료</p>
+  <aside class="script">
+    <p>국제 기준에 따라 효소는 하는 일에 따라 여섯 무리로 나눕니다.</p>
+    <p data-at="1">빈칸 13번, 가수 분해 효소. 물 분자를 더해 큰 분자를 쪼개는 효소로, 소화 효소가 대부분 여기에 속합니다. 지난 시간 이화 작용과 연결합니다.</p>
+    <p data-at="2">효소는 생활과 산업에도 쓰입니다. 세제 속 효소는 찌든 때의 단백질과 지방을 분해하고, 파인애플과 키위의 단백질 분해 효소는 고기를 연하게 하며, 혈당 측정지에는 포도당과 반응하는 효소가 들어 있어요.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide" id="s-check" data-title="확인 — 효소는 사라질까" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>거품이 멈춘 뒤 과산화 수소수를 더 부으면?</h2>
+  <div class="opts" style="max-width:1250px">
+    <div class="opt wrong" data-step="1">㉠ 효소가 다 쓰여 없어져 거품이 나지 않는다</div>
+    <div class="opt right" data-step="1">㉡ 다시 거품이 생긴다</div>
+    <div class="opt wrong" data-step="1">㉢ 간 조각을 새로 넣어야만 거품이 생긴다</div>
+  </div>
+  <p class="big mt2" data-step="1">정답 ㉡ — 바닥난 것은 기질(과산화 수소)이고, 효소는 반응 뒤에도 변하지 않아 다시 쓰인다</p>
+  <aside class="script">
+    <p>첫 추리 질문으로 돌아왔습니다. 손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉡입니다. 효소는 반응 전후에 변하지 않으므로 기질만 더 넣어 주면 다시 반응합니다. 처음 생각이 어떻게 바뀌었는지 한 명에게 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide soft" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>효소는 언덕을 낮추고, 조건에 민감하다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>효소</b>: 생체 촉매(단백질) · <b>활성화 에너지</b>를 낮춘다 · 반응열은 그대로</li>
+    <li data-k="2" data-step="2"><b>활성 부위</b> + 기질 → <b>효소·기질 복합체</b> → 생성물 + 효소(재사용) · <b>기질 특이성</b></li>
+    <li data-k="3" data-step="3"><b>최적 온도</b> · <b>최적 pH</b> · 기질 농도 ↑ → 속도 ↑ → <b>포화</b>되면 일정</li>
+    <li data-k="4" data-step="4"><b>경쟁적</b> · <b>비경쟁적 저해제</b> · <b>보조 인자</b>(금속 이온, <b>조효소</b>) · 6종류(<b>가수 분해 효소</b> 등)</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 열쇠와 자물쇠 그림으로 기질 특이성을 한 문장으로 설명하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 효소가 반응 속도를 빠르게 하는 까닭은?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 반응열을 크게 해서</div>
+        <div class="opt right" data-step="1">㉡ 활성화 에너지를 낮춰서</div>
+        <div class="opt wrong" data-step="1">㉢ 기질의 양을 늘려서</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 위에서 일하는 펩신의 최적 pH는?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 약 2</div>
+        <div class="opt wrong" data-step="2">㉡ 약 7</div>
+        <div class="opt wrong" data-step="2">㉢ 약 8</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. 효소는 반응열을 바꾸지 않습니다.</p>
+    <p data-at="2">2번은 ㉠. 위액은 강한 산성입니다. 약 7은 침 아밀레이스, 약 8은 트립신입니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기 · 다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 카탈레이스 실험 설계</h2>
+  <div class="cols">
+    <div class="card"><h3>무엇을 바꾸고, 무엇을 같게 할까?</h3><p>생감자 조각과 과산화 수소수로 온도(얼음물 · 실온 · 끓인 감자)나 pH에 따른 거품 높이를 비교하는 실험을 설계해 봅시다. 바꾸는 조건 하나와 같게 할 조건들을 표로 정리합니다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · Ⅲ 세포호흡과 광합성</h3><p>미토콘드리아 안에서 포도당은 어떤 단계를 거쳐 ATP를 만들까요? 효소와 조효소가 줄지어 일하는 세포 호흡을 봅니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 효소 활성 실험을 설계합니다. 끓인 감자에서 거품이 나지 않는 까닭을 변성으로 설명하게 해 줍니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  (function () {
+    var ns = "http://www.w3.org/2000/svg";
+    function el(tag, at, txt) { var e = document.createElementNS(ns, tag); for (var k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; return e; }
+    /* 효소(보라 덩어리, 위쪽에 V자 활성 부위) */
+    function enzyme(g, cx, cy, s, opt) {
+      opt = opt || {}; s = s || 1;
+      var d = opt.bent ? [[-90, -40], [-38, -40], [-6, -6], [14, -30], [38, -46], [90, -40], [90, 50], [-90, 50]]
+                       : [[-90, -40], [-30, -40], [0, 0], [30, -40], [90, -40], [90, 50], [-90, 50]];
+      if (opt.noTip) d = [[-90, -40], [-30, -40], [-12, -16], [12, -16], [30, -40], [90, -40], [90, 50], [-90, 50]];
+      g.appendChild(el("polygon", { points: d.map(function (p) { return (cx + p[0] * s) + "," + (cy + p[1] * s); }).join(" "), fill: opt.fill || "#b197fc", stroke: "#5f3dc4", "stroke-width": 4, "stroke-linejoin": "round" }));
+    }
+    function sub(g, cx, cy, s, fill, stroke) {
+      s = s || 1;
+      g.appendChild(el("polygon", { points: [[-30, -40], [30, -40], [0, 0]].map(function (p) { return (cx + p[0] * s) + "," + (cy + p[1] * s); }).join(" "), fill: fill || "#ffa94d", stroke: stroke || "#d9480f", "stroke-width": 3 }));
+    }
+    function arr(g, x1, y, x2) { g.appendChild(el("line", { x1: x1, y1: y, x2: x2, y2: y, stroke: "#495057", "stroke-width": 5, "marker-end": "url(#me-a)" })); }
+    /* 1: 표지 */
+    var cv = document.getElementById("cv-g");
+    enzyme(cv, 420, 260, 1.6); sub(cv, 420, 140, 1.6);
+    enzyme(cv, 1100, 260, 1.6); sub(cv, 1100, 258, 1.6);
+    cv.appendChild(el("path", { d: "M600 230 H880", stroke: "#ffd43b", "stroke-width": 8 }));
+    cv.appendChild(el("path", { d: "M860 214 l24 16 -24 16", fill: "none", stroke: "#ffd43b", "stroke-width": 8 }));
+    /* 4: 에너지 곡선 */
+    function curve(id, peak) {
+      var p = []; for (var x = 200; x <= 1140; x += 6) { var t = (x - 200) / 940, base = 172 + (236 - 172) / (1 + Math.exp(-(t - 0.55) * 18)), hump = (172 - peak + 10) * Math.exp(-Math.pow((t - 0.45) / 0.12, 2)); p.push(x + "," + (base - hump).toFixed(1)); }
+      document.getElementById(id).setAttribute("points", p.join(" "));
+    }
+    curve("ea-c1", 44); curve("ea-c2", 118);
+    /* 5: 작용 기작 */
+    var me = document.getElementById("me-g");
+    enzyme(me, 200, 170); sub(me, 200, 80);
+    arr(me, 320, 150, 520);
+    enzyme(me, 650, 170);
+    arr(me, 780, 150, 980);
+    enzyme(me, 1120, 170);
+    /* 5단계 표시용 정적 그룹에 그린다 */
+    var st2 = document.getElementById("me-s2"), st3 = document.getElementById("me-s3");
+    sub(st2, 650, 168);
+    st3.appendChild(el("polygon", { points: "1190,60 1230,60 1210,95", fill: "#ffa94d", stroke: "#d9480f", "stroke-width": 3 }));
+    st3.appendChild(el("polygon", { points: "1030,60 1070,60 1050,95", fill: "#ffa94d", stroke: "#d9480f", "stroke-width": 3 }));
+    /* 6: 온도·pH 그래프 */
+    var tp = [], X0 = 50;
+    for (var T = 0; T <= 70; T += 1) { var v = T <= 37 ? Math.exp(-Math.pow((T - 37) / 22, 2)) : Math.max(0, 1 - Math.pow((T - 37) / 18, 2)); tp.push((X0 + T * 6.2).toFixed(1) + "," + (198 - 170 * v).toFixed(1)); }
+    document.getElementById("tp-t").setAttribute("points", tp.join(" "));
+    var pg = document.getElementById("tp-p");
+    [[2, "#e03131", "펩신"], [7, "#1c7ed6", "아밀레이스"], [8, "#2b8a3e", "트립신"]].forEach(function (c) {
+      var p = []; for (var h = 0; h <= 12; h += 0.1) { var v = Math.exp(-Math.pow((h - c[0]) / 1.05, 2)); p.push((50 + h * 36.6).toFixed(1) + "," + (198 - 165 * v).toFixed(1)); }
+      pg.appendChild(el("polyline", { points: p.join(" "), fill: "none", stroke: c[1], "stroke-width": 5 }));
+      pg.appendChild(el("text", { x: 50 + c[0] * 36.6 + (c[0] === 8 ? 40 : (c[0] === 7 ? -76 : 40)), y: (c[0] === 7 ? 90 : 46), "font-size": 17, "font-weight": 900, fill: c[1], "text-anchor": "middle" }, c[2]));
+    });
+    /* 7: 기질 농도 */
+    var sp = []; for (var x = 0; x <= 680; x += 6) { var S = x / 680 * 10, v2 = S / (1.2 + S) * 1.11; sp.push((200 + x) + "," + (248 - 178 * Math.min(v2, 1)).toFixed(1)); }
+    document.getElementById("sb-c").setAttribute("points", sp.join(" "));
+    var pic = document.getElementById("sb-pic");
+    [[1000, 90, false], [1000, 210, true]].forEach(function (r, i) {
+      for (var k = 0; k < 3; k++) { var cx = r[0] + k * 120; enzyme(pic, cx, r[1], 0.45); if (r[2] || k === 0) sub(pic, cx, r[1], 0.45); }
+      pic.appendChild(el("text", { x: 950, y: r[1] + 8, "font-size": 22, "font-weight": 900, fill: "#e67700", "text-anchor": "end" }, i ? "Ⓑ" : "Ⓐ"));
+    });
+    /* 8: 저해제 */
+    var ia = document.getElementById("in-a"), ib = document.getElementById("in-b");
+    enzyme(ia, 200, 110, 0.9);
+    ia.appendChild(el("polygon", { points: "173,74 227,74 200,110", fill: "#74c0fc", stroke: "#1c7ed6", "stroke-width": 3 }));
+    sub(ia, 400, 70, 0.9); ia.appendChild(el("text", { x: 400, y: 115, "font-size": 34, "font-weight": 900, fill: "#e03131", "text-anchor": "middle" }, "✕"));
+    ia.appendChild(el("text", { x: 260, y: 40, "font-size": 17, "font-weight": 900, fill: "#1864ab" }, "저해제"));
+    ia.appendChild(el("text", { x: 430, y: 40, "font-size": 17, "font-weight": 900, fill: "#d9480f" }, "기질"));
+    enzyme(ib, 200, 110, 0.9, { bent: true });
+    ib.appendChild(el("circle", { cx: 282, cy: 140, r: 16, fill: "#74c0fc", stroke: "#1c7ed6", "stroke-width": 3 }));
+    ib.appendChild(el("text", { x: 305, y: 168, "font-size": 17, "font-weight": 900, fill: "#1864ab" }, "저해제"));
+    sub(ib, 400, 70, 0.9); ib.appendChild(el("text", { x: 400, y: 115, "font-size": 34, "font-weight": 900, fill: "#e03131", "text-anchor": "middle" }, "✕"));
+    ib.appendChild(el("text", { x: 430, y: 40, "font-size": 17, "font-weight": 900, fill: "#d9480f" }, "기질"));
+    /* 9: 보조 인자 */
+    var cf = document.getElementById("cf-g");
+    enzyme(cf, 230, 150, 1.1, { noTip: true });
+    cf.appendChild(el("text", { x: 375, y: 160, "font-size": 40, "font-weight": 900, fill: "#495057", "text-anchor": "middle" }, "+"));
+    cf.appendChild(el("circle", { cx: 520, cy: 140, r: 22, fill: "#69db7c", stroke: "#2b8a3e", "stroke-width": 3 }));
+    cf.appendChild(el("line", { x1: 620, y1: 140, x2: 790, y2: 140, stroke: "#495057", "stroke-width": 5, "marker-end": "url(#cf-a)" }));
+    enzyme(cf, 1000, 150, 1.1, { noTip: true });
+    cf.appendChild(el("circle", { cx: 1000, cy: 128, r: 13, fill: "#69db7c", stroke: "#2b8a3e", "stroke-width": 3 }));
+    sub(cf, 1000, 100, 1.1);
+  })();
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>

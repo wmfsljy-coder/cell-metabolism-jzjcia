@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개념정리 학습지 · 효소 (세포와 물질대사 Ⅱ 02)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<style>
+  /* 개념정리 학습지 — 칠판 강의 화면(board-01.html)의 빈칸 번호와 1:1. 주소 끝 ?key=1 이면 교사용 정답이 보인다. */
+  @import url('https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;500;700;800;900&display=swap');
+  @page { size: A4; margin: 13mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9edf2; font-family: "Gothic A1", "Malgun Gothic", sans-serif; color: #161b28; }
+  .paper { width: 210mm; min-height: 297mm; margin: 18px auto; background: #fff; padding: 13mm 14mm; box-shadow: 0 4px 24px rgba(0,0,0,.12); }
+  .tools { width: 210mm; margin: 18px auto 0; display: flex; gap: 10px; justify-content: flex-end; font-size: 14px; }
+  .tools a, .tools button { font: inherit; font-weight: 800; padding: 8px 14px; border-radius: 10px; border: 2px solid #c9d1dd; background: #fff; color: #161b28; text-decoration: none; cursor: pointer; }
+  .tools button.main { background: #1462d8; border-color: #1462d8; color: #fff; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #161b28; padding-bottom: 8px; margin-bottom: 12px; }
+  header .k { font-size: 11.5px; font-weight: 800; color: #5f6b80; }
+  header h1 { font-size: 22px; font-weight: 900; margin: 2px 0 0; letter-spacing: -.03em; }
+  header .who { display: flex; gap: 8px; font-size: 12px; font-weight: 800; }
+  header .who span { border: 1.5px solid #9aa4b5; border-radius: 6px; padding: 6px 10px; min-width: 92px; }
+  .key-mark { display: none; color: #d9302c; font-weight: 900; font-size: 12px; }
+  .key .key-mark { display: inline; }
+  .guide { font-size: 11.5px; color: #5f6b80; margin: 0 0 10px; }
+  h2 { font-size: 15.5px; font-weight: 900; margin: 11px 0 5px; padding: 4px 10px; background: #eef2f8; border-left: 5px solid #1462d8; border-radius: 4px; }
+  p, li { font-size: 13.5px; line-height: 1.88; margin: 0; }
+  ul { margin: 0; padding-left: 18px; }
+  .blank { position: relative; display: inline-block; min-width: 4.4em; padding: 0 1.1em 0 1.7em; margin: 0 2px; border-bottom: 1.6px solid #161b28; color: transparent; line-height: 1.5; text-align: center; font-weight: 800; }
+  .blank::before { content: attr(data-n); position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 15px; height: 15px; border-radius: 50%; background: #1462d8; color: #fff; font-size: 9.5px; font-weight: 900; line-height: 15px; text-align: center; }
+  .key .blank { color: #d9302c; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 4px 0 2px; }
+  td, th { border: 1px solid #c9d1dd; padding: 4px 8px; text-align: left; line-height: 1.6; }
+  th { background: #f4f6fa; font-weight: 800; }
+  .q { margin-top: 6px; }
+  .q p { line-height: 1.7; }
+  .q .ans { display: none; color: #d9302c; font-weight: 900; }
+  .key .q .ans { display: inline; }
+  .write { border: 1.5px solid #9aa4b5; border-radius: 8px; height: 54px; margin-top: 4px; }
+  .foot { margin-top: 10px; font-size: 10.5px; color: #8a94a6; display: flex; justify-content: space-between; }
+  @media print {
+    body { background: #fff; }
+    .tools { display: none; }
+    .paper { margin: 0; box-shadow: none; width: auto; min-height: 0; padding: 0; }
+  }
+/* 한 쪽 맞춤 */ @media print { p, li { line-height: 1.62 !important; } h2 { margin-top: 8px !important; margin-bottom: 3px !important; } td, th { padding: 3px 7px !important; line-height: 1.45 !important; } textarea, .write, .box { min-height: 44px !important; height: 44px !important; } }
+</style>
+</head>
+<body>
+<div class="tools">
+  <a href="board-01.html">칠판 강의 화면</a>
+  <a id="keyLink" href="?key=1" hidden>교사용 정답 보기</a>
+  <button class="main" onclick="window.print()">인쇄하기</button>
+</div>
+<div class="paper">
+  <header>
+    <div>
+      <div class="k">세포와 물질대사 · Ⅱ 물질대사와 에너지 · 02 &nbsp;<span class="key-mark">[교사용 정답]</span></div>
+      <h1>개념정리 학습지 · 효소</h1>
+    </div>
+    <div class="who"><span>학번</span><span>이름</span></div>
+  </header>
+  <p class="guide">칠판 화면에 번호가 열리면 같은 번호 빈칸에 받아 적으세요. (빈칸 1~13)</p>
+
+  <h2>① 효소의 작용</h2>
+  <ul>
+    <li>생명체에서 만들어져 화학 반응을 빠르게 하는 생체 촉매(주성분: 단백질) → <b class="blank" data-n="1">효소</b></li>
+    <li>반응이 일어나는 데 필요한 최소한의 에너지 → <b class="blank" data-n="2">활성화 에너지</b> · 효소는 이것을 낮춘다 (⚠ 반응열은 바꾸지 않는다)</li>
+    <li>효소에서 기질이 결합하는 자리 → <b class="blank" data-n="3">활성 부위</b></li>
+    <li>기질이 활성 부위에 결합한 상태 → <b class="blank" data-n="4">효소·기질 복합체</b> → 반응 후 효소는 변하지 않아 다시 쓰인다</li>
+    <li>활성 부위와 모양이 맞는 특정 기질하고만 반응하는 성질 → <b class="blank" data-n="5">기질 특이성</b></li>
+  </ul>
+
+  <h2>② 효소 반응에 영향을 주는 요인</h2>
+  <ul>
+    <li><b class="blank" data-n="6">최적 온도</b>: 효소 활성이 가장 큰 온도 (사람 몸속 효소 약 35~40 ℃) · 더 높으면 변성되어 활성을 잃는다</li>
+    <li><b class="blank" data-n="7">최적 pH</b>: 효소마다 다르다 — 펩신 약 2, 침 아밀레이스 약 7, 트립신 약 8</li>
+    <li>기질 농도가 높아지면 반응 속도가 빨라지다가, 모든 효소의 활성 부위가 기질과 결합한 <b class="blank" data-n="8">포화</b> 상태가 되면 일정해진다</li>
+  </ul>
+
+  <h2>③ 저해제와 보조 인자</h2>
+  <table>
+    <tr><th style="width:26%">저해제</th><th>결합 자리</th><th style="width:36%">기질 농도를 높이면</th></tr>
+    <tr><td><b class="blank" data-n="9">경쟁적 저해제</b></td><td>활성 부위 (기질과 경쟁)</td><td>저해 효과가 줄어든다</td></tr>
+    <tr><td><b class="blank" data-n="10">비경쟁적 저해제</b></td><td>활성 부위가 아닌 곳 (활성 부위 모양 변화)</td><td>저해 효과가 줄지 않는다</td></tr>
+  </table>
+  <ul>
+    <li>효소가 작용하는 데 필요한 단백질이 아닌 부분 → <b class="blank" data-n="11">보조 인자</b> (주효소 + 보조 인자 = 전효소)</li>
+    <li>보조 인자 = 금속 이온(Fe²⁺, Mg²⁺, Zn²⁺ 등) 또는 비타민 등에서 오는 유기물인 <b class="blank" data-n="12">조효소</b></li>
+  </ul>
+
+  <h2>④ 효소의 종류와 이용</h2>
+  <ul>
+    <li>6종류: 산화 환원 효소 · 전이 효소 · <b class="blank" data-n="13">가수 분해 효소</b>(물을 더해 분해: 아밀레이스, 펩신, 라이페이스) · 제거 부가 효소 · 이성질화 효소 · 연결 효소</li>
+    <li>이용: 효소 세제 · 소화제 · 연육제(파인애플, 키위) · 혈당 측정지 · 바이오 연료</li>
+  </ul>
+
+  <h2>문제로 확인하기</h2>
+  <div class="q">
+    <p>1. 효소가 반응 속도를 빠르게 하는 까닭은? <span class="ans">→ ㉡</span><br>
+      ㉠ 반응열을 크게 해서 &nbsp; ㉡ 활성화 에너지를 낮춰서 &nbsp; ㉢ 기질의 양을 늘려서</p>
+    <p>2. 위에서 일하는 펩신의 최적 pH는? <span class="ans">→ ㉠</span><br>
+      ㉠ 약 2 &nbsp; ㉡ 약 7 &nbsp; ㉢ 약 8</p>
+  </div>
+  <h2>한 문장 정리</h2>
+  <p>과산화 수소수에 간 조각을 넣어 거품이 멈춘 뒤 과산화 수소수를 더 부으면 다시 거품이 나는 까닭을 한 문장으로 쓰세요.</p>
+  <div class="write"></div>
+  <div class="foot"><span>칠판 강의 화면: board-02.html · 세포와 물질대사 Ⅱ 02</span><span>과학 수업 도구</span></div>
+</div>
+<script>
+  if (new URLSearchParams(location.search).get("key") === "1") {
+    document.body.classList.add("key");
+    var a = document.getElementById("keyLink"); a.textContent = "학생용으로 보기"; a.href = "?"; a.hidden = false;
+  }
+</script>
+</body>
+</html>
