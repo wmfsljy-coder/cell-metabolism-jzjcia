@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>형성평가 · 엽록체와 광합성의 과정 (세포와 물질대사 Ⅲ 03)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<script>
+/* 형성평가 — 세포와 물질대사 Ⅲ 03 엽록체와 광합성의 과정. 값은 칠판 강의 화면(board-03.html)에 맞춘다. ref = 칠판 장면 번호 */
+window.FORMATIVE = {
+  subject: "세포와 물질대사", unit: "Ⅲ 세포호흡과 광합성", part: "03 엽록체와 광합성의 과정",
+  std: ["12세포03-05", "12세포03-06"], board: "board-03.html", sheet: "sheet-03.html", time: "10분",
+  items: [
+    { lv: "기본", type: "mc", ref: 4,
+      q: "엽록체에서 캘빈 회로가 일어나는 장소는?",
+      opts: ["틸라코이드 막", "틸라코이드 내부", "외막과 내막 사이", "스트로마"],
+      a: 3, why: "캘빈 회로(탄소 고정 반응)는 스트로마에서, 명반응은 틸라코이드 막에서 일어납니다." },
+    { lv: "기본", type: "short", ref: 7,
+      q: "명반응에서 빛에너지에 의해 물이 분해되어 산소가 발생하는 현상을 무엇이라고 하나요?",
+      a: ["물의 광분해", "광분해", "물의광분해"], why: "물의 광분해입니다. 광계 Ⅱ가 잃은 전자를 물에서 얻으며 H⁺와 O₂가 생깁니다." },
+    { lv: "기본", type: "mc", ref: 8,
+      q: "명반응에서 전자를 마지막으로 받는 물질(최종 전자 수용체)은?",
+      opts: ["NADP⁺", "O₂", "CO₂", "ADP"],
+      a: 0, why: "명반응의 최종 전자 수용체는 NADP⁺로, 전자와 H⁺를 받아 NADPH가 됩니다. 세포호흡의 최종 전자 수용체는 O₂입니다." },
+    { lv: "발전", type: "mc", ref: 7,
+      q: "산소 동위 원소(¹⁸O)로 표지한 물과 보통의 CO₂를 클로렐라에 주고 빛을 비추었다. ¹⁸O가 가장 먼저 발견되는 물질은?",
+      opts: ["포도당", "3PG", "발생하는 산소 기체(O₂)", "RuBP"],
+      a: 2, why: "광합성에서 발생하는 O₂는 물의 광분해로 생기므로, 표지한 물의 ¹⁸O는 산소 기체에서 발견됩니다." },
+    { lv: "발전", type: "short", ref: 10,
+      q: "캘빈 회로에서 CO₂ 3분자를 고정해 PGAL 1분자를 순생성할 때 쓰이는 ATP는 모두 몇 분자인가요? (숫자로)",
+      a: ["9", "9분자", "9개"], why: "3PG 6분자의 환원에 ATP 6분자, RuBP 3분자의 재생에 ATP 3분자가 쓰여 모두 9분자입니다. NADPH는 6분자가 쓰입니다." },
+    { lv: "발전", type: "mc", ref: 10,
+      q: "빛을 충분히 비추던 식물에서 갑자기 빛을 차단하였다. 직후 엽록체에서 일어나는 변화로 옳은 것은?",
+      opts: ["RuBP의 양이 늘어난다",
+             "3PG의 양이 늘어나고 RuBP의 양이 줄어든다",
+             "O₂ 발생량이 늘어난다",
+             "NADPH의 양이 늘어난다"],
+      a: 1, why: "빛이 없으면 명반응이 멈춰 ATP와 NADPH가 부족해집니다. 3PG가 PGAL로 환원되지 못해 쌓이고, RuBP는 재생되지 못하는데 CO₂ 고정에는 계속 쓰여 줄어듭니다." },
+    { lv: "심화", type: "essay", ref: 6,
+      q: "빛은 충분하지만 이산화 탄소 공급을 끊으면 얼마 뒤 명반응의 산소 발생도 줄어든다. 두 반응 사이에 오가는 물질을 들어 그 까닭을 설명하세요.",
+      model: "명반응은 빛에너지로 ATP와 NADPH를 만들어 탄소 고정 반응에 공급하고, 탄소 고정 반응(캘빈 회로)은 이를 써서 CO₂를 고정한 뒤 ADP와 NADP⁺를 명반응에 돌려준다. CO₂가 없으면 캘빈 회로가 멈춰 ATP와 NADPH가 쓰이지 않으므로 ADP와 NADP⁺가 돌아오지 않는다. 최종 전자 수용체인 NADP⁺가 부족해지면 전자 전달이 멈추고, 광계 Ⅱ가 물에서 전자를 받을 필요도 없어져 물의 광분해가 줄고 산소 발생이 줄어든다.",
+      rubric: ["명반응이 ATP · NADPH를 탄소 고정 반응에 공급한다고 썼다", "CO₂가 없으면 캘빈 회로가 멈춰 ADP · NADP⁺가 돌아오지 않는다고 썼다", "NADP⁺ 부족으로 전자 전달과 물의 광분해가 줄어 O₂ 발생이 줄어든다고 썼다"] }
+  ]
+};
+</script>
+<script src="../assets/formative.js"></script>
+</body>
+</html>
