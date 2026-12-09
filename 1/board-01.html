@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 생물체의 구성 물질 (세포와 물질대사 Ⅰ 01)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .f3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; margin-top: 14px; }
+  .f2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 14px; }
+  .f3 .bk, .f2 .bk { background: #fff; border-radius: 20px; padding: 14px 22px; border-top: 10px solid var(--line); }
+  .f3 .bk h3, .f2 .bk h3 { font-size: 30px; margin: 0 0 4px; }
+  .f3 .bk p, .f2 .bk p { font-size: 24px; line-height: 1.42; margin: 0 0 4px; }
+  .c1 { border-top-color: var(--green) !important; } .c2 { border-top-color: var(--orange) !important; } .c3 { border-top-color: var(--violet) !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #s-quiz .opt, #s-check .opt, #s-hook .opt { font-size: 27px; padding: 14px 22px; }
+  .chip { display: inline-block; width: 30px; height: 30px; border-radius: 8px; vertical-align: -5px; margin-right: 10px; border: 2px solid rgba(0,0,0,.15); }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="밥, 고기, 버터, DNA 아래에 작은 단위 분자들이 사슬처럼 이어진다">
+      <g font-size="100" text-anchor="middle"><text x="350" y="180">🍚</text><text x="650" y="180">🥩</text><text x="950" y="180">🧈</text><text x="1250" y="180">🧬</text></g>
+      <g font-size="28" font-weight="900" fill="#e9ecef" text-anchor="middle"><text x="350" y="232">밥</text><text x="650" y="232">고기</text><text x="950" y="232">버터</text><text x="1250" y="232">DNA</text></g>
+      <g data-step="1" id="cv-chain"></g>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">세포와 물질대사 · Ⅰ 세포 · 01</p>
+    <h1>생물체의 구성 물질</h1>
+    <p class="sub" data-step="1">작은 단위가 이어져 큰 분자가 된다</p>
+  </div>
+  <aside class="script">
+    <p>세포와 물질대사의 첫 시간입니다. 우리 몸과 음식은 어떤 물질로 이루어져 있을까요? 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">밥, 고기, 버터, DNA는 모두 작은 단위 분자가 사슬처럼 이어진 큰 분자를 담고 있습니다. 오늘은 탄수화물, 지질, 단백질, 핵산 네 가지를 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="밥과 종이" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>밥은 소화되는데, 종이는 왜 안 될까?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>밥을 오래 씹으면 단맛이 난다. 밥의 녹말이 침 속 효소로 분해되기 때문이다.</p>
+      <p class="mt">그런데 종이나 풀잎의 셀룰로스는 아무리 씹어도 소화되지 않는다.</p>
+      <p class="small mt">녹말과 셀룰로스는 어떻게 다를까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 서로 다른 단위 분자로 이루어져 있어서</div>
+        <div class="opt">㉡ 같은 포도당이지만 결합 방식이 달라서</div>
+        <div class="opt">㉢ 셀룰로스는 탄수화물이 아니어서</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 오늘 수업 속에서 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 질문입니다. 녹말과 셀룰로스는 무엇이 다를까요?</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 성질이 다르니 재료도 다를 것이라는 ㉠을 고르는 학생이 많아요. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>탄수화물</b><span>몸이 가장 먼저 쓰는 에너지원</span></div>
+    <div class="card"><b>지질</b><span>물에 잘 녹지 않는 물질 무리</span></div>
+    <div class="card"><b>단백질</b><span>몸속 일꾼, 모양이 곧 기능</span></div>
+    <div class="card"><b>핵산</b><span>유전 정보를 담는 DNA와 RNA</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 탄수화물 -->
+<section class="slide" id="s-carb" data-title="탄수화물의 종류" data-part="① 탄수화물">
+  <p class="kicker">① 탄수화물 · 하나, 둘, 여럿</p>
+  <h2>몇 개가 결합했는지로 나눈다</h2>
+  <svg viewBox="0 0 1400 230" width="1400" height="230" aria-label="단당류는 육각형 하나, 이당류는 육각형 둘, 다당류는 육각형 여러 개가 사슬로 이어진 모습">
+    <g id="cb-g"></g>
+    <g font-size="28" font-weight="900" fill="#161b28" text-anchor="middle"><text x="250" y="175">단당류</text><text x="690" y="175">이당류</text><text x="1170" y="175">다당류</text></g>
+    <g font-size="22" fill="#495057" text-anchor="middle"><text x="250" y="210">포도당, 과당, 갈락토스</text><text x="690" y="210">엿당, 설탕, 젖당</text><text x="1170" y="210">녹말, 글리코젠, 셀룰로스</text></g>
+  </svg>
+  <p class="big" data-step="1">생명 활동의 주된 에너지원이며 C · H · O로 된 물질 → <b class="blank" data-n="1" data-step="1">탄수화물</b></p>
+  <p class="big" data-step="2">더 이상 분해되지 않는 가장 작은 탄수화물 → <b class="blank" data-n="2" data-step="2">단당류</b> (포도당, 과당, 갈락토스)</p>
+  <p class="big" data-step="3">이당류: 엿당(포도당+포도당) · 설탕(포도당+과당) · 젖당(포도당+갈락토스)</p>
+  <aside class="script">
+    <p>탄수화물은 단위 분자가 몇 개 결합했는지에 따라 단당류, 이당류, 다당류로 나눕니다. 노란 육각형이 포도당입니다.</p>
+    <p data-at="1">빈칸 1번, 탄수화물. 탄소, 수소, 산소로 되어 있고 세포 호흡에서 가장 먼저 쓰이는 에너지원입니다.</p>
+    <p data-at="2">빈칸 2번, 단당류. 더 이상 작게 분해되지 않는 탄수화물로, 포도당, 과당, 갈락토스가 대표적입니다.</p>
+    <p data-at="3">단당류 두 개가 결합하면 이당류입니다. 설탕은 포도당과 과당이 결합한 것이라는 점을 짚습니다.</p>
+  </aside>
+</section>
+
+<!-- 5 다당류 -->
+<section class="slide" id="s-poly" data-title="녹말, 글리코젠, 셀룰로스" data-part="① 탄수화물">
+  <p class="kicker">① 탄수화물 · 같은 포도당, 다른 사슬</p>
+  <h2>녹말, 글리코젠, 셀룰로스 — 모두 포도당이다</h2>
+  <p class="big" data-step="1">단당류가 수백~수천 개 결합한 탄수화물 → <b class="blank" data-n="3" data-step="1">다당류</b></p>
+  <div class="f3">
+    <div class="bk c1"><svg viewBox="0 0 380 130" width="100%" height="130" aria-label="한두 군데 가지가 있는 포도당 사슬"><g id="pl-a"></g></svg>
+      <h3>녹말</h3><p>식물의 저장 탄수화물 · 쌀, 감자</p></div>
+    <div class="bk c2"><svg viewBox="0 0 380 130" width="100%" height="130" aria-label="가지가 아주 많은 포도당 사슬"><g id="pl-b"></g></svg>
+      <h3>글리코젠</h3><p>동물의 저장 탄수화물 · 간, 근육</p></div>
+    <div class="bk c3" data-step="2"><svg viewBox="0 0 380 130" width="100%" height="130" aria-label="곧게 뻗은 포도당 사슬 여러 가닥이 나란히 붙어 있다"><g id="pl-c"></g></svg>
+      <h3><b class="blank" data-n="4" data-step="2">셀룰로스</b></h3><p>식물 세포벽의 주성분 · 사람은 분해 효소가 없다</p></div>
+  </div>
+  <p class="big mt" data-step="3">⚠ 셋 다 단위체는 포도당 — 포도당의 결합 방식이 달라 모양과 성질이 다르다</p>
+  <aside class="script">
+    <p>단당류가 아주 많이 이어지면 다당류가 됩니다.</p>
+    <p data-at="1">빈칸 3번, 다당류. 녹말은 식물이, 글리코젠은 동물이 에너지를 저장하는 형태입니다. 글리코젠은 간과 근육에 저장돼요.</p>
+    <p data-at="2">빈칸 4번, 셀룰로스. 곧은 사슬이 나란히 붙어 질긴 섬유가 되므로 식물 세포벽을 만듭니다. 사람에게는 셀룰로스를 분해하는 효소가 없어요.</p>
+    <p data-at="3">세 물질 모두 포도당으로 되어 있습니다. 재료가 아니라 포도당끼리 결합하는 방식이 달라 성질이 다릅니다. 첫 추리의 답이 여기 있어요.</p>
+  </aside>
+</section>
+
+<!-- 6 지질 -->
+<section class="slide" id="s-lipid" data-title="지질" data-part="② 지질">
+  <p class="kicker">② 지질 · 물과 섞이지 않는 물질</p>
+  <h2>에너지 저장부터 호르몬까지</h2>
+  <p class="big" data-step="1">물에 잘 녹지 않고 에테르 같은 유기 용매에 녹는 물질 무리 → <b class="blank" data-n="5" data-step="1">지질</b></p>
+  <div class="f2">
+    <div class="bk c2" data-step="2">
+      <svg viewBox="0 0 560 130" width="100%" height="130" aria-label="글리세롤 막대 하나에 지방산 꼬리 세 개가 붙은 모습">
+        <rect x="140" y="10" width="40" height="110" rx="10" fill="#ffd8a8" stroke="#e8590c" stroke-width="3"/>
+        <g fill="none" stroke="#495057" stroke-width="5" stroke-linejoin="round"><polyline points="180,28 220,18 260,38 300,18 340,38 380,18 420,38"/><polyline points="180,65 220,55 260,75 300,55 340,75 380,55 420,75"/><polyline points="180,102 220,92 260,112 300,92 340,112 380,92 420,112"/></g>
+        <text x="130" y="70" font-size="20" font-weight="900" fill="#d9480f" text-anchor="end">글리세롤</text><text x="430" y="70" font-size="20" font-weight="900" fill="#495057">지방산 3개</text>
+      </svg>
+      <h3><b class="blank" data-n="6" data-step="2">중성 지방</b></h3><p>에너지 저장(1 g당 탄수화물의 약 2배) · 체온 유지</p>
+    </div>
+    <div class="bk c3" data-step="3">
+      <svg viewBox="0 0 560 130" width="100%" height="130" aria-label="육각형 고리 세 개와 오각형 고리 하나가 붙은 스테로이드 골격">
+        <g id="st-g"></g>
+      </svg>
+      <h3>스테로이드</h3><p>고리 4개 구조 · 콜레스테롤, 성호르몬, 부신 겉질 호르몬</p>
+    </div>
+  </div>
+  <p class="big mt" data-step="4">⚠ 지질은 해롭기만 한 것이 아니다 — 세포막, 호르몬, 저장 에너지가 된다</p>
+  <aside class="script">
+    <p>두 번째 물질은 지질입니다. 기름이 물 위에 뜨는 것을 떠올리게 합니다.</p>
+    <p data-at="1">빈칸 5번, 지질. 물에 잘 녹지 않는 물질을 모두 묶은 이름입니다.</p>
+    <p data-at="2">빈칸 6번, 중성 지방. 글리세롤 하나에 지방산 세 개가 결합한 것으로, 같은 질량에서 탄수화물보다 에너지를 두 배쯤 많이 저장합니다.</p>
+    <p data-at="3">스테로이드는 고리 네 개가 붙은 구조로, 콜레스테롤과 성호르몬이 여기에 속합니다. 콜레스테롤은 동물 세포막의 성분이기도 해요.</p>
+    <p data-at="4">지질이라면 무조건 몸에 나쁘다고 생각하는 학생이 많습니다. 세포막과 호르몬을 만드는 꼭 필요한 물질이라는 점을 짚고, 세포막을 만드는 지질로 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 7 인지질 -->
+<section class="slide soft" id="s-phos" data-title="인지질과 세포막" data-part="② 지질">
+  <p class="kicker">② 지질 · 세포막을 만드는 지질</p>
+  <h2>머리는 물을 좋아하고, 꼬리는 물을 싫어한다</h2>
+  <svg viewBox="0 0 1400 300" width="1400" height="300" aria-label="인지질 분자 하나는 친수성 머리와 소수성 꼬리 두 개로 되어 있고, 여러 개가 꼬리를 안쪽으로 모아 2중층을 이룬다">
+    <circle cx="200" cy="70" r="42" fill="#74c0fc" stroke="#1c7ed6" stroke-width="4"/>
+    <g fill="none" stroke="#495057" stroke-width="6" stroke-linejoin="round"><polyline points="182,110 170,140 190,170 170,200 190,230 170,260"/><polyline points="218,110 230,140 210,170 230,200 210,230 230,260"/></g>
+    <g data-step="2" font-size="23" font-weight="900"><text x="262" y="66" fill="#1864ab">친수성 머리</text><text x="262" y="94" font-size="19" fill="#495057">(인산 포함)</text>
+      <text x="262" y="186" fill="#495057">소수성 꼬리</text><text x="262" y="214" font-size="19" fill="#495057">(지방산 2개)</text></g>
+    <g data-step="3"><g id="bl-g"></g>
+      <g font-size="22" font-weight="900" fill="#1864ab" text-anchor="middle"><text x="935" y="24">물</text><text x="935" y="296">물</text></g>
+      <text x="1262" y="146" font-size="22" font-weight="900" fill="#161b28">세포막</text><text x="1262" y="174" font-size="19" fill="#495057">인지질</text><text x="1262" y="198" font-size="19" fill="#495057">2중층</text></g>
+    <text x="1395" y="230" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모식도</text>
+  </svg>
+  <p class="big" data-step="1">인산이 들어 있는 머리와 지방산 2개로 된 꼬리를 가진 지질 → <b class="blank" data-n="7" data-step="1">인지질</b></p>
+  <p class="big" data-step="3">물속에서 머리는 물 쪽, 꼬리는 안쪽으로 모여 2중층을 이룬다 → 세포막의 주성분</p>
+  <aside class="script">
+    <p>세포막을 이루는 지질을 크게 그렸습니다.</p>
+    <p data-at="1">빈칸 7번, 인지질. 중성 지방에서 지방산 하나 대신 인산이 들어간 머리가 붙은 모양입니다.</p>
+    <p data-at="2">머리는 물과 잘 어울리는 친수성, 지방산 꼬리는 물을 피하는 소수성입니다. 한 분자 안에 두 성질이 함께 있는 것이 핵심입니다.</p>
+    <p data-at="3">그래서 물속에서 인지질은 꼬리끼리 안쪽으로 모이고 머리는 바깥 물 쪽을 향해 2중층을 만듭니다. 이것이 세포막의 기본 구조이며, 세 번째 소단원 물질 이동에서 다시 씁니다.</p>
+  </aside>
+</section>
+
+<!-- 8 단백질 -->
+<section class="slide" id="s-prot" data-title="단백질" data-part="③ 단백질">
+  <p class="kicker">③ 단백질 · 이어지고, 접히고, 일한다</p>
+  <h2>20종류의 구슬로 만든 수많은 모양</h2>
+  <svg viewBox="0 0 1400 250" width="1400" height="250" aria-label="아미노산의 구조, 아미노산 구슬이 이어진 사슬, 그리고 접혀서 만들어진 입체 구조">
+    <defs><marker id="pr-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <g font-size="26" font-weight="900" text-anchor="middle">
+      <path d="M230 105 V60 M230 155 V200 M205 130 H150 M255 130 H300" stroke="#495057" stroke-width="4"/>
+      <text x="230" y="140" fill="#161b28">C</text><text x="230" y="50" fill="#495057">H</text>
+      <text x="230" y="228" fill="#5f3dc4">R</text><text x="105" y="140" fill="#1c7ed6">H₂N</text><text x="350" y="140" fill="#e8590c">COOH</text>
+      <g font-size="18" font-weight="800"><text x="105" y="170" fill="#1c7ed6">아미노기</text><text x="350" y="170" fill="#e8590c">카복실기</text><text x="290" y="228" fill="#5f3dc4">곁사슬</text></g>
+    </g>
+    <line x1="420" y1="130" x2="470" y2="130" stroke="#495057" stroke-width="5" marker-end="url(#pr-arr)"/>
+    <g id="pr-chain"></g>
+    <g data-step="2"><rect x="590" y="105" width="34" height="46" rx="8" fill="none" stroke="#fab005" stroke-width="5"/><text x="607" y="200" font-size="21" font-weight="900" fill="#e67700" text-anchor="middle">펩타이드 결합</text></g>
+    <line x1="900" y1="130" x2="960" y2="130" stroke="#495057" stroke-width="5" marker-end="url(#pr-arr)"/>
+    <path d="M990 170 C1000 60 1090 50 1110 110 S1060 200 1130 205 S1250 170 1210 100 S1120 40 1180 40 S1300 60 1290 150" fill="none" stroke="#9775fa" stroke-width="16" stroke-linecap="round"/>
+    <text x="1150" y="240" font-size="23" font-weight="900" fill="#5f3dc4" text-anchor="middle">입체 구조</text>
+    <text x="1395" y="20" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모식도</text>
+  </svg>
+  <p class="big" data-step="1">단백질의 단위체: 20종류의 <b class="blank" data-n="8" data-step="1">아미노산</b> (C · H · O · N)</p>
+  <p class="big" data-step="2">아미노산끼리 물이 빠지며 이어지는 결합 → <b class="blank" data-n="9" data-step="2">펩타이드 결합</b></p>
+  <p class="big" data-step="3">입체 구조에 따라 기능이 정해진다: <b class="blank" data-n="10" data-step="3">효소</b>(아밀레이스) · 항체 · 호르몬(인슐린) · 운반(헤모글로빈)</p>
+  <p class="big" data-step="4">⚠ 열이나 pH 변화로 입체 구조가 바뀌면 기능을 잃는다 (삶은 달걀은 날달걀로 돌아가지 않는다)</p>
+  <aside class="script">
+    <p>세 번째 물질은 단백질입니다. 왼쪽은 아미노산 하나의 구조입니다. 가운데 탄소에 아미노기, 카복실기, 수소, 그리고 곁사슬 R이 붙어 있어요.</p>
+    <p data-at="1">빈칸 8번, 아미노산. 곁사슬 R이 서로 다른 20종류가 있습니다. 질소가 들어 있다는 점이 탄수화물, 지질과 다릅니다.</p>
+    <p data-at="2">빈칸 9번, 펩타이드 결합. 두 아미노산이 물 한 분자를 내보내며 결합합니다. 이렇게 길게 이어진 사슬을 폴리펩타이드라고 해요.</p>
+    <p data-at="3">빈칸 10번, 효소. 사슬은 접히고 꼬여 고유한 입체 구조가 되고, 이 모양에 따라 효소, 항체, 호르몬, 운반 단백질처럼 서로 다른 일을 합니다.</p>
+    <p data-at="4">구조가 곧 기능이라서, 열을 받아 모양이 바뀌면 기능도 잃습니다. 달걀을 삶는 예로 연결합니다.</p>
+  </aside>
+</section>
+
+<!-- 9 핵산 -->
+<section class="slide" id="s-nuc" data-title="핵산" data-part="④ 핵산">
+  <p class="kicker">④ 핵산 · 유전 정보를 담는 사슬</p>
+  <h2>인산, 당, 염기 — 세 부분짜리 단위가 이어진다</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="인산, 당, 염기로 된 단위 분자와, 두 가닥이 꼬인 DNA 이중 나선">
+    <defs><marker id="nu-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <path d="M180 120 H230 M290 120 H330" stroke="#495057" stroke-width="5"/>
+    <circle cx="150" cy="120" r="34" fill="#ffd8a8" stroke="#e8590c" stroke-width="4"/><text x="150" y="128" font-size="22" font-weight="900" fill="#d9480f" text-anchor="middle">인산</text>
+    <polygon points="260,82 296,108 282,150 238,150 224,108" fill="#d3f9d8" stroke="#2b8a3e" stroke-width="4"/><text x="260" y="128" font-size="22" font-weight="900" fill="#2b8a3e" text-anchor="middle">당</text>
+    <rect x="330" y="95" width="100" height="50" rx="10" fill="#d0ebff" stroke="#1c7ed6" stroke-width="4"/><text x="380" y="128" font-size="22" font-weight="900" fill="#1864ab" text-anchor="middle">염기</text>
+    <line x1="470" y1="120" x2="600" y2="120" stroke="#495057" stroke-width="5" marker-end="url(#nu-arr)"/><text x="535" y="100" font-size="20" font-weight="800" fill="#495057" text-anchor="middle">여러 개 결합</text>
+    <g id="dna-g"></g>
+    <g data-step="2"><text x="950" y="250" font-size="23" font-weight="900" fill="#161b28" text-anchor="middle">DNA</text></g>
+    <text x="1395" y="20" font-size="18" fill="#7b8598" text-anchor="end">⚠ 모식도</text>
+  </svg>
+  <p class="big" data-step="1">인산 · 당 · 염기로 된 핵산의 단위체 → <b class="blank" data-n="11" data-step="1">뉴클레오타이드</b></p>
+  <table class="ledger" data-step="2" style="margin-top:6px">
+    <tr><th>핵산</th><th>당</th><th>염기</th><th>구조</th><th>기능</th></tr>
+    <tr><td><b>DNA</b></td><td>디옥시리보스</td><td>A, G, C, T</td><td>두 가닥 <b class="blank" data-n="12" data-step="2">이중 나선</b></td><td>유전 정보 저장</td></tr>
+    <tr data-step="3"><td><b>RNA</b></td><td>리보스</td><td>A, G, C, U</td><td>한 가닥</td><td>유전 정보 전달 · 단백질 합성</td></tr>
+  </table>
+  <aside class="script">
+    <p>마지막 물질은 핵산입니다. 왼쪽이 단위 분자 하나입니다.</p>
+    <p data-at="1">빈칸 11번, 뉴클레오타이드. 인산, 다섯 개의 탄소로 된 당, 그리고 염기로 이루어져 있고, 이것이 사슬처럼 이어진 것이 핵산입니다.</p>
+    <p data-at="2">빈칸 12번, 이중 나선. DNA는 두 가닥이 꼬인 모양이며, 디옥시리보스와 A, G, C, T 네 염기를 가집니다. 염기의 순서가 곧 유전 정보예요.</p>
+    <p data-at="3">RNA는 한 가닥이며 리보스와 A, G, C, U를 가집니다. T 대신 U가 들어간다는 차이를 강조합니다.</p>
+  </aside>
+</section>
+
+<!-- 10 검출 -->
+<section class="slide soft" id="s-test" data-title="물질 검출 반응" data-part="⑤ 물질 확인">
+  <p class="kicker">⑤ 물질 확인 · 색으로 알아내기</p>
+  <h2>시약을 떨어뜨리면 색이 말해 준다</h2>
+  <table class="ledger" style="font-size:30px">
+    <tr><th>확인할 물질</th><th>시약</th><th>반응 결과</th></tr>
+    <tr data-step="1"><td>환원당 (포도당, 엿당)</td><td><b class="blank" data-n="13" data-step="1">베네딕트</b> 용액 + 가열</td><td><span class="chip" style="background:#4dabf7"></span>청색 → <span class="chip" style="background:#e8590c"></span>황적색 침전</td></tr>
+    <tr data-step="2"><td>녹말</td><td>아이오딘-아이오딘화 칼륨 용액</td><td><span class="chip" style="background:#364fc7"></span>청람색</td></tr>
+    <tr data-step="3"><td>지방</td><td>수단 Ⅲ 용액</td><td><span class="chip" style="background:#f03e3e"></span>선홍색</td></tr>
+    <tr data-step="3"><td>단백질</td><td>뷰렛 용액</td><td><span class="chip" style="background:#9c36b5"></span>보라색</td></tr>
+  </table>
+  <p class="big mt" data-step="4">⚠ 설탕은 환원당이 아니라 베네딕트 반응이 나타나지 않는다 → 포도당 용액과 구별할 수 있다</p>
+  <aside class="script">
+    <p>생물 재료 속에 어떤 물질이 있는지는 시약의 색 변화로 확인합니다.</p>
+    <p data-at="1">빈칸 13번, 베네딕트. 포도당 같은 환원당이 있으면 가열했을 때 청색에서 황적색 침전이 생깁니다. 가열을 빠뜨리지 않도록 짚습니다.</p>
+    <p data-at="2">녹말은 아이오딘 반응으로 청람색이 됩니다. 감자 단면에 떨어뜨리는 실험을 떠올리게 해요.</p>
+    <p data-at="3">지방은 수단 Ⅲ 용액으로 선홍색, 단백질은 뷰렛 용액으로 보라색이 됩니다.</p>
+    <p data-at="4">설탕은 이당류지만 환원당이 아니어서 베네딕트 반응이 나타나지 않습니다. 같은 단맛이라도 포도당과 구별할 수 있어요.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide" id="s-check" data-title="확인 — 밥과 종이" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>녹말과 셀룰로스는 어떻게 다를까?</h2>
+  <div class="opts" style="max-width:1250px">
+    <div class="opt wrong" data-step="1">㉠ 서로 다른 단위 분자로 이루어져 있어서</div>
+    <div class="opt right" data-step="1">㉡ 같은 포도당이지만 결합 방식이 달라서</div>
+    <div class="opt wrong" data-step="1">㉢ 셀룰로스는 탄수화물이 아니어서</div>
+  </div>
+  <p class="big mt2" data-step="1">정답 ㉡ — 둘 다 포도당이 결합한 다당류이고, 사람에게는 셀룰로스를 분해하는 효소가 없다</p>
+  <aside class="script">
+    <p>첫 추리 질문으로 돌아왔습니다. 손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉡입니다. 재료는 같은 포도당이지만 결합 방식이 달라 모양과 성질이 다르고, 우리 몸의 효소는 녹말의 결합만 끊을 수 있습니다. 처음 생각이 어떻게 바뀌었는지 한 명에게 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide soft" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>단위체가 이어져 큰 분자가 된다</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1"><b>탄수화물</b>: <b>단당류</b>(포도당) → 이당류 → <b>다당류</b>(녹말 · 글리코젠 · <b>셀룰로스</b>) · 주된 에너지원</li>
+    <li data-k="2" data-step="2"><b>지질</b>: <b>중성 지방</b>(에너지 저장) · <b>인지질</b>(세포막, 친수성 머리 + 소수성 꼬리) · 스테로이드</li>
+    <li data-k="3" data-step="3">단백질: <b>아미노산</b> 20종류가 <b>펩타이드 결합</b> → 입체 구조 → <b>효소</b> · 항체 · 호르몬</li>
+    <li data-k="4" data-step="4">핵산: <b>뉴클레오타이드</b>(인산 · 당 · 염기) · DNA <b>이중 나선</b> · 검출: <b>베네딕트</b> · 아이오딘 · 수단 Ⅲ</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">표지의 밥, 고기, 버터, DNA에 각각 어떤 물질이 많은지 한 문장씩 말하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 동물의 간과 근육에 저장되는 다당류는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ 녹말</div>
+        <div class="opt wrong" data-step="1">㉡ 셀룰로스</div>
+        <div class="opt right" data-step="1">㉢ 글리코젠</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. 친수성 머리와 소수성 꼬리를 가져 세포막의 주성분이 되는 물질은?</p>
+      <div class="opts">
+        <div class="opt right" data-step="2">㉠ 인지질</div>
+        <div class="opt wrong" data-step="2">㉡ 중성 지방</div>
+        <div class="opt wrong" data-step="2">㉢ 스테로이드</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉢ 글리코젠. 녹말은 식물의 저장 탄수화물입니다.</p>
+    <p data-at="2">2번은 ㉠ 인지질. 중성 지방은 에너지 저장, 스테로이드는 호르몬과 콜레스테롤입니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기 · 다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>교실 활동 · 식품 속 물질 찾기 실험 설계</h2>
+  <div class="cols">
+    <div class="card"><h3>어떤 시약을 쓸까?</h3><p>우유, 감자, 식용유, 포도 주스에 어떤 물질이 들어 있는지 알아보려 합니다. 모둠별로 시약과 예상 색 변화를 표로 정리하고, 설탕물과 포도당 용액을 구별하는 방법도 덧붙여 봅시다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 02 세포의 구조와 기능</h3><p>오늘 배운 물질들은 세포 안 어디에서 만들어지고 쓰일까요? 세포 소기관과 원핵세포·진핵세포를 봅니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>남은 시간에는 시약을 골라 실험을 설계하는 활동을 합니다. 베네딕트 반응에는 가열이 필요하다는 점을 설계에 넣었는지 확인해 줍니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  (function () {
+    var ns = "http://www.w3.org/2000/svg";
+    function el(tag, at, txt) { var e = document.createElementNS(ns, tag); for (var k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; return e; }
+    function hex(g, cx, cy, r, fill, stroke) {
+      var p = []; for (var i = 0; i < 6; i++) { var a = Math.PI / 6 + i * Math.PI / 3; p.push((cx + r * Math.cos(a)).toFixed(1) + "," + (cy + r * Math.sin(a)).toFixed(1)); }
+      g.appendChild(el("polygon", { points: p.join(" "), fill: fill, stroke: stroke || "#e67700", "stroke-width": 3 }));
+    }
+    function link(g, x1, y1, x2, y2, c) { g.appendChild(el("line", { x1: x1, y1: y1, x2: x2, y2: y2, stroke: c || "#495057", "stroke-width": 4 })); }
+    var Y = "#ffe066";
+    /* 1: 표지 사슬 */
+    var cv = document.getElementById("cv-chain");
+    for (var i = 0; i < 12; i++) { if (i) link(cv, 300 + (i - 1) * 90 + 30, 330, 300 + i * 90 - 30, 330, "#adb5bd"); hex(cv, 300 + i * 90, 330, 30, Y); }
+    /* 4: 단당류 · 이당류 · 다당류 */
+    var cb = document.getElementById("cb-g");
+    hex(cb, 250, 80, 40, Y);
+    link(cb, 650, 80, 730, 80); hex(cb, 640, 80, 40, Y); hex(cb, 740, 80, 40, "#ffa94d", "#d9480f");
+    for (var j = 0; j < 7; j++) { if (j) link(cb, 980 + (j - 1) * 63 + 26, 80, 980 + j * 63 - 26, 80); hex(cb, 980 + j * 63, 80, 26, Y); }
+    cb.appendChild(el("text", { x: 790, y: 30, "font-size": 18, fill: "#d9480f", "font-weight": 800 }, "과당"));
+    cb.appendChild(el("text", { x: 250, y: 30, "font-size": 18, fill: "#e67700", "font-weight": 800, "text-anchor": "middle" }, "포도당"));
+    /* 5: 다당류 세 가지 (점 = 포도당) */
+    function dot(g, x, y) { g.appendChild(el("circle", { cx: x, cy: y, r: 9, fill: Y, stroke: "#e67700", "stroke-width": 2 })); }
+    var a = document.getElementById("pl-a"), b = document.getElementById("pl-b"), c = document.getElementById("pl-c");
+    for (var k = 0; k < 14; k++) dot(a, 30 + k * 24, 80 + 18 * Math.sin(k / 2));
+    for (k = 0; k < 5; k++) dot(a, 150 + k * 22, 55 - k * 9);
+    function br(g, x, y, ang, n, d) { for (var t = 0; t < n; t++) { x += 20 * Math.cos(ang); y += 20 * Math.sin(ang); dot(g, x, y); } if (d > 0) { br(g, x, y, ang - 0.6, 3, d - 1); br(g, x, y, ang + 0.6, 3, d - 1); } }
+    dot(b, 40, 65); br(b, 40, 65, -0.4, 3, 2); br(b, 40, 65, 0.4, 3, 2);
+    for (var r = 0; r < 4; r++) { for (k = 0; k < 15; k++) dot(c, 25 + k * 23, 22 + r * 28); if (r) for (k = 0; k < 15; k += 2) link(c, 25 + k * 23, 22 + r * 28 - 18, 25 + k * 23, 22 + r * 28 - 10, "#adb5bd"); }
+    /* 6: 스테로이드 고리 */
+    var st = document.getElementById("st-g"), R = 30, w = R * Math.sqrt(3);
+    hex(st, 200, 85, R, "#e5dbff", "#5f3dc4"); hex(st, 200 + w, 85, R, "#e5dbff", "#5f3dc4"); hex(st, 200 + 1.5 * w, 85 - 1.5 * R, R, "#e5dbff", "#5f3dc4");
+    var cx5 = 200 + 1.5 * w + w * 0.95, cy5 = 85 - 1.5 * R + 2, p5 = [];
+    for (k = 0; k < 5; k++) { var an = Math.PI + k * 2 * Math.PI / 5; p5.push((cx5 + 27 * Math.cos(an)).toFixed(1) + "," + (cy5 + 27 * Math.sin(an)).toFixed(1)); }
+    st.appendChild(el("polygon", { points: p5.join(" "), fill: "#e5dbff", stroke: "#5f3dc4", "stroke-width": 3 }));
+    /* 7: 인지질 2중층 */
+    var bl = document.getElementById("bl-g");
+    for (k = 0; k < 11; k++) {
+      var x = 640 + k * 59;
+      [[52, 1], [248, -1]].forEach(function (s) {
+        var y0 = s[0], d = s[1];
+        bl.appendChild(el("polyline", { points: [x - 8, y0 + d * 14, x - 13, y0 + d * 44, x - 8, y0 + d * 74, x - 13, y0 + d * 92].join(" ").replace(/(\d+) (\d+)/g, "$1,$2"), fill: "none", stroke: "#495057", "stroke-width": 4 }));
+        bl.appendChild(el("polyline", { points: [x + 8, y0 + d * 14, x + 13, y0 + d * 44, x + 8, y0 + d * 74, x + 13, y0 + d * 92].join(" ").replace(/(\d+) (\d+)/g, "$1,$2"), fill: "none", stroke: "#495057", "stroke-width": 4 }));
+        bl.appendChild(el("circle", { cx: x, cy: y0, r: 18, fill: "#74c0fc", stroke: "#1c7ed6", "stroke-width": 3 }));
+      });
+    }
+    /* 8: 아미노산 사슬 */
+    var pc = document.getElementById("pr-chain"), CL = ["#ff8787", "#ffd43b", "#69db7c", "#74c0fc", "#b197fc", "#ffa94d", "#63e6be", "#f783ac", "#a9e34b", "#4dabf7"];
+    for (k = 0; k < 10; k++) { var bx = 500 + k * 42, by = 128 + (k % 2 ? 10 : -10); if (k) link(pc, bx - 42, 128 + ((k - 1) % 2 ? 10 : -10), bx, by); }
+    for (k = 0; k < 10; k++) pc.appendChild(el("circle", { cx: 500 + k * 42, cy: 128 + (k % 2 ? 10 : -10), r: 17, fill: CL[k], stroke: "#495057", "stroke-width": 2 }));
+    /* 9: DNA 이중 나선 */
+    var dg = document.getElementById("dna-g"), P1 = [], P2 = [], BC = ["#ff8787", "#69db7c", "#74c0fc", "#ffd43b"];
+    for (var X = 640; X <= 1260; X += 4) { var t = (X - 640) / 620 * Math.PI * 4; P1.push(X + "," + (120 + 80 * Math.sin(t)).toFixed(1)); P2.push(X + "," + (120 - 80 * Math.sin(t)).toFixed(1)); }
+    for (X = 655, k = 0; X < 1260; X += 31, k++) { var tt = (X - 640) / 620 * Math.PI * 4, ya = 120 + 80 * Math.sin(tt), yb = 120 - 80 * Math.sin(tt); dg.appendChild(el("line", { x1: X, y1: ya, x2: X, y2: yb, stroke: BC[k % 4], "stroke-width": 7 })); }
+    dg.appendChild(el("polyline", { points: P1.join(" "), fill: "none", stroke: "#e8590c", "stroke-width": 8 }));
+    dg.appendChild(el("polyline", { points: P2.join(" "), fill: "none", stroke: "#2b8a3e", "stroke-width": 8 }));
+  })();
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
