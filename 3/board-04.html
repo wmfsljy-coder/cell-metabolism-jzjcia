@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>칠판 강의 · 광합성과 세포호흡의 비교, 광합성 연구의 역사 (세포와 물질대사 Ⅲ 04)</title>
+<link rel="icon" href="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/hub-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/board.css">
+<style>
+  /* 이 강의에서만 쓰는 모양 */
+  .f2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 14px; }
+  .f2 .bk { background: #fff; border-radius: 20px; padding: 18px 24px; border-top: 10px solid var(--line); }
+  .f2 .bk h3 { font-size: 32px; margin: 0 0 8px; }
+  .f2 .bk p { font-size: 25px; line-height: 1.45; margin: 0 0 6px; }
+  .c1 { border-top-color: var(--green) !important; } .c2 { border-top-color: var(--blue) !important; }
+  .sumlist { list-style: none; padding: 0; margin: 0; }
+  .sumlist li { position: relative; padding: 18px 24px 18px 84px; margin-bottom: 16px; background: #fff; border-radius: 20px; font-size: 30px; }
+  .sumlist li::before { content: attr(data-k); position: absolute; left: 24px; top: 18px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 900; font-size: 24px; text-align: center; line-height: 44px; }
+  .q { font-size: 32px !important; font-weight: 800; margin-bottom: 14px !important; }
+  #s-quiz .opt, #s-check .opt, #s-hook .opt { font-size: 27px; padding: 14px 22px; }
+  table.ledger.cmp { font-size: 26px; }
+  table.ledger.cmp td, table.ledger.cmp th { padding: 11px 16px; }
+</style>
+</head>
+<body>
+<div class="deck"><div class="stage">
+
+<!-- 1 표지 -->
+<section class="slide dark cover" id="s-cover" data-title="표지">
+  <div class="art">
+    <svg viewBox="0 0 1600 520" aria-label="엽록체와 미토콘드리아가 포도당과 산소, 이산화 탄소와 물을 주고받는다">
+      <defs><marker id="cv-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#ffd43b"/></marker></defs>
+      <g id="cv-g"></g>
+      <path d="M640 120 Q800 40 960 120" fill="none" stroke="#ffd43b" stroke-width="7" marker-end="url(#cv-ar)"/>
+      <path d="M960 290 Q800 370 640 290" fill="none" stroke="#ffd43b" stroke-width="7" marker-end="url(#cv-ar)"/>
+      <text x="800" y="58" font-size="30" font-weight="900" fill="#ffe066" text-anchor="middle">포도당 + O₂</text>
+      <text x="800" y="380" font-size="30" font-weight="900" fill="#ffe066" text-anchor="middle">CO₂ + H₂O</text>
+    </svg>
+  </div>
+  <div class="ttl">
+    <p class="kicker">세포와 물질대사 · Ⅲ 세포호흡과 광합성 · 04</p>
+    <h1>광합성과 세포호흡의 비교</h1>
+    <p class="sub" data-step="1">닮은 두 발전소, 그리고 광합성을 밝혀낸 사람들</p>
+  </div>
+  <aside class="script">
+    <p>단원의 마지막 시간입니다. 지금까지 배운 미토콘드리아와 엽록체를 나란히 놓고 비교한 다음, 광합성의 원리가 어떤 실험으로 밝혀졌는지 봅니다. 학습지 빈칸 번호가 화면 번호와 같습니다.</p>
+    <p data-at="1">왼쪽이 엽록체, 오른쪽이 미토콘드리아입니다. 두 소기관이 물질을 주고받는 화살표에 주목하게 합니다.</p>
+  </aside>
+</section>
+
+<!-- 2 도입 -->
+<section class="slide soft" id="s-hook" data-title="식물 세포의 ATP" data-part="도입">
+  <p class="kicker">도입 · 첫 추리</p>
+  <h2>식물 세포에서 ATP를 만드는 곳은?</h2>
+  <div class="cols w64">
+    <div class="card">
+      <p>식물의 잎 세포에는 엽록체와 미토콘드리아가 모두 들어 있다.</p>
+      <p class="mt">광합성은 포도당을 만들고, 세포호흡은 포도당을 분해해 ATP를 얻는다.</p>
+      <p class="small mt">그렇다면 식물 세포에서 ATP를 만드는 세포 소기관은 어디일까?</p>
+    </div>
+    <div class="card yel">
+      <h3>여러분의 추리는?</h3>
+      <div class="opts">
+        <div class="opt">㉠ 미토콘드리아만</div>
+        <div class="opt">㉡ 엽록체만</div>
+        <div class="opt">㉢ 엽록체와 미토콘드리아 모두</div>
+      </div>
+      <p class="small mt" data-step="1">하나를 고르고, 고른 까닭을 한 문장으로 말해 보세요. 답은 오늘 수업 속에서 확인합니다.</p>
+    </div>
+  </div>
+  <aside class="script">
+    <p>첫 추리 질문입니다. ATP는 세포호흡에서 만든다고만 기억하는 학생이 많아요.</p>
+    <p data-at="1">손을 들어 고르게 하고 두세 명에게 까닭을 묻습니다. 답은 주지 않고 넘어갑니다.</p>
+  </aside>
+</section>
+
+<!-- 3 키워드 -->
+<section class="slide" id="s-kw" data-title="오늘의 키워드" data-part="도입">
+  <p class="kicker">오늘의 키워드</p>
+  <h2>이 네 낱말로 오늘을 정리합니다</h2>
+  <div class="kw" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><b>화학 삼투</b><span>두 발전소의 같은 원리</span></div>
+    <div class="card"><b>최종 전자 수용체</b><span>전자를 마지막에 받는 물질</span></div>
+    <div class="card"><b>엥겔만 · 힐</b><span>빛과 엽록체의 비밀</span></div>
+    <div class="card"><b>루벤 · 캘빈</b><span>동위 원소로 추적한 경로</span></div>
+  </div>
+  <div class="card blue mt2 row" style="gap:30px"><span class="blank on" style="font-size:34px;font-weight:900;flex:none"><i class="bn">1</i>빈칸</span>
+    <p style="margin:0">화면에 번호가 열리면 <b>학습지의 같은 번호</b>에 받아 적으세요. 오늘 빈칸은 <b>1~13번</b>입니다.</p></div>
+  <aside class="script">
+    <p>키워드 네 개를 읽어 주기만 하고 설명은 하지 않습니다. 수업 끝 정리에서 다시 나옵니다.</p>
+  </aside>
+</section>
+
+<!-- 4 공통점 -->
+<section class="slide" id="s-same" data-title="두 전자 전달계의 공통점" data-part="① 광합성과 세포호흡의 비교">
+  <p class="kicker">① 광합성과 세포호흡의 비교 · 같은 원리</p>
+  <h2>같은 원리로 ATP를 만드는 두 발전소</h2>
+  <svg viewBox="0 0 1400 285" width="1400" height="285" aria-label="엽록체의 틸라코이드 막과 미토콘드리아 내막 모두 전자 전달계가 수소 이온을 한쪽으로 퍼내고, 수소 이온이 ATP 합성 효소를 지나 돌아오며 ATP가 만들어진다. 엽록체는 틸라코이드 내부에, 미토콘드리아는 막 사이 공간에 수소 이온이 쌓인다">
+    <defs><marker id="sm-y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#f08c00"/></marker>
+      <marker id="sm-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#e03131"/></marker></defs>
+    <g id="sm-g"></g>
+    <g font-size="23" font-weight="900" text-anchor="middle"><text x="350" y="22" fill="#2b8a3e">엽록체 · 틸라코이드 막</text><text x="1050" y="22" fill="#d9480f">미토콘드리아 · 내막</text></g>
+    <g font-size="18" font-weight="900"><text x="40" y="54" fill="#2b8a3e">스트로마</text><text x="40" y="272" fill="#c92a2a">틸라코이드 내부 · H⁺ 많음</text>
+      <text x="740" y="54" fill="#c92a2a">막 사이 공간 · H⁺ 많음</text><text x="740" y="272" fill="#1864ab">기질</text></g>
+    <line x1="700" y1="30" x2="700" y2="280" stroke="#ced4da" stroke-width="3" stroke-dasharray="8 6"/>
+    <g data-step="1"><polyline points="70,145 380,145" fill="none" stroke="#f08c00" stroke-width="6" stroke-dasharray="14 8" marker-end="url(#sm-y)"/><text x="260" y="105" font-size="20" font-weight="900" fill="#e67700">e⁻</text>
+      <polyline points="760,145 1080,145" fill="none" stroke="#f08c00" stroke-width="6" stroke-dasharray="14 8" marker-end="url(#sm-y)"/><text x="960" y="105" font-size="20" font-weight="900" fill="#e67700">e⁻</text></g>
+    <g data-step="2"><line x1="225" y1="72" x2="225" y2="236" stroke="#e03131" stroke-width="5" marker-end="url(#sm-r)"/><line x1="925" y1="230" x2="925" y2="72" stroke="#e03131" stroke-width="5" marker-end="url(#sm-r)"/>
+      <g font-size="19" font-weight="900" fill="#e03131"><text x="100" y="230">H⁺</text><text x="300" y="238">H⁺</text><text x="380" y="226">H⁺</text><text x="820" y="80">H⁺</text><text x="1010" y="72">H⁺</text><text x="1100" y="86">H⁺</text></g></g>
+    <g data-step="3"><line x1="540" y1="236" x2="540" y2="58" stroke="#e03131" stroke-width="6" marker-end="url(#sm-r)"/><text x="580" y="54" font-size="21" font-weight="900" fill="#2b8a3e">ATP</text>
+      <line x1="1240" y1="62" x2="1240" y2="240" stroke="#e03131" stroke-width="6" marker-end="url(#sm-r)"/><text x="1280" y="272" font-size="21" font-weight="900" fill="#2b8a3e">ATP</text></g>
+  </svg>
+  <p class="big" data-step="1">두 소기관 모두 막에 <b class="blank" data-n="1" data-step="1">전자 전달계</b>가 있어 전자가 이동하며 H⁺를 한쪽으로 퍼낸다</p>
+  <p class="big" data-step="2">막을 사이에 둔 H⁺ 농도 기울기로 ATP를 합성하는 원리 → <b class="blank" data-n="2" data-step="2">화학 삼투</b></p>
+  <p class="big" data-step="3">H⁺가 <b class="blank" data-n="3" data-step="3">ATP 합성 효소</b>를 지나 돌아오며 ATP가 만들어진다 · 엽록체도 ATP를 만든다</p>
+  <aside class="script">
+    <p>왼쪽은 지난 시간의 틸라코이드 막, 오른쪽은 그 전 시간의 미토콘드리아 내막입니다. 그림을 나란히 놓으니 거의 같아 보이죠.</p>
+    <p data-at="1">빈칸 1번, 전자 전달계. 두 막 모두 전자 운반체가 줄지어 있어 전자를 차례로 넘깁니다.</p>
+    <p data-at="2">빈칸 2번, 화학 삼투. 전자가 흐르며 나온 에너지로 수소 이온을 한쪽에 몰아 농도 기울기를 만듭니다.</p>
+    <p data-at="3">빈칸 3번, ATP 합성 효소. 수소 이온이 이 효소를 지나 돌아올 때 ATP가 만들어집니다. 엽록체에서도 ATP가 만들어진다는 점을 강조해요. 다만 엽록체의 ATP는 주로 캘빈 회로에서 쓰입니다.</p>
+  </aside>
+</section>
+
+<!-- 5 차이점 -->
+<section class="slide soft" id="s-diff" data-title="두 전자 전달계의 차이점" data-part="① 광합성과 세포호흡의 비교">
+  <p class="kicker">① 광합성과 세포호흡의 비교 · 다른 점</p>
+  <h2>전자가 어디서 와서 어디로 가는지가 다르다</h2>
+  <table class="ledger cmp">
+    <tr><th style="width:24%">구분</th><th>광합성 (엽록체)</th><th>세포호흡 (미토콘드리아)</th></tr>
+    <tr><td>에너지의 출처</td><td>빛에너지</td><td>유기물(포도당)의 화학 에너지</td></tr>
+    <tr data-step="1"><td>전자 공급원</td><td>H₂O (물의 광분해)</td><td>NADH · FADH₂</td></tr>
+    <tr data-step="1"><td>최종 전자 수용체</td><td><b class="blank" data-n="4" data-step="1">NADP⁺</b> → NADPH</td><td><b class="blank" data-n="5" data-step="1">O₂</b> → H₂O</td></tr>
+    <tr data-step="2"><td>H⁺가 쌓이는 곳</td><td><b class="blank" data-n="6" data-step="2">틸라코이드 내부</b></td><td><b class="blank" data-n="7" data-step="2">막 사이 공간</b></td></tr>
+    <tr data-step="3"><td>ATP 합성</td><td>광인산화 → 캘빈 회로에서 사용</td><td>산화적 인산화 → 생명 활동에 사용</td></tr>
+  </table>
+  <aside class="script">
+    <p>공통점을 봤으니 이제 다른 점입니다. 표를 한 줄씩 열며 학생에게 먼저 말하게 합니다.</p>
+    <p data-at="1">빈칸 4번 NADP⁺, 5번 O₂. 광합성은 물에서 전자를 빼내 NADP⁺에 주고, 세포호흡은 NADH와 FADH₂의 전자를 산소에 줍니다. 물과 산소의 방향이 정반대예요.</p>
+    <p data-at="2">빈칸 6번 틸라코이드 내부, 7번 막 사이 공간. 수소 이온이 쌓이는 쪽이 다릅니다. 그래서 ATP 합성 효소의 머리가 엽록체에서는 스트로마 쪽, 미토콘드리아에서는 기질 쪽을 향해요.</p>
+    <p data-at="3">ATP를 만드는 방식의 이름도 다릅니다. 빛에너지를 쓰면 광인산화, 유기물의 산화를 쓰면 산화적 인산화입니다.</p>
+  </aside>
+</section>
+
+<!-- 6 물질과 에너지의 흐름 -->
+<section class="slide" id="s-cycle" data-title="물질 순환과 에너지 흐름" data-part="① 광합성과 세포호흡의 비교">
+  <p class="kicker">① 광합성과 세포호흡의 비교 · 물질은 돌고, 에너지는 흐른다</p>
+  <h2>광합성이 만든 것을 세포호흡이 쓴다</h2>
+  <svg viewBox="0 0 1400 260" width="1400" height="260" aria-label="엽록체는 빛에너지로 이산화 탄소와 물에서 포도당과 산소를 만들고, 미토콘드리아는 포도당과 산소로 ATP를 만들며 이산화 탄소와 물을 내놓는다. 물질은 순환하고 에너지는 결국 열로 빠져나간다">
+    <defs><marker id="cy-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker>
+      <marker id="cy-y" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#f59f00"/></marker></defs>
+    <rect x="160" y="40" width="380" height="180" rx="22" fill="#ebfbee" stroke="#2b8a3e" stroke-width="4"/>
+    <rect x="860" y="40" width="380" height="180" rx="22" fill="#fff4e6" stroke="#e8590c" stroke-width="4"/>
+    <g id="cy-g"></g>
+    <g font-size="23" font-weight="900" text-anchor="middle"><text x="350" y="204" fill="#2b8a3e">엽록체 · 광합성</text><text x="1050" y="204" fill="#d9480f">미토콘드리아 · 세포호흡</text></g>
+    <g data-step="1"><text x="30" y="40" font-size="40">☀</text><path d="M70 60 L150 100" stroke="#f59f00" stroke-width="6" marker-end="url(#cy-y)"/><text x="40" y="132" font-size="20" font-weight="900" fill="#e67700">빛에너지</text></g>
+    <g data-step="2"><path d="M545 80 L852 80" stroke="#495057" stroke-width="6" marker-end="url(#cy-a)"/><text x="700" y="66" font-size="22" font-weight="900" fill="#161b28" text-anchor="middle">포도당 + O₂</text>
+      <path d="M855 180 L548 180" stroke="#495057" stroke-width="6" marker-end="url(#cy-a)"/><text x="700" y="214" font-size="22" font-weight="900" fill="#161b28" text-anchor="middle">CO₂ + H₂O</text></g>
+    <g data-step="3"><path d="M1245 100 L1325 60" stroke="#2b8a3e" stroke-width="6" marker-end="url(#cy-a)"/><text x="1335" y="58" font-size="21" font-weight="900" fill="#2b8a3e">ATP</text>
+      <path d="M1245 160 L1325 200" stroke="#c92a2a" stroke-width="6" marker-end="url(#cy-a)"/><text x="1335" y="214" font-size="21" font-weight="900" fill="#c92a2a">열</text></g>
+  </svg>
+  <p class="big" data-step="1">광합성: <b class="blank" data-n="8" data-step="1">빛에너지</b>를 포도당의 화학 에너지로 저장한다</p>
+  <p class="big" data-step="2">세포호흡: 포도당의 화학 에너지를 ATP로 옮긴다 · CO₂ · H₂O ↔ 포도당 · O₂ 순환</p>
+  <p class="big" data-step="3">물질은 돌고 돌지만, 에너지는 한 방향으로 흐르다 결국 열로 빠져나간다</p>
+  <aside class="script">
+    <p>두 소기관을 물질과 에너지의 흐름으로 이어 봅니다.</p>
+    <p data-at="1">빈칸 8번, 빛에너지. 광합성은 빛에너지를 포도당이라는 화학 에너지 저장고에 담습니다.</p>
+    <p data-at="2">광합성의 생성물이 세포호흡의 반응물이고, 세포호흡의 생성물이 광합성의 반응물입니다. 두 반응식이 서로 거꾸로예요.</p>
+    <p data-at="3">하지만 에너지는 되돌아가지 않습니다. ATP로 생명 활동을 하면 결국 열로 흩어지므로, 생태계는 계속 햇빛을 받아야 유지됩니다.</p>
+  </aside>
+</section>
+
+<!-- 7 연표 -->
+<section class="slide soft" id="s-time" data-title="광합성 연구의 역사" data-part="② 광합성 연구의 역사">
+  <p class="kicker">② 광합성 연구의 역사 · 300년의 질문</p>
+  <h2>식물은 무엇으로 자랄까?</h2>
+  <svg viewBox="0 0 1400 290" width="1400" height="290" aria-label="광합성 연구 연표: 1648 헬몬트, 1771 프리스틀리, 1779 잉엔하우스, 1882 엥겔만, 1937 힐, 1941 루벤, 1950년대 캘빈">
+    <line x1="50" y1="145" x2="1360" y2="145" stroke="#495057" stroke-width="5"/>
+    <g id="tl-g"></g>
+  </svg>
+  <p class="big" data-step="1">17~18세기: 광합성에 물 · 공기 · 빛이 관여한다는 것을 발견</p>
+  <p class="big" data-step="2">19~20세기 초: 어떤 빛을 쓰는지, 엽록체에서 무엇이 일어나는지 탐구</p>
+  <p class="big" data-step="3">20세기 중반: 동위 원소로 물질이 이동하는 경로를 추적</p>
+  <aside class="script">
+    <p>광합성의 원리는 한 사람이 밝힌 것이 아니라 여러 과학자의 실험이 쌓여 밝혀졌습니다.</p>
+    <p data-at="1">헬몬트는 버드나무를 5년 키워 무게는 크게 늘었는데 흙은 거의 줄지 않았음을 보이고, 물 덕분이라고 결론지었습니다. 공기 속 이산화 탄소는 아직 몰랐어요. 프리스틀리와 잉엔하우스는 식물이 공기를 바꾸며, 그 일에 빛이 필요하다는 것을 알아냈습니다.</p>
+    <p data-at="2">엥겔만과 힐의 실험은 다음 두 장면에서 자세히 봅니다.</p>
+    <p data-at="3">루벤과 캘빈은 동위 원소라는 새로운 도구로 원자의 이동을 추적했습니다. 이 연표를 바탕으로 마지막에 인포그래픽을 만들어 봅니다.</p>
+  </aside>
+</section>
+
+<!-- 8 엥겔만 -->
+<section class="slide" id="s-eng" data-title="엥겔만의 실험" data-part="② 광합성 연구의 역사">
+  <p class="kicker">② 광합성 연구의 역사 · 세균이 알려 준 빛의 색</p>
+  <h2>산소를 좋아하는 세균은 어디에 모였을까?</h2>
+  <svg viewBox="0 0 1400 280" width="1400" height="280" aria-label="프리즘으로 나눈 빛을 해캄에 비추었더니 호기성 세균이 적색광과 청자색광이 비친 부분에 많이 모이고 녹색광 부분에는 적게 모였다">
+    <defs><linearGradient id="en-sp" x1="0" x2="1"><stop offset="0" stop-color="#7048e8"/><stop offset=".17" stop-color="#1c7ed6"/><stop offset=".43" stop-color="#40c057"/><stop offset=".6" stop-color="#fcc419"/><stop offset=".73" stop-color="#fd7e14"/><stop offset="1" stop-color="#e03131"/></linearGradient></defs>
+    <rect x="150" y="225" width="900" height="18" fill="url(#en-sp)"/>
+    <g font-size="17" font-weight="800" fill="#495057" text-anchor="middle"><text x="150" y="268">400</text><text x="450" y="268">500</text><text x="750" y="268">600</text><text x="1050" y="268">700 nm</text></g>
+    <polygon points="40,200 100,200 70,150" fill="#e7f5ff" stroke="#1c7ed6" stroke-width="3"/><text x="70" y="226" font-size="17" font-weight="800" fill="#1864ab" text-anchor="middle">프리즘</text>
+    <rect x="150" y="125" width="900" height="24" rx="12" fill="#69db7c" stroke="#2b8a3e" stroke-width="3"/>
+    <g id="en-cell"></g>
+    <text x="140" y="118" font-size="18" font-weight="900" fill="#2b8a3e" text-anchor="end">해캄 →</text>
+    <g id="en-bac" data-step="2"></g>
+    <g data-step="1"><rect x="1100" y="40" width="290" height="190" rx="18" fill="#fff" stroke="#495057" stroke-width="3"/>
+      <g font-size="20" font-weight="900" fill="#161b28"><text x="1120" y="80"><tspan fill="#495057">●</tspan> 호기성 세균</text><text x="1120" y="116" font-size="18" fill="#495057">산소가 많은 곳에</text><text x="1120" y="142" font-size="18" fill="#495057">모여든다</text>
+        <text x="1120" y="186" font-size="18" fill="#7b8598">세균이 많이 모인 곳</text><text x="1120" y="212" font-size="18" fill="#7b8598">= O₂가 많이 생긴 곳</text></g></g>
+    <text x="1395" y="275" font-size="18" fill="#7b8598" text-anchor="end">⚠ 실험 모식도</text>
+  </svg>
+  <p class="big" data-step="1">해캄에 프리즘으로 나눈 빛을 비춘 실험 (1882) → <b class="blank" data-n="9" data-step="1">엥겔만</b></p>
+  <p class="big" data-step="2">산소가 많은 곳에 모이는 <b class="blank" data-n="10" data-step="2">호기성 세균</b>이 적색광 · 청자색광 부분에 많이 모였다</p>
+  <p class="big" data-step="3">→ 적색광 · 청자색광에서 광합성이 활발하다 · 엽록소의 흡수 스펙트럼과 일치</p>
+  <aside class="script">
+    <p>산소 측정 장치가 없던 시절, 엥겔만은 세균을 산소 측정기로 썼습니다.</p>
+    <p data-at="1">빈칸 9번, 엥겔만. 실 모양의 녹조류인 해캄에 프리즘으로 나눈 빛을 비췄습니다.</p>
+    <p data-at="2">빈칸 10번, 호기성 세균. 산소를 좋아하는 세균이 어디에 모이는지 보면 어느 빛에서 산소가 많이 생기는지 알 수 있어요.</p>
+    <p data-at="3">지난 시간에 본 엽록소의 흡수 그래프와 세균 분포가 거의 같은 모양입니다. 흡수한 빛이 광합성에 쓰인다는 증거예요.</p>
+  </aside>
+</section>
+
+<!-- 9 힐과 루벤 -->
+<section class="slide soft" id="s-hr" data-title="힐과 루벤의 실험" data-part="② 광합성 연구의 역사">
+  <p class="kicker">② 광합성 연구의 역사 · 산소는 어디서, 어떻게</p>
+  <h2>CO₂ 없이도 O₂가 나오고, 그 O₂는 물에서 왔다</h2>
+  <div class="f2">
+    <div class="bk c1" data-step="1">
+      <h3><b class="blank" data-n="11" data-step="1">힐</b> (1937)</h3>
+      <p>잎에서 분리한 엽록체에 빛을 비추고 전자를 받는 물질(철 화합물)을 넣었다</p>
+      <p><b>→ CO₂가 없어도 O₂가 발생했다</b></p>
+      <p style="color:#495057">O₂가 생기는 반응(명반응)은 CO₂ 고정과 따로 일어날 수 있다</p>
+    </div>
+    <div class="bk c2" data-step="2">
+      <h3><b class="blank" data-n="12" data-step="2">루벤</b> (1941)</h3>
+      <p>산소 동위 원소 ¹⁸O로 표지한 물질을 클로렐라에 주었다</p>
+      <p>H₂<b style="color:#c92a2a">¹⁸O</b> + CO₂ → <b style="color:#c92a2a">¹⁸O₂</b> 발생</p>
+      <p>H₂O + C<b style="color:#c92a2a">¹⁸O</b>₂ → 보통 O₂ 발생</p>
+      <p><b>→ 광합성의 O₂는 물에서 나온다</b></p>
+    </div>
+  </div>
+  <p class="big mt" data-step="3">두 실험으로 광합성이 ‘물의 광분해(명반응) → 탄소 고정’ 두 단계임이 드러났다</p>
+  <aside class="script">
+    <p>지난 시간 첫 추리 질문의 근거가 된 실험들입니다.</p>
+    <p data-at="1">빈칸 11번, 힐. 엽록체만 꺼내서 빛을 비췄더니, 전자를 받아 줄 물질만 있으면 이산화 탄소가 없어도 산소가 나왔습니다. 오늘날 이 물질의 역할을 NADP⁺가 한다는 것을 알아요.</p>
+    <p data-at="2">빈칸 12번, 루벤. 표지한 산소가 물에 있을 때만 표지된 산소 기체가 나왔습니다. 동위 원소는 원자에 붙인 이름표라고 설명합니다.</p>
+    <p data-at="3">이산화 탄소 없이도 산소가 나오고, 그 산소는 물에서 온다는 두 결과가 광합성의 두 단계를 나누는 근거가 됐습니다.</p>
+  </aside>
+</section>
+
+<!-- 10 캘빈과 인공 광합성 -->
+<section class="slide" id="s-cal" data-title="캘빈의 실험과 인공 광합성" data-part="② 광합성 연구의 역사">
+  <p class="kicker">② 광합성 연구의 역사 · 탄소에 이름표를 붙이다</p>
+  <h2>몇 초 만에 탄소는 어디로 갔을까?</h2>
+  <svg viewBox="0 0 1400 250" width="1400" height="250" aria-label="클로렐라에 방사성 탄소로 표지한 이산화 탄소를 주고 몇 초 뒤 끓는 메탄올에 넣어 반응을 멈춘 뒤 크로마토그래피로 표지 물질을 찾았다. 가장 먼저 3PG에서, 이어서 PGAL, 포도당 순으로 나타났다">
+    <defs><marker id="ca-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#495057"/></marker></defs>
+    <g font-size="20" font-weight="900" fill="#161b28" text-anchor="middle">
+      <rect x="30" y="20" width="360" height="80" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="3"/><text x="210" y="54">클로렐라 + <tspan fill="#c92a2a">¹⁴CO₂</tspan></text><text x="210" y="84" font-size="17" fill="#495057">빛을 비춘다</text>
+      <rect x="510" y="20" width="360" height="80" rx="16" fill="#fff" stroke="#495057" stroke-width="3"/><text x="690" y="54">몇 초 뒤 끓는 메탄올에</text><text x="690" y="84" font-size="17" fill="#495057">넣어 반응을 멈춘다</text>
+      <rect x="990" y="20" width="380" height="80" rx="16" fill="#fff" stroke="#495057" stroke-width="3"/><text x="1180" y="54">크로마토그래피로</text><text x="1180" y="84" font-size="17" fill="#495057">¹⁴C가 든 물질을 찾는다</text>
+    </g>
+    <line x1="392" y1="60" x2="502" y2="60" stroke="#495057" stroke-width="5" marker-end="url(#ca-a)"/><line x1="872" y1="60" x2="982" y2="60" stroke="#495057" stroke-width="5" marker-end="url(#ca-a)"/>
+    <g data-step="2" font-size="21" font-weight="900" text-anchor="middle">
+      <text x="120" y="190" fill="#495057">¹⁴C가 나타난 순서</text>
+      <rect x="280" y="160" width="220" height="54" rx="27" fill="#ffe3e3" stroke="#c92a2a" stroke-width="3"/><text x="390" y="194" fill="#c92a2a">① 3PG (약 5초)</text>
+      <rect x="600" y="160" width="180" height="54" rx="27" fill="#fff" stroke="#495057" stroke-width="3"/><text x="690" y="194">② PGAL</text>
+      <rect x="880" y="160" width="300" height="54" rx="27" fill="#fff" stroke="#495057" stroke-width="3"/><text x="1030" y="194">③ 포도당 · RuBP 등</text>
+    </g>
+    <g data-step="2"><line x1="502" y1="187" x2="592" y2="187" stroke="#495057" stroke-width="5" marker-end="url(#ca-a)"/><line x1="782" y1="187" x2="872" y2="187" stroke="#495057" stroke-width="5" marker-end="url(#ca-a)"/></g>
+    <text x="1395" y="245" font-size="18" fill="#7b8598" text-anchor="end">⚠ 실험 과정 모식도</text>
+  </svg>
+  <p class="big" data-step="1">방사성 탄소(¹⁴C)로 탄소의 이동 경로를 추적해 탄소 고정 경로를 밝혔다 → <b class="blank" data-n="13" data-step="1">캘빈</b></p>
+  <p class="big" data-step="2">가장 먼저 ¹⁴C가 나타난 물질은 3PG → CO₂는 RuBP와 결합해 먼저 3PG가 된다</p>
+  <p class="big" data-step="3">오늘날: 인공 광합성 — 빛으로 물을 분해해 수소를 얻거나 CO₂로 연료를 만드는 연구</p>
+  <aside class="script">
+    <p>캘빈은 방사성 탄소를 넣은 이산화 탄소를 주고, 반응 시간을 몇 초 단위로 바꿔 가며 탄소가 어디에 먼저 나타나는지 찾았습니다.</p>
+    <p data-at="1">빈칸 13번, 캘빈. 이 연구로 캘빈 회로라는 이름이 붙었고 노벨 화학상을 받았습니다.</p>
+    <p data-at="2">시간이 짧을수록 앞 단계 물질만 표지되므로, 나타난 순서가 곧 반응 순서입니다.</p>
+    <p data-at="3">광합성의 원리는 지금도 연구 중입니다. 인공 광합성은 태양 빛으로 연료를 만들어 탄소 배출을 줄이려는 기술이에요.</p>
+  </aside>
+</section>
+
+<!-- 11 확인 -->
+<section class="slide soft" id="s-check" data-title="확인 — 식물 세포의 ATP" data-part="정리">
+  <p class="kicker">확인 · 보기 고르기</p>
+  <h2>식물 세포에서 ATP를 만드는 곳은?</h2>
+  <div class="opts" style="max-width:1250px">
+    <div class="opt wrong" data-step="1">㉠ 미토콘드리아만</div>
+    <div class="opt wrong" data-step="1">㉡ 엽록체만</div>
+    <div class="opt right" data-step="1">㉢ 엽록체와 미토콘드리아 모두</div>
+  </div>
+  <p class="big mt2" data-step="1">정답 ㉢ — 두 소기관 모두 화학 삼투로 ATP를 만든다</p>
+  <p class="big" data-step="1">엽록체의 ATP는 캘빈 회로에, 미토콘드리아의 ATP는 여러 생명 활동에 쓰인다</p>
+  <aside class="script">
+    <p>첫 추리 질문으로 돌아왔습니다. 손가락으로 답을 들게 해요.</p>
+    <p data-at="1">㉢입니다. 식물도 밤낮없이 세포호흡을 하고, 낮에는 엽록체에서도 ATP를 만듭니다. 처음 생각이 어떻게 바뀌었는지 한 명에게 묻습니다.</p>
+  </aside>
+</section>
+
+<!-- 12 정리 -->
+<section class="slide" id="s-sum" data-title="오늘의 정리" data-part="정리">
+  <p class="kicker">오늘의 정리</p>
+  <h2>닮은 원리, 반대 방향, 쌓인 실험</h2>
+  <ul class="sumlist">
+    <li data-k="1" data-step="1">공통: <b>전자 전달계</b> · <b>화학 삼투</b> · <b>ATP 합성 효소</b></li>
+    <li data-k="2" data-step="2">최종 전자 수용체 <b>NADP⁺</b> ↔ <b>O₂</b> · H⁺: <b>틸라코이드 내부</b> ↔ <b>막 사이 공간</b></li>
+    <li data-k="3" data-step="3">광합성은 <b>빛에너지</b>를 저장 · 물질은 순환, 에너지는 열로 흐른다</li>
+    <li data-k="4" data-step="4"><b>엥겔만</b>(<b>호기성 세균</b>) · <b>힐</b>(CO₂ 없이 O₂) · <b>루벤</b>(¹⁸O) · <b>캘빈</b>(¹⁴C)</li>
+  </ul>
+  <aside class="script">
+    <p>학습지를 덮고 한 줄씩 말로 먼저 떠올리게 한 다음 열어 줍니다.</p>
+    <p data-at="4">네 과학자의 실험을 '무엇을 바꾸고 무엇을 봤는지' 한 문장씩 말하게 하고 마칩니다.</p>
+  </aside>
+</section>
+
+<!-- 13 문제 -->
+<section class="slide soft" id="s-quiz" data-title="문제로 확인하기" data-part="정리">
+  <p class="kicker">문제로 확인하기</p>
+  <h2>두 문제만 풀어 봅시다</h2>
+  <div class="cols">
+    <div class="card">
+      <p class="q">1. 세포호흡의 최종 전자 수용체는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="1">㉠ NADP⁺</div>
+        <div class="opt right" data-step="1">㉡ O₂</div>
+        <div class="opt wrong" data-step="1">㉢ H₂O</div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="q">2. O₂가 물에서 나옴을 밝힌 과학자는?</p>
+      <div class="opts">
+        <div class="opt wrong" data-step="2">㉠ 엥겔만</div>
+        <div class="opt wrong" data-step="2">㉡ 캘빈</div>
+        <div class="opt right" data-step="2">㉢ 루벤</div>
+      </div>
+    </div>
+  </div>
+  <aside class="script">
+    <p>1분 동안 풀게 하고 손가락으로 답을 들게 합니다.</p>
+    <p data-at="1">1번은 ㉡. NADP⁺는 광합성의 최종 전자 수용체입니다.</p>
+    <p data-at="2">2번은 ㉢. 산소 동위 원소 ¹⁸O를 썼습니다.</p>
+  </aside>
+</section>
+
+<!-- 14 생각해 보기 · 다음 시간 -->
+<section class="slide dark" id="s-next" data-title="생각해 보기 · 다음 시간" data-part="정리">
+  <p class="kicker">생각해 보기</p>
+  <h2>광합성 연구사 인포그래픽 만들기</h2>
+  <div class="cols">
+    <div class="card"><h3>한 장으로 보여 주기</h3><p>모둠별로 과학자 한 명을 맡아 ‘질문 · 실험 방법 · 결과 · 의미’ 네 칸으로 정리한 뒤, 이어 붙여 광합성 연구 연표 인포그래픽을 만들어 봅시다.</p>
+      <p class="mt"><a href="index.html" style="color:#74b6ff;font-weight:900">단원 칠판모드 목록 →</a></p></div>
+    <div class="card"><h3>다음 시간 · 단원 마무리</h3><p>세포의 구성 물질에서 효소, 세포호흡, 광합성까지 세포와 물질대사 전체를 한 장의 개념 지도로 정리합니다.</p></div>
+  </div>
+  <aside class="script">
+    <p>인포그래픽은 다음 시간 시작 5분 동안 모둠별로 발표하게 합니다.</p>
+  </aside>
+</section>
+
+</div></div>
+<script src="../assets/board.js"></script>
+<script>
+  (function () {
+    var ns = "http://www.w3.org/2000/svg", uid = 0;
+    function el(tag, at, txt) { var e = document.createElementNS(ns, tag); for (var k in at) e.setAttribute(k, at[k]); if (txt != null) e.textContent = txt; return e; }
+    function chloro(g, cx, cy, rx, ry, n, sw) {
+      g.appendChild(el("ellipse", { cx: cx, cy: cy, rx: rx, ry: ry, fill: "#e9fac8", stroke: "#2b8a3e", "stroke-width": sw }));
+      g.appendChild(el("ellipse", { cx: cx, cy: cy, rx: rx - 0.1 * ry, ry: ry * 0.9, fill: "#d8f5a2", stroke: "#2b8a3e", "stroke-width": sw - 2 }));
+      var w = 0.17 * rx, dh = 0.11 * ry, gap = 0.025 * ry, xs = [], ys = [];
+      for (var k = 0; k < n; k++) { xs.push(cx - 0.65 * rx + k * 1.3 * rx / (n - 1)); ys.push(cy + (k % 2 ? 1 : -1) * 0.12 * ry); }
+      for (k = 0; k < n - 1; k++) g.appendChild(el("line", { x1: xs[k], y1: ys[k], x2: xs[k + 1], y2: ys[k + 1], stroke: "#37b24d", "stroke-width": Math.max(3, dh * 0.45) }));
+      for (k = 0; k < n; k++) for (var d = 0; d < 5; d++) g.appendChild(el("rect", { x: xs[k] - w / 2, y: ys[k] - 2.5 * (dh + gap) + d * (dh + gap), width: w, height: dh, rx: dh / 2, fill: "#69db7c", stroke: "#2b8a3e", "stroke-width": 2 }));
+    }
+    function mito(g, cx, cy, rx, ry, n, sw) {
+      var irx = rx - 0.12 * ry, iry = ry * 0.88, id = "mtc" + (uid++);
+      g.appendChild(el("ellipse", { cx: cx, cy: cy, rx: rx, ry: ry, fill: "#fff4e6", stroke: "#e8590c", "stroke-width": sw }));
+      g.appendChild(el("ellipse", { cx: cx, cy: cy, rx: irx, ry: iry, fill: "#ffc078", stroke: "#d9480f", "stroke-width": sw - 1 }));
+      var cp = el("clipPath", { id: id }); cp.appendChild(el("ellipse", { cx: cx, cy: cy, rx: irx + sw, ry: iry + sw })); g.appendChild(cp);
+      var w = Math.max(10, irx * 0.06);
+      for (var k = 0; k < n; k++) {
+        var x = cx - irx + (k + 1) * 2 * irx / (n + 1), d = 1.1 * iry, top = k % 2 === 0;
+        var y = top ? cy - ry - 20 : cy + iry - d, h = top ? (cy - iry + d) - y : cy + ry + 20 - y;
+        g.appendChild(el("rect", { x: x - w / 2, y: y, width: w, height: h, rx: w / 2, fill: "#fff4e6", stroke: "#d9480f", "stroke-width": sw - 1, "clip-path": "url(#" + id + ")" }));
+      }
+    }
+    var cv = document.getElementById("cv-g");
+    chloro(cv, 420, 205, 230, 100, 5, 5); mito(cv, 1180, 205, 230, 100, 7, 5);
+    var cy = document.getElementById("cy-g");
+    chloro(cy, 350, 110, 140, 58, 4, 4); mito(cy, 1050, 110, 140, 58, 5, 4);
+    /* 4: 두 막 */
+    var sm = document.getElementById("sm-g");
+    function band(x1, x2, fill, stroke) {
+      sm.appendChild(el("rect", { x: x1, y: 115, width: x2 - x1, height: 60, fill: fill }));
+      sm.appendChild(el("line", { x1: x1, y1: 115, x2: x2, y2: 115, stroke: stroke, "stroke-width": 4 }));
+      sm.appendChild(el("line", { x1: x1, y1: 175, x2: x2, y2: 175, stroke: stroke, "stroke-width": 4 }));
+    }
+    band(40, 660, "#d8f5a2", "#2b8a3e"); band(740, 1360, "#ffd8a8", "#e8590c");
+    [[140, "#40c057"], [300, "#b197fc"], [840, "#b197fc"], [1010, "#b197fc"]].forEach(function (c) { sm.appendChild(el("rect", { x: c[0] - 45, y: 100, width: 90, height: 90, rx: 18, fill: c[1], stroke: "#495057", "stroke-width": 3 })); });
+    var syn = el("g", { "data-step": 3 }); sm.appendChild(syn);
+    syn.appendChild(el("rect", { x: 515, y: 105, width: 50, height: 80, rx: 12, fill: "#96f2d7", stroke: "#087f5b", "stroke-width": 4 }));
+    syn.appendChild(el("circle", { cx: 540, cy: 84, r: 20, fill: "#96f2d7", stroke: "#087f5b", "stroke-width": 4 }));
+    syn.appendChild(el("text", { x: 575, y: 210, "font-size": 16, "font-weight": 900, fill: "#087f5b" }, "ATP 합성 효소"));
+    syn.appendChild(el("rect", { x: 1215, y: 105, width: 50, height: 80, rx: 12, fill: "#96f2d7", stroke: "#087f5b", "stroke-width": 4 }));
+    syn.appendChild(el("circle", { cx: 1240, cy: 206, r: 20, fill: "#96f2d7", stroke: "#087f5b", "stroke-width": 4 }));
+    syn.appendChild(el("text", { x: 1275, y: 100, "font-size": 16, "font-weight": 900, fill: "#087f5b" }, "ATP 합성 효소"));
+    /* 7: 연표 */
+    var tl = document.getElementById("tl-g");
+    [["1648", "헬몬트", "버드나무 무게 증가는", "흙이 아닌 물 덕분", 1],
+     ["1771", "프리스틀리", "식물이 촛불 · 쥐가", "더럽힌 공기를 되살림", 1],
+     ["1779", "잉엔하우스", "빛이 있을 때", "초록 부분에서만", 1],
+     ["1882", "엥겔만", "적색 · 청자색광에서", "광합성이 활발", 2],
+     ["1937", "힐", "분리한 엽록체 + 빛", "→ CO₂ 없이 O₂ 발생", 2],
+     ["1941", "루벤", "¹⁸O로 추적", "O₂는 물에서 나옴", 3],
+     ["1950년대", "캘빈", "¹⁴C로 추적", "탄소 고정 경로", 3]].forEach(function (e, i) {
+      var x = 130 + i * 190, up = i % 2 === 0, g = el("g", { "data-step": e[4] }); tl.appendChild(g);
+      g.appendChild(el("circle", { cx: x, cy: 145, r: 11, fill: ["", "#40c057", "#1c7ed6", "#e8590c"][e[4]], stroke: "#fff", "stroke-width": 3 }));
+      g.appendChild(el("line", { x1: x, y1: up ? 132 : 158, x2: x, y2: up ? 112 : 178, stroke: "#495057", "stroke-width": 2 }));
+      var y0 = up ? 30 : 202;
+      g.appendChild(el("text", { x: x, y: y0, "font-size": 18, "font-weight": 900, fill: "#7b8598", "text-anchor": "middle" }, e[0]));
+      g.appendChild(el("text", { x: x, y: y0 + 26, "font-size": 23, "font-weight": 900, fill: "#161b28", "text-anchor": "middle" }, e[1]));
+      g.appendChild(el("text", { x: x, y: y0 + 51, "font-size": 17, "font-weight": 800, fill: "#495057", "text-anchor": "middle" }, e[2]));
+      g.appendChild(el("text", { x: x, y: y0 + 73, "font-size": 17, "font-weight": 800, fill: "#495057", "text-anchor": "middle" }, e[3]));
+    });
+    /* 8: 엥겔만 — 해캄 세포 칸과 세균 분포 */
+    var ec = document.getElementById("en-cell");
+    for (var x = 195; x < 1050; x += 45) ec.appendChild(el("line", { x1: x, y1: 127, x2: x, y2: 147, stroke: "#2b8a3e", "stroke-width": 2 }));
+    var eb = document.getElementById("en-bac"), seed = 7;
+    function rnd() { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }
+    for (var bx = 150; bx < 1050; bx += 15) {
+      var L = 400 + (bx + 7.5 - 150) / 3, f = Math.exp(-Math.pow((L - 440) / 28, 2)) + 0.9 * Math.exp(-Math.pow((L - 672) / 20, 2)) + 0.12;
+      var n = Math.round(9 * Math.min(f, 1.05));
+      for (var k = 0; k < n; k++) {
+        var up = rnd() < 0.5, yy = up ? 118 - rnd() * 60 * Math.min(1, f + 0.2) : 156 + rnd() * 55 * Math.min(1, f + 0.2);
+        eb.appendChild(el("circle", { cx: bx + rnd() * 15, cy: yy, r: 3.6, fill: "#495057" }));
+      }
+    }
+  })();
+</script>
+<script src="https://wmfsljy-coder.github.io/science-teacher-hub-qtrqwc/assets/video-links.js" defer></script>
+</body>
+</html>
